@@ -4,8 +4,8 @@ Automated research snapshot based on arXiv metadata.
 
 ## Research Coverage
 
-- Unique papers: **20**
-- Cross-category papers: **0**
+- Unique papers: **19**
+- Cross-category papers: **1**
 - Research categories: **4**
 
 ## Category Distribution
@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-11-25 | [On Zappa--Szép products of multiplicative racks](https://arxiv.org/abs/2611.34851) | math.RA |
-| 2026-11-25 | [Well-foundedness of the strict Lipschitz order on countably complete filters](https://arxiv.org/abs/2611.34850) | math.LO |
-| 2026-11-25 | [Barron Smoothness for Layers in Deep Neural Networks](https://arxiv.org/abs/2611.34805) | math.NA |
-| 2026-11-25 | [Numerical analysis of a conservative Crank-Nicolson scheme for quasilinear Gross-Pitaevskii equations](https://arxiv.org/abs/2611.34685) | math.NA |
-| 2026-11-25 | [Parameter selection procedures for model reduction of a parameterized wave propagation in damaged material](https://arxiv.org/abs/2611.34621) | math.NA |
-| 2026-11-25 | [Convergence of Residual-driven Adaptive Kernel-based Multilevel Approximation](https://arxiv.org/abs/2611.34530) | math.NA |
-| 2026-11-25 | [Selecting $2 \\times 2$ submatrices with optimally bounded inverses](https://arxiv.org/abs/2611.34506) | math.NA |
-| 2026-11-25 | [Galois scalar extension of simple Lie algebras](https://arxiv.org/abs/2611.34409) | math.RA |
-| 2026-11-25 | [Polynomial identities and primitivity in double extension regular algebras of type (14641)](https://arxiv.org/abs/2611.34374) | math.RA |
-| 2026-11-25 | [Separation formulas for non-normalized generalized cluster algebras](https://arxiv.org/abs/2611.34294) | math.RA |
+| 2026-11-27 | [Discrepancy and numerical integration for the worst measure](https://arxiv.org/abs/2611.37951) | math.CA, math.NA |
+| 2026-11-27 | [Aboutness without categoricity. On pseudo-minimal and pseudo-intrinsic fixed points](https://arxiv.org/abs/2611.37913) | math.LO |
+| 2026-11-27 | [Product Formulae with Exponentially Improved Overhead](https://arxiv.org/abs/2611.37887) | math.NA |
+| 2026-11-27 | [Stability for $K_{2}$ functor of simply-laced Chevalley groups over Laurent polynomial rings](https://arxiv.org/abs/2611.37803) | math.RA |
+| 2026-11-27 | [A power lower bound for the Hilbert numbers of planar polynomial vector fields](https://arxiv.org/abs/2611.37789) | math.CA |
+| 2026-11-27 | [Randomized versus deterministic optimization for convex and symmetric input classes](https://arxiv.org/abs/2611.37642) | math.NA |
+| 2026-11-27 | [Parallel Newton--Krylov Methods for 3D Free-Surface Flows under Strong Capillarity: A Lagrange Multiplier Approach](https://arxiv.org/abs/2611.37590) | math.NA |
+| 2026-11-27 | [Parallel Block Jacobi SVD with Variable Column Partitioning](https://arxiv.org/abs/2611.37581) | math.NA |
+| 2026-11-27 | [Efficient adversaries](https://arxiv.org/abs/2611.37552) | math.LO |
+| 2026-11-27 | [Action of derivations on subrings of polynomial rings](https://arxiv.org/abs/2611.37534) | math.RA |
 
 ## Methodology
 
