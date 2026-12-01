@@ -1,213 +1,223 @@
 {
   "papers": [
     {
-      "arxiv_id": "2611.37951",
-      "categories": [
-        "math.CA",
-        "math.NA"
-      ],
-      "published": "2026-11-27T18:59:12Z",
-      "summary": "For $d\\ge3$ and every large $n$, there is a probability measure on $[0,1)^d$, supported on $O(n\\log n)$ points, such that every set of $n$ points has star discrepancy at least $(\\log n)^{d-1-o(1)}/n$ with respect to it. In fact, we prove a lower bound for quadrature rules with arbitrary weights, that is, for the worst-case error of numerical integration with respect to this measure on functions of bounded variation. By a recent upper bound for the Lebesgue measure, such measures are harder to approximate than the Lebesgue measure. This answers a question of Aistleitner, Bilyk and Nikolov. We also show bounds for densities that are bounded in $L_2$ and for the $L_p$-discrepancy. The new idea is to use the small ball inequality in two forms: to construct many measures, and to separate their distribution functions.",
-      "title": "Discrepancy and numerical integration for the worst measure",
-      "url": "https://arxiv.org/abs/2611.37951",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2611.37913",
+      "arxiv_id": "2611.41073",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-11-27T18:51:32Z",
-      "summary": "We show that the theories KF_μ, ID_1, and KPs (KPωextended with an axiom asserting that the universe resembles L_{ω_1^{ck}}) are synonymous, i.e., they have a common definitional extension, and we show that the same holds for their fragments with restricted minimality and ε-induction. Moreover, via formalised Barwise Completeness and admissible covers, we build an infinite chain of pseudo-minimal fixed points---ω-models of KF_μother than the least fixed point of the Kripke Jump---each definable in its predecessor. Finally, we introduce the theory KF_ιof intrinsic fixed points; we show that it is not tight, that it lies between KFcs and KF_μ, and that it is arithmetically equivalent to KF_μ.",
-      "title": "Aboutness without categoricity. On pseudo-minimal and pseudo-intrinsic fixed points",
-      "url": "https://arxiv.org/abs/2611.37913",
+      "published": "2026-11-30T12:42:49Z",
+      "summary": "We revisit Hamid Lessan's 1978 Manchester dissertation, \"Models of Arithmetic\", an important contribution to the model theory of arithmetic. Surveying its principal results on saturation, definability, initial segments, and self-embeddings, we highlight the mathematical ideas underlying them and discuss their reception and connections with subsequent developments, bringing into focus both the lasting impact of Lessan's work and his lesser-known contributions. In this way, the retrospective also offers a broader perspective on several central themes in the model theory of Peano arithmetic and their development over the past half-century.",
+      "title": "Hamid Lessan's Models of Arithmetic",
+      "url": "https://arxiv.org/abs/2611.41073",
       "version": 1
     },
     {
-      "arxiv_id": "2611.37887",
+      "arxiv_id": "2611.41072",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-11-27T18:37:01Z",
-      "summary": "For a Hamiltonian $H=\\sum_a H_a$, product formulae approximate the time evolution under $H$ for a time $t$ using exponentials of each term $H_a$. Standard recursive constructions improve accuracy by repeatedly canceling the leading error term, but the number of exponentials per step grows exponentially with the order of recursion. We show how to avoid this exponential overhead by canceling many error terms at once, between approximations to the same evolution with different time steps. Combining approximations at $q$ distinct time steps makes the error exponentially small in $q$ at a cost of only $\\widetilde O(q^2)$ exponentials. In particular, on a quantum computer, our product formula implements this evolution to precision $\\varepsilon$ with $O(t\\log^{4/3+o(1)}(t/\\varepsilon))$ exponentials for long times $t$, and with circuit depth $O(t\\log^{2+o(1)}(Nt/\\varepsilon))$ for local Hamiltonians on $N$ sites. Up to polylogarithmic factors, this matches the scaling of ancilla-assisted algorithms, and it is the best known scaling for a single circuit without ancilla qubits.",
-      "title": "Product Formulae with Exponentially Improved Overhead",
-      "url": "https://arxiv.org/abs/2611.37887",
+      "published": "2026-11-30T12:42:26Z",
+      "summary": "Central discontinuous Galerkin (CDG) methods evolve solutions on overlapping meshes without requiring complex Riemann solvers or interface numerical fluxes. This design, however, prevents the direct use of standard summation-by-parts (SBP) flux differencing, making high-order entropy stability analysis an open problem for CDG methods. Moreover, even in standard DG frameworks with SBP operators, existing entropy-stable formulations are mostly semidiscrete, restricted to a single entropy pair, and reliant on positivity- or bound-preserving (BP) assumptions without proof. We present a unified high-order CDG framework (termed EPO-CDG) that simultaneously achieves fully discrete multi-entropy stability, positivity or the BP property, and oscillation elimination (OE) near shocks. Our analysis reveals that the updated cell averages of standard, arbitrarily high-order CDG schemes with forward Euler time stepping satisfy weak entropy stability for a general family of convex entropy pairs and the weak BP property under a unified Courant-Friedrichs-Lewy (CFL) condition. Thanks to this finding, our task reduces to turning intrinsic weak entropy stability into strong entropy stability. We construct a unified local convex scaling, termed the weak-to-strong EPO lifting, that enforces multiple discrete entropy inequalities and pointwise admissible bounds while incorporating a compact OE technique. Coupling this lifting with variable-step-size strong-stability-preserving multistep time discretization yields high-order fully discrete schemes with provable multi-entropy stability, without SBP techniques, entropy-conservative fluxes, or Riemann solvers. Numerical tests, ranging from nonconvex scalar conservation laws where single-entropy stability can be insufficient to capture the correct entropy solution to compressible flows with strong shocks, demonstrate the effectiveness of the EPO-CDG framework.",
+      "title": "A Unified High-Order Central Discontinuous Galerkin Framework with Fully Discrete Multi-Entropy Stability, Bound Preservation, and Oscillation Elimination",
+      "url": "https://arxiv.org/abs/2611.41072",
       "version": 1
     },
     {
-      "arxiv_id": "2611.37803",
+      "arxiv_id": "2611.41032",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-11-27T17:37:04Z",
-      "summary": "This article is devoted to establishing stability theorems for the $K_{2}$-functor of Chevalley groups $G(Φ,-)$ of simply-laced type root systems $Φ$ over Laurent polynomial extensions of a Noetherian domain. As an application, we obtain a $K_2$-homotopy invariance property for Laurent polynomial rings.",
-      "title": "Stability for $K_{2}$ functor of simply-laced Chevalley groups over Laurent polynomial rings",
-      "url": "https://arxiv.org/abs/2611.37803",
+      "published": "2026-11-30T12:25:19Z",
+      "summary": "For every field $F$ and every $n \\ge 3$, we determine the conjugation diameter $Δ(\\mathrm{SL}_n(F))$ and the abelianised covering number $\\mathrm{cn}_{\\mathrm{ab}}(\\mathrm{GL}_n(F))$, proving that they coincide and equal $Δ(\\mathrm{SL}_n(F)) = \\mathrm{cn}_{\\mathrm{ab}}(\\mathrm{GL}_n(F)) = n + [μ_n(F) \\neq \\{1\\}]$, where $μ_n(F)$ is the group of $n$th roots of unity in $F$ and $[P] \\in \\{0,1\\}$ is the Iverson bracket. The same value gives the covering number $\\mathrm{cn}_{\\mathrm{ng}}(\\mathrm{SL}_n(F))$ for single noncentral $\\mathrm{SL}_n(F)$-conjugacy classes. In every case, transvections attain the worst length: the dimension sets the scale $n$, while the field enters solely through nonidentity central scalars in $\\mathrm{SL}_n(F)$. Extending existence results of Ellers and Lausch, we also establish a complete criterion for expressing a matrix in $\\mathrm{GL}_n(F)$ as a product of conjugates of prescribed rank-one transformations at independent scalar origins, which supplies the common lower bounds.",
+      "title": "Conjugation Diameters and Covering Numbers within the General Linear Family over Arbitrary Fields. I. Special Linear Diameter and Determinant Fibres",
+      "url": "https://arxiv.org/abs/2611.41032",
       "version": 1
     },
     {
-      "arxiv_id": "2611.37789",
+      "arxiv_id": "2611.41031",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-11-30T12:25:04Z",
+      "summary": "Assuming the consistency of $\\mathsf{ZF}$, we study the groups that arise as full automorphism groups of models of set theory, both in the presence and in the absence of Foundation. Our principal results are as follows. Theorem A. Let $\\mathsf{Grp}$ be the class of all groups and $\\mathsf{Grp}_{\\mathrm r}$ the class of right-orderable groups. (1) The groups realizable as automorphism groups of models of any of the theories $\\mathsf{ZFC}$, $\\mathsf{ZF}+\\mathsf{LM}$, and $\\mathsf{ZF}+\\mathsf{V=OD}$ are precisely the members of $\\mathsf{Grp}_{\\mathrm r}$ (the corresponding class for $\\mathsf{ZF}$ is strictly larger). Here $\\mathsf{LM}$ is the Leibniz--Mycielski axiom. (2) If $\\mathcal M$ is a model of $\\mathsf{ZF}+\\mathsf{V=OD}$ and $G\\in\\mathsf{Grp}_{\\mathrm r}$, there is $\\mathcal N\\equiv\\mathcal M$ with $\\operatorname{Aut}(\\mathcal N)\\cong G$ such that the canonically interpreted arithmetic structure of $\\mathcal M$ admits an elementary end embedding into that of $\\mathcal N$, preserving all relations induced by parameter-free formulas of set theory. Theorem B. If $κ$ is strongly inaccessible, then for every group $G$ of cardinality less than $κ$, there is a model of $\\mathsf{ZFC}$ without the axiom of Foundation (also known as Regularity) whose cardinality is $κ$ and whose automorphism group is isomorphic to $G$.",
+      "title": "Automorphism groups of models of set theory",
+      "url": "https://arxiv.org/abs/2611.41031",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2611.40994",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-11-27T17:22:13Z",
-      "summary": "For every sufficiently large integer $D$ we construct a real planar polynomial vector field of degree at most $D$ with at least a constant multiple of $D^{2.221004}$ hyperbolic limit cycles. In particular, the Hilbert numbers grow at least like a power of the degree with an exponent larger than $2$.",
-      "title": "A power lower bound for the Hilbert numbers of planar polynomial vector fields",
-      "url": "https://arxiv.org/abs/2611.37789",
+      "published": "2026-11-30T12:04:55Z",
+      "summary": "This paper establishes a subharmonicity principle with a probabilistic formulation in terms of commuting Markov operators and hitting times. The resulting monotonicity of conditional product moments yields a proof of the real Wishart product inequality conjecture in arbitrary dimension, as well as product inequalities for complex and quaternionic Gaussian and Wishart distributions. Further functional product inequalities and non-Gaussian extensions are also obtained.",
+      "title": "A subharmonicity principle with applications to product inequalities",
+      "url": "https://arxiv.org/abs/2611.40994",
       "version": 1
     },
     {
-      "arxiv_id": "2611.37642",
+      "arxiv_id": "2611.40979",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-11-27T15:49:22Z",
-      "summary": "We study global optimization with function evaluations only: we want to compute the supremum of a function from a convex and symmetric class $F$ of bounded functions, using $n$ function values, that is, $n$ queries to a zeroth-order oracle. We compare deterministic algorithms with randomized algorithms in the worst case over $F$. We show that for every such class the error of the best deterministic algorithm with $8n-1$ queries is at most $Cn^2$ times the error of the best randomized algorithm with $n$ queries, where $C$ is a universal constant. The same holds, up to one function value, for the problems of finding a maximizer or minimizer. On the other hand, for all $m$ and $n$ there is a class for which deterministic algorithms with $m$ function values are worse than randomized algorithms with $n$ function values by a factor of order $n^{3/2}$, up to a logarithmic factor, for the computation of the supremum. The upper bound is obtained from a lower bound for randomized algorithms in terms of Bernstein widths. We conjecture that this bound can be improved by a factor $\\sqrt{n}$, which would make the exponent $3/2$ sharp. We also show that, for randomized algorithms, finding a point at which the supremum is almost attained can be harder than computing the supremum by a factor of order $n/\\log n$, while the two problems are known to be equivalent for deterministic algorithms and convex and symmetric input classes.",
-      "title": "Randomized versus deterministic optimization for convex and symmetric input classes",
-      "url": "https://arxiv.org/abs/2611.37642",
+      "published": "2026-11-30T11:52:13Z",
+      "summary": "We present error estimates for a semi-Lagrangian scheme for the one-dimensional advection--diffusion equation in conservation form. We consider a fully semi-Lagrangian scheme, in which the semi-Lagrangian technique is applied not only to advection but also to diffusion. As with other fully semi-Lagrangian schemes, it is derived from a representation of the exact solution involving characteristic curves. The scheme possesses a mass-conservation property analogous to that of the original partial differential equation. To achieve mass conservation, we use an interpolation operator of degree $ 2 s $ ($ s \\ge 1 $) that preserves the integral of the interpolated function on each grid cell. We show that this interpolation operator is stable with respect to a modified $ H^s $-norm, which we call the weighted $ H^s $-norm, that depends on the mesh size $ h $ and the time step size $ Δt $. We use this fact to establish the stability of the entire fully semi-Lagrangian scheme. We also obtain an $ L^2 $-error estimate of order $ O (Δt + h^{2 s + 1} / Δt) $ and an $ H^s $-error estimate of order $ O (Δt^{3 / 2} / h^s + h^{s + 1} / Δt^{1 / 2}) $.",
+      "title": "Error analysis of a conservative semi-Lagrangian scheme with higher-order interpolation for the one-dimensional advection--diffusion equation",
+      "url": "https://arxiv.org/abs/2611.40979",
       "version": 1
     },
     {
-      "arxiv_id": "2611.37590",
+      "arxiv_id": "2611.40978",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-11-27T15:11:03Z",
-      "summary": "An arbitrary Lagrangian-Eulerian method based on an alternative weak formulation, inexact Newton scheme and physics-based preconditioner is proposed for the solution of 3D steady laminar free-surface flows under high surface tension. Specifically, the Young-Laplace equation is imposed as the distinguishing condition for the free surface in lieu of the classical impermeability condition, relocating surface-tension forces from off-diagonal entries to a diagonal block of the linear system. This facilitates the approximation of surface-tension forces within preconditioners. Impermeability is instead imposed, via the Lagrange-multiplier method, as a constraint on the velocity field. The physics-based preconditioner relies on a block LU factorization of the Jacobian in the high surface-tension limit. Diagonal blocks of the preconditioner are inverted either by multi-grid algorithms or by spectrally equivalent operators. In particular, the impermeability Schur complement is shown to be spectrally equivalent to a fractional Laplace operator which is approximated via a rational function. Numerical simulations of the die-swell problem and of a 3D coating flow demonstrate robustness of the preconditioner, opening the door to large-scale simulations in the surface-tension-dominated regime with the arbitrary Lagrangian-Eulerian approach. Specifically, results show Krylov-space iteration counts between 70 and 150 over four decades of the Capillary number and suggest mild sensitivity to the mesh size. Parallelized computations on a cluster enable simulations to be scaled up to 68 million degrees of freedom in certain cases, while achieving a total runtime on the order of tens of minutes. Simulations furthermore exhibit convergence of the inexact Newton scheme in at most six iterations in the cases investigated here. Die-swell radius predictions are validated against earlier simulations and experiments.",
-      "title": "Parallel Newton--Krylov Methods for 3D Free-Surface Flows under Strong Capillarity: A Lagrange Multiplier Approach",
-      "url": "https://arxiv.org/abs/2611.37590",
+      "published": "2026-11-30T11:52:10Z",
+      "summary": "We prove instance optimality for the residual estimator of a space--time Radau finite element method for the heat equation. The algorithm first uses Dörfler marking to reduce the estimator by a constant factor. It then constructs a new time partition and new conforming spatial meshes by coarsening of the fine Galerkin solution.",
+      "title": "Instance optimality of a space-time adaptive Radau method",
+      "url": "https://arxiv.org/abs/2611.40978",
       "version": 1
     },
     {
-      "arxiv_id": "2611.37581",
+      "arxiv_id": "2611.40923",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-11-30T11:12:39Z",
+      "summary": "We establish a variation norm Carleson theorem for Walsh--Fourier series of functions taking values in an arbitrary complex UMD space $X$. In particular, for every $1<p<\\infty$, the Walsh--Fourier series of each $f\\in L^p([0,1);X)$ converges almost everywhere to $f$ in the norm of $X$. This answers affirmatively the long-standing open problem asked by Rubio de Francia \\cite[Problem~4]{Rubio} in the Walsh-Fourier series setting (the trigonometric analogue will be addressed in a forthcoming paper \\cite{CJWZ2026}). A key ingredient of our proof is a coefficient inequality for Walsh wave packets associated with pairwise disjoint tiles, which we derive from martingale cotype by means of a two-point convexity inequality. Combined with time-frequency analysis and martingale variation inequalities, this yields the desired variational estimate without recourse to interpolation with a Hilbert space. We also show that finite Walsh tile type, a geometric property introduced in the study of vector-valued Carleson operators, is equivalent to the UMD property.",
+      "title": "A variation norm Carleson theorem for Walsh--Fourier series in UMD spaces",
+      "url": "https://arxiv.org/abs/2611.40923",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2611.40915",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-11-30T11:07:41Z",
+      "summary": "We investigate the existence of multiple solutions for a parametric second-order discrete boundary value problem with indefinite coefficients. The nonlinear terms are independent and not necessarily generated by a single function. Using a variational approach and critical point theory, we prove the existence of at least two positive solutions for suitable values of the parameter. Finally, we provide examples that illustrate the applicability of the obtained results.",
+      "title": "Two solutions for a parametric second-order discrete problem with indefinite coefficients",
+      "url": "https://arxiv.org/abs/2611.40915",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2611.40861",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-11-27T15:04:11Z",
-      "summary": "Parallel one-sided Jacobi methods for the singular value decomposition (SVD) organize column orthogonalizations into sweeps of parallel stages, with each sweep covering every column pair. Conventional block Jacobi methods guarantee this coverage by visiting every pair of blocks in a fixed column partition, at the cost of repeatedly processing within-block column pairs. We introduce variable partitioning, in which the column groups change between stages and are still processed as blocks. It repeats fewer column pairs and gives sweeps with nearly half as many stages as conventional fixed-partition schedules, attaining the minimum possible stage count in several parameter ranges. We implement these schedules in AG-OSBJ, a double-precision GPU solver. Experiments show that the shorter sweeps generally require a similar number of sweeps to converge, reducing the total number of stages to convergence in 1320 of 1326 matched runs. Dynamic block ordering can further reduce the stage count for small matrices, but its advantage diminishes with matrix size, and it needs many more inner Jacobi sweeps and scheduling work before every stage. On an NVIDIA H200 NVL, AG-OSBJ achieves median speedups of 1.6 to 2.0 over fixed partitioning with round-robin scheduling. It is at least 3.7 times faster than cuSOLVER's Jacobi routine gesvdj, faster than gesvd on nearly every test matrix, and faster than gesvdp on most matrices up to order 2048. Its errors are close to roundoff level, and it computes the singular values of strongly column-graded matrices to high relative accuracy.",
-      "title": "Parallel Block Jacobi SVD with Variable Column Partitioning",
-      "url": "https://arxiv.org/abs/2611.37581",
+      "published": "2026-11-30T10:19:55Z",
+      "summary": "The problem of numerical differentiation of functions of one variable defined on the whole real axis is studied in the case when the input information is known with an error. A variant of the truncation method using Hermite polynomials and their natural connection with weighted spaces via the function $e^{-t^2}$ is developed and justified. A rule for choosing the truncation parameter is established that depends on the noise level, the characteristics of the function class, and the metric of the input space. Explicit error estimates of the developed method in the weighted $L_2$-norm are found. It is shown that the proposed method is order-optimal both in the sense of accuracy and in the amount of Galerkin information involved. Numerical experiments on test functions of different structure are presented, which confirm the efficiency of the proposed approach.",
+      "title": "Numerical differentiation of functions on the real line using Hermite polynomials",
+      "url": "https://arxiv.org/abs/2611.40861",
       "version": 1
     },
     {
-      "arxiv_id": "2611.37552",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-11-27T14:47:06Z",
-      "summary": "The size of Frege proofs can be characterized in terms of prover-adversary games of Pudlak and Buss. We consider a generalization of prover-adversary games to many standard proof systems and show that some of the major proof complexity lower bounds such as the constant-depth Frege lower bound for the pigeonhole principle based on the method of $k$-evaluations, the Resolution lower bound for the weak pigeonhole principle based on the method of pseudo-width and Razborov's $Res(k)$ lower bound for Nisan-Wigderson generators based on expansion and a width lower bound (which is used to derive the $Res(k)$-hardness of formulas expressing circuit lower bounds) are constructive in the sense that they yield efficient algorithms computing winning strategies of adversaries in the generalized games. This is in contrast with our second result saying that if (a) such a constructive lower bound exists for Extended Frege system EF for formulas expressing succinct circuit lower bounds for SAT and (b) EF is strong enough to prove efficiently the existence of anticheckers for SAT, then it is easy to separate the canonical pair of EF.",
-      "title": "Efficient adversaries",
-      "url": "https://arxiv.org/abs/2611.37552",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2611.37534",
+      "arxiv_id": "2611.40845",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-11-27T14:34:31Z",
-      "summary": "$A=K[x_1,\\dots,x_n]$ the polynomial ring, and let $W_n(K)$ be the Lie algebra of all $K$-derivations on $A$. Let $B=K[u_1,\\dots,u_m]$ be a subring of $A$ of transcendence degree $m$ over $K.$ We study the subalgebra $S_B$ of $W_n$ of all derivations on $A$ which leave $B$ invariant. It is proven that $S_B$ has the rank $n$ over $A$ (as a subset of the $A$-module $W_n$). In cases $m=1$ and $m=n$ some properties of $S_B$ are pointed out. Some conditions in terms of the Jacobi matrix $J(u_1,\\dots,u_m)$ are pointed out under what a derivation $D$ on $B$ can be extended to a derivation on $A$.",
-      "title": "Action of derivations on subrings of polynomial rings",
-      "url": "https://arxiv.org/abs/2611.37534",
+      "published": "2026-11-30T10:12:09Z",
+      "summary": "The large power semigroup of a semigroup $S$ is the semigroup of all non-empty subsets of $S$, equipped with the setwise extension of its operation. We prove that every isomorphism between the large power semigroups of two cancellative semigroups $H$ and $K$ maps singletons to singletons and hence induces an isomorphism from $H$ to $K$. As a result, we settle a question posed by García-Sánchez and Tringali in [Proc. Amer. Math. Soc. 153 (2025), 2323--2339]. The proof is essentially combinatorial: it exploits cancellativity to characterize singletons in terms of the cardinalities of the solution sets of certain equations of the form $AX = B$. The same argument applies more generally to isomorphisms between subsemigroups of the large power semigroups of $H$ and $K$, on condition that these subsemigroups are closed under taking binary unions and non-empty subsets (we provide several examples).",
+      "title": "On cancellativity and power semigroups",
+      "url": "https://arxiv.org/abs/2611.40845",
       "version": 1
     },
     {
-      "arxiv_id": "2611.37392",
+      "arxiv_id": "2611.40835",
       "categories": [
-        "math.LO"
+        "math.NA"
       ],
-      "published": "2026-11-27T12:57:39Z",
-      "summary": "The Kuratowski-Mrówka theorem states that a topological space or locale $X$ is compact precisely when every product projection $π_Y\\colon X\\times Y\\to Y$ in the corresponding category is closed. For topological spaces, the usual closure has a dual, referred to as saturation, which sends a subspace to the intersection of all open sets containing it. For locales, the corresponding operator is fitting, which sends a sublocale to the intersection of all open sublocales containing it. We prove a dual form of the Kuratowski-Mrówka theorem for locales by characterising compactness relative to fitting. For overt locales, we show constructively that this compactness property is equivalent to geometric semi-irreducibility, a notion we introduce by requiring the locale classifying pairwise disjoint sequences of positive opens to be degenerate. Even classically, this result contrasts sharply with the situation in the category of topological spaces, where the analogous compactness for saturation holds for every space. Applied to discrete locales, our result yields a new characterisation of Freyd's notion of geometric finiteness for objects in a topos. Together with the constructive Kuratowski-Mrówka theorem for ordinary localic compactness, this places Kuratowski-finiteness and geometric finiteness in a common framework as both arise from dual compactness properties.",
-      "title": "A dual Kuratowski-Mrówka theorem for locales",
-      "url": "https://arxiv.org/abs/2611.37392",
+      "published": "2026-11-30T10:02:03Z",
+      "summary": "In this work, we introduce a general algebraic algorithm, called RePAlg (Recover Polynomial Algorithm), that transforms arbitrary closed-form non-polynomial shape functions over generic polygons into polynomial-complete bases. The proposed approach relies only on standard linear algebra operations, namely LU factorizations, and provides an efficient way to enhance existing approximation spaces without altering their essential structure. To prove the effectiveness of the algorithm, we introduce the high-order extension of the Boundary-Neural Approximated Virtual Element Method, where neural networks are used to learn virtual element basis functions over polygons. For this formulation, we derive convergence estimates before and after the application of the algorithm, proving that the proposed correction eliminates the limiting effect of the neural-network approximation error and restores optimal polynomial convergence rates. Numerical experiments confirm the theoretical results and assess the impact of quadrature errors associated with these non-polynomial basis functions.",
+      "title": "RePAlg: REcover Polynomial completeness ALGorithm for arbitrary polytopal basis functions",
+      "url": "https://arxiv.org/abs/2611.40835",
       "version": 1
     },
     {
-      "arxiv_id": "2611.37334",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-11-27T12:12:20Z",
-      "summary": "We construct a cardinal-preserving set-forcing extension of \\(L\\) in which, simultaneously for all \\(n\\geq3\\) and all reals \\(a\\), any two disjoint \\(Σ^1_n(a)\\) sets of reals can be separated by a \\(Δ^1_n(a)\\) set. This gives a simultaneous version of the positive \\(Σ\\)-separation statement in Harrington's 1975 announcement. For each fixed \\(n\\geq3\\) we also construct an extension of \\(L\\) in which \\(Π^1_n\\)-uniformization holds, and hence boldface \\(Π^1_n\\)-uniformization and \\(Π^1_n\\)-reduction.",
-      "title": "Global $Σ$-separation and fixed-level $Π$-uniformization in forcing extensions of $L$",
-      "url": "https://arxiv.org/abs/2611.37334",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2611.37253",
+      "arxiv_id": "2611.40831",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-11-27T11:00:20Z",
-      "summary": "We study independent, identically distributed displacements of a weighted atomic configuration on $\\mathbb{R}^d$. We assume that the measure associated to the configuration is translation bounded, has complex weights and locally finite support, and that its autocorrelation exists. For any common displacement law other than a point mass, we prove that, with probability one, the displaced measure has autocorrelation if and only if the squared moduli of the original weights have a limiting sum per unit volume. No moment assumption on the displacements is required. This density exists automatically for uniformly discrete supports. In general, we show that even a positive measure with the same autocorrelation as the integer lattice can lose its autocorrelation under arbitrarily small independent displacements almost surely. When the density exists, we give an explicit formula for the diffraction and prove that the observed scattering measures converge to it almost surely in the sense of tempered distributions as the observation radius grows, without passing to a subsequence. For a known non-atomic displacement law with a characteristic function without zeros, a correction computed from the observed configuration recovers the original diffraction even when the ordinary limit fails. The existence criterion and diffraction formulas extend to independent, identically distributed finite complex marks with uniformly bounded total variation. Observable recovery also extends to atomic marks under suitable additional assumptions.",
-      "title": "Diffraction of randomly perturbed atomic measures",
-      "url": "https://arxiv.org/abs/2611.37253",
+      "published": "2026-11-30T09:59:37Z",
+      "summary": "We establish atomic and molecular characterizations of $\\mathscr{H}^p(\\mathbb{C}^n)$ involving approximate cancellation conditions for $0<p\\leq 1$. As an application of the decomposition, we obtain boundedness results for twisted convolution operators as well as non-convolution-type (strongly) singular integral operators under suitable assumptions on their kernels and their adjoints. We also establish the duality of $\\mathscr{H}^p(\\mathbb{C}^n)$ using the twisted derivative and twisted Campanato space.",
+      "title": "Approximate cancellation, singular integral operators, and duality on twisted Hardy spaces",
+      "url": "https://arxiv.org/abs/2611.40831",
       "version": 1
     },
     {
-      "arxiv_id": "2611.37234",
+      "arxiv_id": "2611.40825",
       "categories": [
-        "math.CA"
+        "math.RA"
       ],
-      "published": "2026-11-27T10:47:56Z",
-      "summary": "In 1958, Blagovest Sendov conjectured that for every complex polynomial $p$ of degree $n\\geq2$ whose zeros all lie in the closed unit disk, each zero of $p$ has at least one critical point within distance $1$. We give a short elementary proof of Sendov's conjecture, establishing the strict inequality at every interior zero. The principal ingredient is a uniform analytical incompatibility estimate for the polar and origin inequalities underlying the Mazur--Tao approach. By combining exact binomial moment estimates with midpoint interpolation of normalized excess moments, we eliminate the need for numerical certification and obtain an argument valid in arbitrary degree. The proof consists of a single real-variable lemma and its application to polynomials. Combined with Rubinstein's classical boundary theorem, our result also yields the Phelps--Rodriguez equality characterization.",
-      "title": "An Elementary Proof of Sendov's Conjecture via the Polar--Origin Inequalities",
-      "url": "https://arxiv.org/abs/2611.37234",
+      "published": "2026-11-30T09:57:37Z",
+      "summary": "The paper addresses the boundedness of matrix products $A_{n}B_{n}\\cdots A_{1}B_{1}$---where the factors are drawn from two sets of matrices, $A_{i}\\in\\mathscr{A}$ and $B_{i}\\in\\mathscr{B}$---achieved through a suitable choice of the matrices $\\{B_{i}\\}$. It is assumed that for any sequence of matrices $\\{A_{i}\\}$, there exists a sequence of matrices $\\{B_{i}\\}$ such that the sequence of matrix products $\\{A_{n}B_{n}\\cdots A_{1}B_{1}\\}_{n=1}^{\\infty}$ is bounded in norm. It is proved that this boundedness holds, without additional conditions, for the class of so-called prefix sequences $\\{A_{i}\\}$ characterized by a specific fixed ``prefix''---an initial segment of the sequence $\\{A_{i}\\}$.",
+      "title": "The problem of boundedness of matrix products with alternating factors from two sets of matrices revisited",
+      "url": "https://arxiv.org/abs/2611.40825",
       "version": 1
     },
     {
-      "arxiv_id": "2611.37205",
+      "arxiv_id": "2611.40822",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-11-27T10:27:07Z",
-      "summary": "We answer a question of Goldberg--Poveda by showing that the HOD hypothesis is consistent with $κ$ being the first HOD-supercompact cardinal carrying a club of cardinals that are regular in HOD. This configuration yields a sharp distinction between HOD-supercompactness and extendibility when it comes to covering properties between HOD and the set-theoretic universe. To obtain it, we develop a new forcing construction: a homogeneous Radin-like poset. Finally, we also address a conjecture of Woodin concerning successors of singular cardinals in HOD.",
-      "title": "HOD-supercompactness and the optimality of Woodin's HOD dichotomy",
-      "url": "https://arxiv.org/abs/2611.37205",
+      "published": "2026-11-30T09:56:45Z",
+      "summary": "Kanovei and Lyubetsky asked whether the perfect set property for ordinal-definable sets of reals is consistent with all reals belonging to a single $L[a]$, and whether it holds after the single Lévy collapse of $ω_1^L$ to $ω$. We give a positive consistency result for the former using Prikry's wide-tree collapse and a negative answer for the latter. The methods used for the latter also provide a negative answer to a recent question posed by Schilhan.",
+      "title": "The perfect set property for ordinal-definable sets in single-real extensions",
+      "url": "https://arxiv.org/abs/2611.40822",
       "version": 1
     },
     {
-      "arxiv_id": "2611.37189",
+      "arxiv_id": "2611.40713",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-11-27T10:18:55Z",
-      "summary": "We establish a Bochner-type classification for positive probability measures of infinite support on the unit circle whose monic orthogonal polynomials satisfy \\[ A(z)Φ_n''(z)+B(z,n)Φ_n'(z)+C_nΦ_n(z)=0, \\qquad n\\geq1, \\] where $A\\not\\equiv0$ is fixed, $°A\\leq2$, $°_z B\\leq1$, and $C_n\\in\\mathbb C$. The classification is carried out for the canonical configurations of the leading coefficient $θ(z)\\in\\{1,z,z(1-z),z^2\\}$ and, up to a common invertible complex affine change of variable, for their affine equivalents, with the transformation acting simultaneously on the differential equation and the orthogonality measure. Our approach relies on coefficient comparison, the location of the zeros of the orthogonal polynomials, and compatibility with the Szegő recurrence.",
-      "title": "The Classification of Orthogonal Polynomials on the Unit Circle Satisfying a Linear Second-Order Differential Equation with Varying Polynomial Coefficients",
-      "url": "https://arxiv.org/abs/2611.37189",
+      "published": "2026-11-30T08:59:10Z",
+      "summary": "We investigate the geometry of zero sets of ambiguity functions and its implications for short-time Fourier transform phase retrieval. We prove that every nonzero window with a bounded open zero set does phase retrieval. Moreover, we show that any bounded regular open set, after a sufficiently small rescaling and translation away from the origin, can be realized together with its reflection as the exact open zero set of an ambiguity function. This shows that phase retrieval is possible even when the ambiguity function vanishes on prescribed open sets. We also establish global geometric obstructions. For example, certain annuli around the origin cannot occur even as subsets of zero sets of Ambiguity functions. These obstructions rely on symplectic Fourier invariance and explicit Laguerre-Gaussian sign certificates. Our three main results are also formally verified in Lean 4.",
+      "title": "Prescribed holes in the time frequency plane and ptychographic phase retrieval",
+      "url": "https://arxiv.org/abs/2611.40713",
       "version": 1
     },
     {
-      "arxiv_id": "2611.36628",
+      "arxiv_id": "2611.40502",
       "categories": [
-        "math.RA"
+        "math.LO"
       ],
-      "published": "2026-11-26T20:34:56Z",
-      "summary": "A packaging system records packages, their incident units, candidate spaces, and selected families. We introduce structural packaging to specify how realized packages form assemblies: interfaces compare observations, formation relations select the admitted combinations of states, and native realization laws specify how formations produce packaged endpoints. We study when assemblies preserve local states, functional dependencies and nondependencies, and prescribed common information. We describe the composition of formation witnesses and construct, for finite presentations, the coarsest observation-preserving congruence quotient that lifts every tree witness with an arbitrary representative prescribed at one variable. For finite equational join-tree atlases with jointly separating homomorphic readouts and equal separator images, a faithful native assembly exists in the specified presentation context exactly when the matching algebra has the determination closure generated by the local charts. An ordered-pair test either supplies the required witnesses or identifies a nondependency that no compatible source can preserve. For finite Mal'cev join-tree atlases, chart coverage and exact common information at every full tree cut force the source onto the matching algebra, giving the sharp minimum source cardinality and its equality classification. For two copies of a finite group quotient with kernel of order $m\\ge2$, preservation of chart states, whole-chart determination, and exact common information has sharp minimum $m^2$ states per quotient value for group sources and $2m-1$ for relational sources. The ratio is unbounded. Further results characterize substitution of finite group fragments, determine source minima under prescribed cuts, and give witness and repair criteria for cyclic formations.",
-      "title": "Structural Packaging: Foundations, Faithful Amalgamation, and Rigidity",
-      "url": "https://arxiv.org/abs/2611.36628",
+      "published": "2026-11-30T05:46:54Z",
+      "summary": "Every nonempty binary concept class of VC dimension at most $d$ admits a labeled sample compression scheme of total size $2^{O(d)}$ which is additionally proper, i.e., its reconstruction map always returns a member of the original class.",
+      "title": "Proper sample compression schemes for VC classes",
+      "url": "https://arxiv.org/abs/2611.40502",
       "version": 1
     },
     {
-      "arxiv_id": "2611.36590",
+      "arxiv_id": "2611.40452",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-11-26T19:16:28Z",
-      "summary": "The unique product property is a group-theoretic property which provides an important combinatorial obstruction to the existence of special elements in group rings of torsionfree groups. However, it is surprisingly difficult to construct concrete examples of torsionfree groups without the unique product property. Due to their abundance of quadratic relations, structure groups of set-theoretic solutions to the Yang--Baxter equation are natural candidates for torsionfree groups without the unique product property. Acri, Lutowski and Vendramin found such structure groups using algorithms that detect subgroups isomorphic to the Promislow group, a prototypical example of a torsionfree group without the unique product property. Combining string rewriting techniques with the Garside structure of structure groups, we prove the existence of set-theoretic solutions to the Yang--Baxter equation whose structure group neither satisfies the unique product property nor contains the Promislow group.",
-      "title": "Structure groups of solutions to the Yang-Baxter equation without the unique product property",
-      "url": "https://arxiv.org/abs/2611.36590",
+      "published": "2026-11-30T05:05:51Z",
+      "summary": "Let $D$ be a division ring and let $R=D[x_1,\\ldots,x_r]$ be the ring of polynomials in $r$ central variables over $D$. We prove that, for $r\\geq 2$, $R$ is a unique factorization domain in the sense of Cohn if and only if $D$ is commutative. Moreover, if $D$ is noncommutative, then $R$ is not half-factorial. This generalizes the rational-quaternion case proved by Beauregard and the real-quaternion case proved by Skopenkov and Krasauskas.",
+      "title": "Non-Unique factorization in polynomial rings over division rings",
+      "url": "https://arxiv.org/abs/2611.40452",
       "version": 1
     },
     {
-      "arxiv_id": "2611.36189",
+      "arxiv_id": "2611.40420",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-11-26T14:49:29Z",
-      "summary": "We answer Problem 1.5 of the Kourovka Notebook for group algebras over fields of every positive characteristic. For each prime $p$ we construct a finitely presented, torsion-free, word-hyperbolic group $Γ_p$ whose group algebra is a domain over every field but embeds in no division ring when the field has characteristic $p$. The group is diffuse, which is what makes its group algebras domains, and it contains an element $w_p\\ne 1$ that every homomorphism from $Γ_p$ to the units of a division ring of characteristic $p$ sends to $1$. The obstruction is a conflict between two estimates for the ranks of certain matrices over the group algebra: finite-field interpolation bounds their total rank from above, while averaging over permutations of free generators bounds it from below unless certain group elements are identified. A second, retractive construction allows us to combine the obstructions for different primes. In one three-generated diffuse group, a single central element of infinite order dies in every division ring of positive characteristic and in every finite-dimensional linear representation over a field. Lean 4 verifies the nonembedding conclusions for the two prime-specific group algebras.",
-      "title": "Group algebras that are domains but embed in no division ring",
-      "url": "https://arxiv.org/abs/2611.36189",
+      "published": "2026-11-30T04:34:45Z",
+      "summary": "In this paper, we introduce the concept of compatible multiplicative Lie algebras and develop the cohomology theory for compatible multiplicative Lie algebras. Our primary focus is on establishing the relationship between the compatible second cohomology group and central extensions of compatible multiplicative Lie algebras.",
+      "title": "Compatible multiplicative Lie algebra",
+      "url": "https://arxiv.org/abs/2611.40420",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2611.39962",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-11-29T18:34:25Z",
+      "summary": "Ershov (1970) introduced the separation reducibility $\\leq_{sm}$ on ordered pairs of disjoint sets. A pair $(A_0,A_1)$ is $sm$-reducible to a pair $(B_0,B_1)$ iff there exists a total computable function $f$ such that $x\\in A_i$ implies $f(x) \\in B_i$. Dvornikov and Rybina (1990) investigated the structural properties of the poset $L_{sm}$ of all separation degrees. In particular, they showed that $L_{sm}$ is a dense distributive lattice. The question of the complexity of the first-order theory of $L_{sm}$ was left open in previous studies. In this paper we prove that the theory $Th(L_{sm})$ is recursively isomorphic to the second-order arithmetic.",
+      "title": "On the theory of separation degrees",
+      "url": "https://arxiv.org/abs/2611.39962",
       "version": 1
     }
   ],

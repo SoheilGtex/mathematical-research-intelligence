@@ -4,8 +4,8 @@ Automated research snapshot based on arXiv metadata.
 
 ## Research Coverage
 
-- Unique papers: **19**
-- Cross-category papers: **1**
+- Unique papers: **20**
+- Cross-category papers: **0**
 - Research categories: **4**
 
 ## Category Distribution
@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-11-27 | [Discrepancy and numerical integration for the worst measure](https://arxiv.org/abs/2611.37951) | math.CA, math.NA |
-| 2026-11-27 | [Aboutness without categoricity. On pseudo-minimal and pseudo-intrinsic fixed points](https://arxiv.org/abs/2611.37913) | math.LO |
-| 2026-11-27 | [Product Formulae with Exponentially Improved Overhead](https://arxiv.org/abs/2611.37887) | math.NA |
-| 2026-11-27 | [Stability for $K_{2}$ functor of simply-laced Chevalley groups over Laurent polynomial rings](https://arxiv.org/abs/2611.37803) | math.RA |
-| 2026-11-27 | [A power lower bound for the Hilbert numbers of planar polynomial vector fields](https://arxiv.org/abs/2611.37789) | math.CA |
-| 2026-11-27 | [Randomized versus deterministic optimization for convex and symmetric input classes](https://arxiv.org/abs/2611.37642) | math.NA |
-| 2026-11-27 | [Parallel Newton--Krylov Methods for 3D Free-Surface Flows under Strong Capillarity: A Lagrange Multiplier Approach](https://arxiv.org/abs/2611.37590) | math.NA |
-| 2026-11-27 | [Parallel Block Jacobi SVD with Variable Column Partitioning](https://arxiv.org/abs/2611.37581) | math.NA |
-| 2026-11-27 | [Efficient adversaries](https://arxiv.org/abs/2611.37552) | math.LO |
-| 2026-11-27 | [Action of derivations on subrings of polynomial rings](https://arxiv.org/abs/2611.37534) | math.RA |
+| 2026-11-30 | [Hamid Lessan's Models of Arithmetic](https://arxiv.org/abs/2611.41073) | math.LO |
+| 2026-11-30 | [A Unified High-Order Central Discontinuous Galerkin Framework with Fully Discrete Multi-Entropy Stability, Bound Preservation, and Oscillation Elimination](https://arxiv.org/abs/2611.41072) | math.NA |
+| 2026-11-30 | [Conjugation Diameters and Covering Numbers within the General Linear Family over Arbitrary Fields. I. Special Linear Diameter and Determinant Fibres](https://arxiv.org/abs/2611.41032) | math.RA |
+| 2026-11-30 | [Automorphism groups of models of set theory](https://arxiv.org/abs/2611.41031) | math.LO |
+| 2026-11-30 | [A subharmonicity principle with applications to product inequalities](https://arxiv.org/abs/2611.40994) | math.CA |
+| 2026-11-30 | [Error analysis of a conservative semi-Lagrangian scheme with higher-order interpolation for the one-dimensional advection--diffusion equation](https://arxiv.org/abs/2611.40979) | math.NA |
+| 2026-11-30 | [Instance optimality of a space-time adaptive Radau method](https://arxiv.org/abs/2611.40978) | math.NA |
+| 2026-11-30 | [A variation norm Carleson theorem for Walsh--Fourier series in UMD spaces](https://arxiv.org/abs/2611.40923) | math.CA |
+| 2026-11-30 | [Two solutions for a parametric second-order discrete problem with indefinite coefficients](https://arxiv.org/abs/2611.40915) | math.CA |
+| 2026-11-30 | [Numerical differentiation of functions on the real line using Hermite polynomials](https://arxiv.org/abs/2611.40861) | math.NA |
 
 ## Methodology
 
