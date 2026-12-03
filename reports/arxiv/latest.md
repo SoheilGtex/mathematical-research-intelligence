@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-11-30 | [Hamid Lessan's Models of Arithmetic](https://arxiv.org/abs/2611.41073) | math.LO |
-| 2026-11-30 | [A Unified High-Order Central Discontinuous Galerkin Framework with Fully Discrete Multi-Entropy Stability, Bound Preservation, and Oscillation Elimination](https://arxiv.org/abs/2611.41072) | math.NA |
-| 2026-11-30 | [Conjugation Diameters and Covering Numbers within the General Linear Family over Arbitrary Fields. I. Special Linear Diameter and Determinant Fibres](https://arxiv.org/abs/2611.41032) | math.RA |
-| 2026-11-30 | [Automorphism groups of models of set theory](https://arxiv.org/abs/2611.41031) | math.LO |
-| 2026-11-30 | [A subharmonicity principle with applications to product inequalities](https://arxiv.org/abs/2611.40994) | math.CA |
-| 2026-11-30 | [Error analysis of a conservative semi-Lagrangian scheme with higher-order interpolation for the one-dimensional advection--diffusion equation](https://arxiv.org/abs/2611.40979) | math.NA |
-| 2026-11-30 | [Instance optimality of a space-time adaptive Radau method](https://arxiv.org/abs/2611.40978) | math.NA |
-| 2026-11-30 | [A variation norm Carleson theorem for Walsh--Fourier series in UMD spaces](https://arxiv.org/abs/2611.40923) | math.CA |
-| 2026-11-30 | [Two solutions for a parametric second-order discrete problem with indefinite coefficients](https://arxiv.org/abs/2611.40915) | math.CA |
-| 2026-11-30 | [Numerical differentiation of functions on the real line using Hermite polynomials](https://arxiv.org/abs/2611.40861) | math.NA |
+| 2026-12-02 | [Least squares sampling recovery of mixed smoothness classes beyond the $L_2$ case](https://arxiv.org/abs/2612.03648) | math.NA |
+| 2026-12-02 | [Extended Turán Stability of Bessel Polynomials via Wronskians and Generalized Gamma Convolutions](https://arxiv.org/abs/2612.03642) | math.CA |
+| 2026-12-02 | [Reliable Randomized Estimators for Leverage Scores, Matrix Coherence, and Lewis Weights](https://arxiv.org/abs/2612.03630) | math.NA |
+| 2026-12-02 | [Geometry-independent closure estimates for Maubach--Traxler bisections](https://arxiv.org/abs/2612.03622) | math.NA |
+| 2026-12-02 | [Endpoint liftings of t-norms to Hutton's fuzzy unit interval](https://arxiv.org/abs/2612.03597) | math.LO |
+| 2026-12-02 | [Universal Approximation by 1-Lipschitz Networks: The Vector-Valued Case](https://arxiv.org/abs/2612.03560) | math.NA |
+| 2026-12-02 | [Wavenumber-explicit Stability and High-order Finite Element Analysis of Helmholtz Scattering with Uniaxial PML Truncation](https://arxiv.org/abs/2612.03546) | math.NA |
+| 2026-12-02 | [Leaf-restriction Hopf algebras on reduced forests and nested cumulants](https://arxiv.org/abs/2612.03509) | math.RA |
+| 2026-12-02 | [Noetherian Artin--Schelter regular algebras are domains](https://arxiv.org/abs/2612.03454) | math.RA |
+| 2026-12-02 | [A four-color counterexample to Hedetniemi's conjecture for Borel graphs](https://arxiv.org/abs/2612.03444) | math.LO |
 
 ## Methodology
 
