@@ -4,8 +4,8 @@ Automated research snapshot based on arXiv metadata.
 
 ## Research Coverage
 
-- Unique papers: **20**
-- Cross-category papers: **0**
+- Unique papers: **19**
+- Cross-category papers: **1**
 - Research categories: **4**
 
 ## Category Distribution
@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-02 | [Least squares sampling recovery of mixed smoothness classes beyond the $L_2$ case](https://arxiv.org/abs/2612.03648) | math.NA |
-| 2026-12-02 | [Extended Turán Stability of Bessel Polynomials via Wronskians and Generalized Gamma Convolutions](https://arxiv.org/abs/2612.03642) | math.CA |
-| 2026-12-02 | [Reliable Randomized Estimators for Leverage Scores, Matrix Coherence, and Lewis Weights](https://arxiv.org/abs/2612.03630) | math.NA |
-| 2026-12-02 | [Geometry-independent closure estimates for Maubach--Traxler bisections](https://arxiv.org/abs/2612.03622) | math.NA |
-| 2026-12-02 | [Endpoint liftings of t-norms to Hutton's fuzzy unit interval](https://arxiv.org/abs/2612.03597) | math.LO |
-| 2026-12-02 | [Universal Approximation by 1-Lipschitz Networks: The Vector-Valued Case](https://arxiv.org/abs/2612.03560) | math.NA |
-| 2026-12-02 | [Wavenumber-explicit Stability and High-order Finite Element Analysis of Helmholtz Scattering with Uniaxial PML Truncation](https://arxiv.org/abs/2612.03546) | math.NA |
-| 2026-12-02 | [Leaf-restriction Hopf algebras on reduced forests and nested cumulants](https://arxiv.org/abs/2612.03509) | math.RA |
-| 2026-12-02 | [Noetherian Artin--Schelter regular algebras are domains](https://arxiv.org/abs/2612.03454) | math.RA |
-| 2026-12-02 | [A four-color counterexample to Hedetniemi's conjecture for Borel graphs](https://arxiv.org/abs/2612.03444) | math.LO |
+| 2026-12-03 | [Entropy-conservative DGSEM for the multi-fluid 5-moment Vlasov-Maxwell-GLM equations](https://arxiv.org/abs/2612.06263) | math.NA |
+| 2026-12-03 | [Matrix Factorisation Techniques for Path Signatures](https://arxiv.org/abs/2612.06256) | math.NA |
+| 2026-12-03 | [Pointed Hopf algebras over non-abelian groups with decomposable braidings, II](https://arxiv.org/abs/2612.06253) | math.RA |
+| 2026-12-03 | [Further results on everywhere divergent Fourier series](https://arxiv.org/abs/2612.06220) | math.CA |
+| 2026-12-03 | [Differentiable 3D Quantum Transport Beyond Potentials](https://arxiv.org/abs/2612.06186) | math.NA |
+| 2026-12-03 | [The nonnegative inverse eigenvalue problem of order four via invariant quadrilaterals](https://arxiv.org/abs/2612.06145) | math.RA |
+| 2026-12-03 | [A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks](https://arxiv.org/abs/2612.06084) | math.RA |
+| 2026-12-03 | [Matrices over common meadows](https://arxiv.org/abs/2612.06058) | math.LO, math.RA |
+| 2026-12-03 | [Randomized Incremental Tensor Train Decomposition with Applications to Dynamic Mode Decomposition](https://arxiv.org/abs/2612.06048) | math.NA |
+| 2026-12-03 | [An Elman-type bound for flexible GMRES](https://arxiv.org/abs/2612.06045) | math.NA |
 
 ## Methodology
 
