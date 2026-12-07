@@ -1,213 +1,223 @@
 {
   "papers": [
     {
-      "arxiv_id": "2612.06263",
+      "arxiv_id": "2612.07839",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-03T18:48:33Z",
-      "summary": "We show that the multi-fluid 5-moment Vlasov-Maxwell system with Generalized Lagrange Multiplier (GLM) divergence cleaning can be rewritten into a form using the entropy as conservative variable so that the total energy of the system serves as a mathematical entropy. We further derive a source term correction for the fluid entropies proportional to the electric field Lagrange multiplier to make the system energy-conservative. Using this, we derive a Discontinuous Galerkin Spectral Element Method (DGSEM) conserving this mathematical entropy by introducing a new energy-conservative flux and using the flux-differencing form of the DGSEM. We verify the properties of the new formulation and scheme with numerical results.",
-      "title": "Entropy-conservative DGSEM for the multi-fluid 5-moment Vlasov-Maxwell-GLM equations",
-      "url": "https://arxiv.org/abs/2612.06263",
+      "published": "2026-12-04T17:21:23Z",
+      "summary": "We present Stochastic-LegONet, a rank-adaptive, structure-preserving method for time-dependent partial differential equations with random inputs. The equation is assembled from reusable blocks: scalar generators, learned once and then frozen, act through coefficient ports that carry the random input, so that the same generators serve different equations and probability laws without retraining. All blocks advance one low-rank factorization of the weighted ensemble, whose physical and stochastic bases adapt within every block action. Paired enrichment adds the directions that are new in both bases, which one-sided basis updates miss within a splitting substep. Dissipative and Hamiltonian blocks keep the decay or conservation of their generators after recompression, up to explicit tolerances. For Hamiltonian blocks, cotangent enrichment and a minimum-norm skew correction reduce the mismatch between the reduced and Galerkin fields. We prove a first-order finite-horizon error bound that separates the block approximation, closure, mismatch, integration, and recompression errors. On Allen-Cahn, Burgers, and advection-diffusion-reaction problems with up to $60$ random dimensions, two frozen generators give terminal state errors below $0.9\\%$ relative to the full ensemble in the three rollout comparisons, lower terminal errors than Fourier neural operator and DeepONet time-steppers trained for each problem, and speedups of $5.04$-$19.2\\times$. In the Allen-Cahn sample-size study, peak GPU memory is reduced by factors of $4.14$-$6.30$.",
+      "title": "Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks",
+      "url": "https://arxiv.org/abs/2612.07839",
       "version": 1
     },
     {
-      "arxiv_id": "2612.06256",
+      "arxiv_id": "2612.07833",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-03T18:45:13Z",
-      "summary": "Path signature transforms have become an increasingly popular tool in the analysis of sequential data. Efficient computation is essential for their use in practical applications. We propose algorithms based on matrix multiplication for the computation of truncated signatures and individual signature coefficients. For a path with $n$ linear segments in fixed dimension $d\\geq2$, the forward and backward passes for its depth-$m$ truncated signature each use $\\mathcal{O}_d(nd^{(ω-1)m/2})$ arithmetic operations when $m\\geq2$ and $n\\geq d^{m/2}$, assuming that $q \\times q$ matrices can be multiplied in $\\mathcal{O}(q^ω)$ operations for some $2<ω<3$. The algorithm achieves an asymptotic speedup as $m\\to\\infty$ over Horner's algorithm, which requires $\\mathcal{O}(nd^m)$ operations. For a single level-$m$ coefficient, our proposed algorithm uses $\\tfrac12 nm^2+\\mathcal{O}(nm)$ multiplications, compared to $nm^2+\\mathcal{O}(nm)$ for Horner's recurrence. We derive backpropagation algorithms for our methods and compare their performance with Horner's algorithm on CPU and GPU.",
-      "title": "Matrix Factorisation Techniques for Path Signatures",
-      "url": "https://arxiv.org/abs/2612.06256",
+      "published": "2026-12-04T17:14:03Z",
+      "summary": "This paper presents subnetwork sweeping, a method to simulate stiff and metastable continuous-time Markov chains by sampling exact first exits from adaptively chosen subnetworks. By integrating, or sweeping, over the internal dynamics, we bypass long sequences of jumps without enumerating the full state space. As in finite-state projection, calculation is local to a finite subset but relies purely on linear solves (rather than exponentiation) and yields subnetworks which naturally adapt to the probability flow. Resolvent calculations neatly allow for reconstruction of time-dependent distributions via numerical Laplace inversion and composition. For populations of many walkers, we develop an unpivoted LU factorization to sample a two-stage Markov chain in two passes through the factors, processing all walkers concurrently. Finally, we derive a submodular residence-time loss to efficiently guide the choice of which states to remove. We demonstrate the accuracy and scalability of our methods on a variety of stochastic reaction networks and master equations.",
+      "title": "Subnetwork sweeping of continuous-time Markov chains",
+      "url": "https://arxiv.org/abs/2612.07833",
       "version": 1
     },
     {
-      "arxiv_id": "2612.06253",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-03T18:44:13Z",
-      "summary": "We describe all finite-dimensional pointed Hopf algebras over non-abelian groups whose infinitesimal braiding is one of two Yetter-Drinfeld modules related by the Weyl groupoid; each of them decomposes as the sum of two simple objects, the one attached to the transpositions of $\\mathbb{S}_3$ and a two-dimensional one, and its Nichols algebra has dimension $2304$. We give a minimal presentation by generators and relations of the corresponding Nichols algebras and show that the Andruskiewitsch-Schneider Conjecture holds for these pointed Hopf algebras. Finally, we compute all the liftings, and prove that all of them are cocycle deformations of the corresponding bosonizations.",
-      "title": "Pointed Hopf algebras over non-abelian groups with decomposable braidings, II",
-      "url": "https://arxiv.org/abs/2612.06253",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.06220",
+      "arxiv_id": "2612.07774",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-03T18:28:23Z",
-      "summary": "Let a function $\\varphi\\colon[0,\\infty)\\to[0,\\infty)$ and a sequence $ψ(m)$ be such that $\\varphi(u)/u$ is nondecreasing, $ψ(m)\\geq1$ and $\\varphi(m)ψ(m)=o(m\\sqrt{\\log m})$ as $m\\to\\infty$. We show that there exists $f\\in L(\\mathbb T)$ such that $$ \\int_{\\mathbb T}φ(|f(x)|)dx <\\infty $$ and $\\varlimsup_{m\\to\\infty}S_m(f,x)/ψ(m)=+\\infty$ for every $x\\in\\mathbb T$, where $S_m(f,x)$ is the $m$-th partial sum of the Fourier series of $f$. This improves upon several previously known results.",
-      "title": "Further results on everywhere divergent Fourier series",
-      "url": "https://arxiv.org/abs/2612.06220",
+      "published": "2026-12-04T16:39:49Z",
+      "summary": "We develop a Fourier restriction approach to cubic Weyl sums that exploits arithmetic features of the frequencies beyond their curvature. We prove sharp ninth-moment estimates for arbitrary complex coefficients, with mixed $\\ell^2$--$\\ell^\\infty$ control, and sharp eighth-moment estimates on the high-amplitude set, with coefficients measured in $\\ell^4$. The estimates are sharp in the summation length $N$, up to $C_εN^ε$ factors. The proof connects the circle method with the high-low approach to Fourier decoupling, bringing Wooley's lifting argument into a Fourier restriction framework. This connection allows us to handle general coefficients at the odd exponent nine, where the usual even-moment comparison with the unweighted sum is unavailable. The high-low framework also identifies a concrete estimate that would imply the full eighth-moment bound for bounded coefficients. Partial verification of this estimate yields the high-amplitude eighth-moment result.",
+      "title": "Sharp $L^9$ and high-amplitude $L^8$ estimates for two-dimensional cubic Weyl sums with general coefficients",
+      "url": "https://arxiv.org/abs/2612.07774",
       "version": 1
     },
     {
-      "arxiv_id": "2612.06186",
+      "arxiv_id": "2612.07710",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-03T18:10:30Z",
-      "summary": "The design variables of a nanoscale electron device are mostly material and geometric: layer thicknesses, alloy compositions and cross-sections. Gradient-based design therefore needs derivatives of the transmission with respect to these quantities, whereas existing differentiable transport solvers act on potentials or tight-binding matrix elements in one, two or atomistic dimensions. We develop a three-dimensional finite-volume NEGF solver whose transmission is differentiated exactly, as a discrete model, with respect to the effective-mass field, the cell widths and interface positions, the lead parameters and the device-lead coupling. Leads whose mass varies across the cross-section are solved exactly and differentiated through Stein equations that diagonalise in a transverse basis. The recursive adjoints need 16 times less memory than automatic differentiation, and all derivatives agree with finite differences. In a resonant-tunnelling nanowire, optimising interface positions outperformed composition-only optimisation in all 20 paired runs. Code and data are available at https://github.com/eshwarRA/diff-negf-3d",
-      "title": "Differentiable 3D Quantum Transport Beyond Potentials",
-      "url": "https://arxiv.org/abs/2612.06186",
+      "published": "2026-12-04T15:55:56Z",
+      "summary": "Frequency-domain ultrasound and electrical impedance tomography require the gradient of a misfit summed over many experiments at each iteration, yet standard adjoint methods form forward and adjoint volume fields per experiment. Because sources and receivers occupy only a few grid unknowns, the ports, measurements depend on the medium solely through the port Schur complement. We present PORTER, which reduces interior unknowns to the ports along a nested-dissection tree and propagates a port-sized seed down that tree. Contracting the experiment outer products once at the root avoids volume fields and removes the experiment count from dense front work. We prove exact equivalence to the discrete adjoint, model where to take the experiment sum, and derive rounding bounds motivating selective factor routing through about 1% of fronts at about 4% extra core solver time. On 512-source clinical ultrasound (801-by-801 grid, 180 updates), PORTER runs 19.7 times faster in core time than a GPU sparse direct adjoint, finishing in about 25 s on an A100 versus 43 min for public block-LU code. On simulated cases, raising sources eightfold (128 to 1024) adds only 1.4% to core time and widens the speedup over the direct adjoint from 4.8 to 32.7 times; impedance tomography runs up to 2.2 times faster. Port-preserving tree differentiation thus offers a practical exact-gradient solver for two-dimensional multi-experiment inversion.",
+      "title": "Reverse-Mode Differentiation through Port-Preserving Elimination Trees for Multi-Experiment Inverse Problems",
+      "url": "https://arxiv.org/abs/2612.07710",
       "version": 1
     },
     {
-      "arxiv_id": "2612.06145",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-03T17:40:45Z",
-      "summary": "We give a new constructive proof of the known solution of the nonnegative inverse eigenvalue problem (NIEP) for $n=4$. It decides which lists of four complex numbers occur as spectra of nonnegative $4\\times4$ matrices and constructs a matrix for each realizable list. With Perron root $1$ and a fixed nonreal pair $z,\\bar z$, the possible fourth eigenvalues $t$ form a closed interval whenever they exist. For $\\Re z<-1/2$, take a stochastic realization $A$ and an eigenvector $q$ satisfying $Aq=zq$. Its four coordinates are the vertices of a convex polygon that multiplication by $z$ sends into itself. Each diagonal expresses the point of intersection as a weighted average of its endpoints. Write each pair of weights in the four vertex positions, with zeros at the other two vertices. Subtracting the rows gives a left eigenvector for $t$. Its signs identify two principal blocks. Their determinants give a scalar inequality from which we construct a realizing matrix. For such $z$, whenever the interval is nonempty, any stochastic realization at the upper endpoint gives the entire interval down to trace zero by varying the row weights on the same quadrilateral. If the upper endpoint has positive trace, equality in the determinant bound forces exactly one positive entry from each opposite pair to the other in every stochastic realization. We locate these entries and use an explicit cubic in each endpoint matrix to obtain a second stochastic matrix on the same vertices.",
-      "title": "The nonnegative inverse eigenvalue problem of order four via invariant quadrilaterals",
-      "url": "https://arxiv.org/abs/2612.06145",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.06084",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-03T17:09:40Z",
-      "summary": "An important problem in the surgical treatment of focal epilepsy is to distinguish regions involved in seizure generation from those recruited during propagation. Neural fragility and source-sink analysis approach this problem through the sensitivity of network dynamics to perturbations and the distribution of incoming and outgoing influences, respectively. We develop a mathematical framework for EEG networks described by vector autoregressive processes of order $p$. Their companion representation on a channel-delay space allows us to study neural fragility, source-sink organization, spectral localization and propagation within a common setting. We distinguish the regions in which dynamical modes are expressed, those through which they can be preferentially excited, and those whose interactions contribute to network stability. We examine the dependence of these quantities on temporal delays and the effects of removing or restoring selected interactions. The algebra generated by the lag operators describes the dependence of propagation on the order and composition of delayed interactions. Exterior powers of response operators distinguish the magnitude of a response from the number of independent directions along which it is transmitted. Clifford algebra provides a geometric representation of directed interactions and spectral subspaces, while strongly connected components of the companion graph separate recurrent dynamics from intercomponent transmission. The framework recovers first-order constructions when $p=1$ and extends them to networks with arbitrary finite memory. It suggests new directions for the study of seizure initiation, maintenance and propagation, and introduces quantities of potential interest for seizure prediction, localization of the seizure onset zone and prediction of surgical outcomes.",
-      "title": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks",
-      "url": "https://arxiv.org/abs/2612.06084",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.06058",
-      "categories": [
-        "math.LO",
-        "math.RA"
-      ],
-      "published": "2026-12-03T16:51:07Z",
-      "summary": "Common meadows are commutative and associative structures with two operations (addition and multiplication) with additive and multiplicative identities and for which inverses are total. The inverse of zero in a common meadow is an error term \\(\\mathbf{a}\\) which is absorbent for both operations. We consider sets of matrices over a common meadow $M$ and study their properties, comparing them to the usual properties of matrices over a field. We show that many of these properties are either the same or tame adaptations where some additional ``error terms\" may appear.",
-      "title": "Matrices over common meadows",
-      "url": "https://arxiv.org/abs/2612.06058",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.06048",
+      "arxiv_id": "2612.07698",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-03T16:47:15Z",
-      "summary": "We consider the problem of incrementally updating the Tensor Train (TT) decomposition of tensors in the streaming setting, without forming the full tensor. This paper proposes two new randomized algorithms for processing tensors in batches: a fixed-rank method and an adaptive one. In comparison to existing methods, our algorithms rather than only expanding the basis, they can also change it, allowing for lower TT ranks and reducing the loss of orthogonality. We introduce a new partial contractions algorithm for sketching tensors not given in TT format. The main application is to Dynamic Mode Decomposition (DMD), which, combined with our method, results in streaming Tensor Train Dynamic Mode Decomposition (sTT-DMD). Unlike its matrix counterpart, sTT-DMD can efficiently process high-dimensional snapshots that are too large for matrix based streaming DMD. Using snapshots from 2D and 3D simulations, we show the speedup achieved by sTT-DMD. For the 3D case, we show that the matrix streaming DMD methods exceed a $10^{3}$ second time limit when 1000 or more snapshots are considered in the accumulation matrix. In contrast, sTT-DMD is able to process snapshot sets for moderately sized batches in a streaming way and yields consistently low residuals. We show the performance of our fixed-rank and adaptive methods with numerical experiments, including tensors obtained by sampling multivariate functions on tensor-product grids. Compared to existing streaming Tensor Train approaches, our adaptive algorithm achieves up to $20\\times$ speedup and $80-100 \\times$ higher compression compared to TT-ICE while obtaining the desired level of accuracy. Our fixed-rank method obtains around $8\\times$ speedup while keeping the relative error several orders of magnitude lower than other algorithms.",
-      "title": "Randomized Incremental Tensor Train Decomposition with Applications to Dynamic Mode Decomposition",
-      "url": "https://arxiv.org/abs/2612.06048",
+      "published": "2026-12-04T15:51:37Z",
+      "summary": "The Kirchhoff index is a graph invariant that quantifies the connectedness of a network and finds applications in areas such as transportation, power grids, and social network analysis. Its computation requires evaluating the trace of the Moore-Penrose pseudoinverse of a graph Laplacian. The computational cost of an explicit calculation scales up to cubically with the number of nodes, making it infeasible for large graphs. We investigate stochastic trace estimation methods to approximate the Kirchhoff index, achieving a balance between accuracy and computational cost. The Hutchinson estimator, when combined with efficient linear solvers such as Lean Algebraic Multigrid, can substantially reduce computational demand. To further reduce variance and cost, we explore multilevel trace estimators derived from multilevel Monte Carlo techniques. Two different, novel strategies for defining estimator levels when computing the Kirchhoff index are developed: truncated solvers and the multilevel exploitation of algebraic multigrid hierarchies. The performance of the estimators is evaluated on a diverse set of synthetic and real-world graphs representing various structures and sizes. The multilevel approach achieves a significant cost reduction for graphs such as large three-dimensional Delaunay triangulations. The numerical experiments highlight the strong dependence of estimator efficiency on the graph structure.",
+      "title": "Stochastic Multilevel Trace Estimation for the Kirchhoff Index",
+      "url": "https://arxiv.org/abs/2612.07698",
       "version": 1
     },
     {
-      "arxiv_id": "2612.06045",
+      "arxiv_id": "2612.07684",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-03T16:44:21Z",
-      "summary": "Flexible GMRES (FGMRES) is an iterative solver for systems of linear equations with inexact or iterative preconditioning. Despite its widespread use, rigorous convergence guarantees for FGMRES remain limited compared with those available for standard GMRES. We extend the classical field-of-values convergence bound of Elman to FGMRES when the variable preconditioners approximate a fixed reference preconditioner. We prove that sufficiently accurate applications of the reference preconditioner guarantee geometric convergence of FGMRES. We also provide explicit bounds on the admissible preconditioning errors and characterize the sharpest guaranteed contraction factor obtainable within our framework. Numerical experiments illustrate the theoretical findings and demonstrate the benefits of controlling the variation among the preconditioners.",
-      "title": "An Elman-type bound for flexible GMRES",
-      "url": "https://arxiv.org/abs/2612.06045",
+      "published": "2026-12-04T15:46:54Z",
+      "summary": "We consider the $h$-, $p-$, and $hp$-versions of the finite element method (FEM) applied to Helmholtz scattering problems with wavenumber $k\\gg 1$, the radiation condition approximated by a Cartesian PML, and scatterer consisting of arbitrary Dirichlet, Neumann, or transparent obstacles and variable wave speeds. We prove i) the natural error bounds for $h$-FEM with any polynomial degree in the preasymptotic regime, and (ii) if the boundary of the scatter, $\\partialΩ_-$, and any interfaces, $Γ_{\\rm p}$, are Gevrey regular, all coefficients are Gevrey regular at $\\partialΩ_-\\cupΓ_{\\rm p}$ together with their normal derivatives, and the solution operator is polynomial bounded in $k$ then both the $hp$- and $p$-FEM are quasioptimal whenever $(hk/p)$ is sufficiently small and $p\\geq 1+ε\\log (1+k)$.",
+      "title": "Frequency-explicit error analysis for the Helmholtz FEM with a Cartesian PML",
+      "url": "https://arxiv.org/abs/2612.07684",
       "version": 1
     },
     {
-      "arxiv_id": "2612.06010",
+      "arxiv_id": "2612.07617",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-03T16:22:32Z",
-      "summary": "We study the non-self-adjoint operator $P_n = -\\partial_x^2 + i\\,x^{2n+1}$ on $L^2(\\mathbb{R})$. K. C. Shin showed that its eigenvalues are real. We prove that they are algebraically simple, and that the argument of a cross-ratio of Sibuya's solutions counts them exactly. As a consequence, the $j$-th eigenvalue, numbered from $j = 0$, satisfies, at leading order, the Bohr-Sommerfeld rule of index $j$, and the counting function differs from its Weyl term by at most $1/2$ plus a term that tends to $0$. These results rely on a geometric formulation in terms of the projective configuration of Sibuya's solutions. A symmetrized cross-ratio of this configuration is, up to a constant, the inverse of a product of Blaschke factors, and equals $1$ at every eigenvalue. We show that it cannot equal $1$ outside the real axis. Shin's proof of reality proceeds by induction on intermediate eigenvalue problems, posed in pairs of symmetric Stokes sectors. It thus amounts to placing the poles of this cross-ratio in a half-plane. For $P_n$ and for all these intermediate problems, the monotonicity of its argument on the real axis yields the simplicity of the zeros of the spectral determinants, and a formula for each counting function. It follows that the Krein signature of the eigenvalues of $P_n$ alternates, and so does its analogue for the intermediate problems. With the same method, we consider the potential $i\\,(x^3 + α\\,x)$, and we extend the reality and the simplicity of its spectrum to $α> -2.4364$, beyond the case $α\\ge 0$ treated by Shin.",
-      "title": "Odd PT-symmetric oscillators: counting and reality of the spectrum through cross-ratios",
-      "url": "https://arxiv.org/abs/2612.06010",
+      "published": "2026-12-04T15:08:43Z",
+      "summary": "Given only the three-term recurrence coefficients of an orthogonal polynomial family, we seek a map $X$ and a Pearson pair $(φ,ψ)$ for which its functional is classical. We first recover candidates. For ordinary quadratic and $q$-quadratic maps, including affine and $q$-linear maps, the first recurrence coefficients express all parameters in terms of one or two unknowns. Later coefficients give polynomial equations for these unknowns, which in the $q$ case include the parameter of the map itself. We then test the candidates against the full recurrence or the Pearson moment equations. For complete finite input, finitely many moments give an exact test. The resulting algorithms explain calculations in the second paper of this series. Applications recover Pearson equations for recurrences from Mellin transforms, continued fractions and scattering, and determine the classical parameter ranges for two power-associated recurrences. For Alhaidari's first infinite family we exclude ordinary and non-root-of-unity $q$-maps. Its symmetric specialisations admit the alternating description studied in the first paper of the series.",
+      "title": "The manufacture of examples III: algorithms for identifying classical orthogonal polynomials",
+      "url": "https://arxiv.org/abs/2612.07617",
       "version": 1
     },
     {
-      "arxiv_id": "2612.05994",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-03T16:10:17Z",
-      "summary": "We prove that every central division algebra of degree 5 is cyclic. More precisely, we construct a noncentral element whose fifth power is central, which is sufficient by Albert's cyclicity criterion.",
-      "title": "Division algebras of degree 5 are cyclic",
-      "url": "https://arxiv.org/abs/2612.05994",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.05967",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-03T15:54:44Z",
-      "summary": "A non-modular inversion formula for the Lambert series $\\sum\\limits_{n=1}^{\\infty}\\displaystyle\\frac{\\log^k(n)}{e^{ny}-1}$ is derived for any $k\\in\\mathbb{N}\\cup\\{0\\}$. It transforms the sum into an infinite series involving generalized digamma functions $ψ_j(w)$. An asymptotic expansion of the Lambert series as $y\\to0$ is obtained as an application of this result, which, in turn, is used to derive the asymptotic estimate of the integral $ \\int_{0}^{\\infty}ζ^{(m)}\\left(\\frac{1}{2}-it\\right)ζ^{(k)}\\left(\\frac{1}{2}+it\\right)e^{-δt}\\, dt$ as $δ\\to0$. An explicit formula for the Taylor coefficients of the Mittag-Leffler function $E_{2,b}(z)$, expanded in power series around $b=1$, is found for the first time. A unifying thread in all of these endeavors is the integral $\\displaystyle\\int_{0}^{\\infty}\\frac{t\\cos(xt)\\log^{k}(t)}{t^2+w^2}\\, dt$, which is the continuous analogue of the series considered by Landau and Deninger in their studies on the evaluation of $L'(1, χ)$, where $L(s, χ)$ is the rational $L$-function associated to an even Dirichlet character $χ$. Several supplementary results, which are interesting in their own right, are established along the way.",
-      "title": "An inversion formula for the Lambert series of $\\log^k(n)$, a mean-value theorem, and the Mittag-Leffler function $E_{2,b}(z)$",
-      "url": "https://arxiv.org/abs/2612.05967",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.05950",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-03T15:45:28Z",
-      "summary": "Motivated by our work on one-parameter and Zygmund area functions (arXiv:2611.39248), we study the vertical Poisson $g$-function through cones of shrinking aperture. In dimensions $n=1,2,3$, the best constant in $\\|f\\|_p\\le C\\|g(f)\\|_p$ has order $\\sqrt p\\,(\\log\\log p)^{n/2}$ as $p\\to\\infty$. For each fixed $n\\ge4$, the reverse constant also grows faster than $\\sqrt p$. Together these results give a negative answer to Quanhua Xu's question [2022, J. Funct. Anal., Problem 5] for the Poisson kernel in every dimension. We also study the normalized Poisson area function obtained by averaging $|t\\partial_t P_t f|^2$ over each horizontal section $B(x,αt)$ of the cone. For $n=1,2,3$ and all sufficiently large $p$, its best reverse $L^p$ constant is comparable to $\\sqrt p\\,\\min\\{α^{-1},\\log\\log p\\}^{n/2}$, uniformly for $0<α\\le1$. Thus the reverse constant reaches the vertical order when the aperture shrinks to the scale $1/\\log\\log p$.",
-      "title": "An iterated logarithm in sharp lower $L^p$ estimates for the vertical Poisson $g$-function",
-      "url": "https://arxiv.org/abs/2612.05950",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.05899",
+      "arxiv_id": "2612.07590",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-03T15:23:16Z",
-      "summary": "The 3-valued logics of Kleene and McCarthy are among the most widely used frameworks for reasoning about partial recursive predicates in theoretical computer science. From the perspective of algebraic logic, these logics correspond to the varieties of Kleene lattices and Mc-Carthy algebras, respectively. However, the relationships between these algebraic structures have remained relatively underexplored. In this paper, we provide constructions that yield (partial) mappings from the variety of Kleene lattices to the variety of McCarthy algebras, and back. In particular, we show that the algebraic category of Kleene lattices is equivalent to a subcategory of the category of McCarthy algebras, and that every object of a category of ordered algebras based on McCarthy algebras is a colimit of its substructures from a corresponding category based on Kleene lattices.",
-      "title": "A categorical relationship between McCarthy algebras and Kleene lattices",
-      "url": "https://arxiv.org/abs/2612.05899",
+      "published": "2026-12-04T14:52:07Z",
+      "summary": "The Euler bracket of a graded commutative algebra gives products in unequal degrees. We recover equal-degree products by cancellation against a lifted homogeneous element whose image is regular. For a standard graded algebra $R$, this identifies the functor of marked bracket quotients onto symmetric algebras of line bundles with the functor of points of $\\Proj R$, including over nonreduced bases. Stable kernels describe the fixed scheme of a graded automorphism. Normalized iterated brackets also test homogeneous relations in bounded degree. The accompanying Lean~4 package verifies the coefficient identities for the bracket, its regular twists, multiplication recovery and weighted-word evaluation. We give the chart proof of the $\\Proj$ identification in the text.",
+      "title": "The Euler Bracket and \\texorpdfstring{$\\Proj$}{Proj}",
+      "url": "https://arxiv.org/abs/2612.07590",
       "version": 1
     },
     {
-      "arxiv_id": "2612.05824",
+      "arxiv_id": "2612.07548",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-04T14:29:17Z",
+      "summary": "For each finite-dimensional complex simple Lie algebra $\\mathfrak g$, we realize the generalized electrical Lie algebras of edge type with arbitrary edge parameters as Lie subalgebras of $\\mathfrak g$. In simply laced types, we classify ordered triangular tuples whose entries in the minimal nilpotent orbit and commute at nonadjacent vertices. The variety of such tuples is explicitly isomorphic to the product of the negative maximal unipotent group and the affine space of edge parameters. For every simply connected algebraic group $G$ whose Lie algebra is $\\mathfrak g$, the conjugates of electrical Lie subalgebras constructed in this paper under $G$ form a closed subvariety of the Grassmannian $\\operatorname{Gr}_N(\\mathfrak g)$. This subvariety is isomorphic as a $G$-variety to the model wonderful variety of $G$. We describe its the boundary divisors and $G$-orbits. In every finite-dimensional irreducible $\\mathfrak g$-module, the subspace of vectors annihilated by one of these subalgebra is one-dimensional.",
+      "title": "Generalized Electrical Lie Algebras and Model Wonderful Varieties",
+      "url": "https://arxiv.org/abs/2612.07548",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.07515",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-03T14:39:35Z",
-      "summary": "Settle is a new proof assistant designed to be suitable for writing mathematics lectures. Its input uses Python, one of the most popular coding languages. Its output is a usual mathematical text (rendered using LaTeX). The text in the output is generated in parallel with the proof being checked; that is, what the students see is exactly what was checked. Apart from being user-friendly, Settle is also powerful, and this is what we test in this paper. We present case studies including sample lectures on vector spaces and a term's worth of lectures proving both versions of Menger's theorem from the definitions of graphs and paths, in about 3,200 checked steps.",
-      "title": "The Settle proof assistant: we can formalise every lecture",
-      "url": "https://arxiv.org/abs/2612.05824",
+      "published": "2026-12-04T14:02:26Z",
+      "summary": "For each function $f\\in {}^ωω$ diverging to infinity, we construct a directed scheme of $σ$-ideals $\\vec{\\mathcal{N}}^f=\\langle\\mathcal{N}_I^f\\colon I\\in\\mathbb{I}\\rangle$ on the Cantor space whose intersection is the null-additive ideal $\\mathcal{N\\!A}$. By establishing connections with density ideals and localization cardinals, we show that the additivity and cofinality of each proper ideal $\\mathcal{N}_I^f$ coincide with those of the null ideal, and characterize the minimum of their uniformity numbers and the supremum of their covering numbers. Furthermore, we show that the cofinality of $\\mathcal{N\\!A}$ can be strictly below the continuum and establish the simultaneous separation of the four cardinal characteristics of all proper ideals in both the null-additive and meager-additive directed schemes, as well as those of the meager ideal and the $σ$-ideal generated by closed null sets.",
+      "title": "Directed schemes of ideals and cardinal characteristics, II: the null additive ideal",
+      "url": "https://arxiv.org/abs/2612.07515",
       "version": 1
     },
     {
-      "arxiv_id": "2612.05777",
+      "arxiv_id": "2612.07478",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-03T14:18:39Z",
-      "summary": "Understanding complex processes requires more than tracing individual state transitions. It depends on recognizing how system states are coordinated and how qualitative changes emerge from systemic interactions. Many established analytical approaches rely on predefined state descriptions or continuous geometric representations. These choices are not independent of the analyst's intention because selecting and constructing features already involves deciding which aspects of the process should be distinguished. For this reason, we treat the creation of features as an essential part of the analysis and view it as a step that must be guided by knowledge about the system under study. To capture this idea, we construct a mathematical framework that models how logical rules can be formed from descriptions of the process and how these descriptions determine the subsets used to characterize state transitions. This framework focuses on the organization of state properties and enables a principled description of transitions based on finite observations without presupposing determinism or predefined parametrizations. To illustrate its applicability, we apply it to a biochemical case study involving molecular dynamics simulations of the protein PTP1B. The framework sharpens the identification and interpretation of conformational transitions by expressing state changes through logical relations that highlight structural dependencies within the system. Overall, this set based perspective provides a compact and interpretable way to analyze complex dynamical systems and offers a promising route for extracting qualitative insight from high dimensional biomolecular simulations.",
-      "title": "Understanding the Logic Behind Observed Processes",
-      "url": "https://arxiv.org/abs/2612.05777",
+      "published": "2026-12-04T13:43:10Z",
+      "summary": "We study the occurrence of prescribed Mumford-Tate groups in algebraic families of abelian varieties. Let $V\\subset\\mathcal{A}_g$ be an irreducible Hodge-generic subvariety defined over a number field, and let $Z$ be a special subvariety of complementary dimension. We prove that the isolated intersection points of $V$ with Hecke translates of $Z$ whose Mumford-Tate group is conjugate over $\\mathbb{Q}$ to the Mumford-Tate group of $Z$ are analytically dense in $V$. Moreover, outside the anomalous locus, such points have asymptotic proportion one among the distinct intersection points arising from Hecke correspondences of degree at most $D$, as $D$ tends to infinity. The proof compares a sub-polynomial arithmetic upper bound for atypical points with a polynomial geometric lower bound. Possibly of independent interest, we obtain a generalization of the Masser-Wüstholz endomorphism estimates and a height bound for Hecke correspondences extending classical estimates of Mahler and Cohen. We also give applications to Jacobians and intermediate Jacobians.",
+      "title": "On the likelihood of likely intersections",
+      "url": "https://arxiv.org/abs/2612.07478",
       "version": 1
     },
     {
-      "arxiv_id": "2612.05424",
+      "arxiv_id": "2612.07318",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-04T11:24:43Z",
+      "summary": "In recent years, Smythe introducted the equivalence of generics relation, which measures the complexity of separating generic extensions by distinct generic filters for a particular forcing. Hyperfiniteness is an important regularity property of Borel equivalence relations. Smythe asked which classical forcing notions adding reals yield a hyperfinite relation. Work of Chen, De Bondt, and Smythe has shown that nearly every such notion is hyperfinite, with the sole expection of Random real forcing. However, the methods in these works did not settle the case of Mathias forcing. In this paper, we confirm that Mathias forcing yields a hyperfinite relation.",
+      "title": "Mathias Forcing and Hyperfiniteness",
+      "url": "https://arxiv.org/abs/2612.07318",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.07316",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-03T10:27:21Z",
-      "summary": "We prove that a compact set in $\\mathbb R^n$ is removable for continuous $W^{1,n}$ functions if and only if it is countably negligible for extremal distances (CNED). This gives an affirmative answer to a problem posed by the author. Combining this characterization with recent results of OpenAI, we show that for compact sets in the plane, conformal removability, the CNED property, and removability for continuous $W^{1,2}$ functions are equivalent. We also prove that every compact conformally non-removable set contains a compact totally disconnected subset that is itself conformally non-removable. Finally, we show that the union of two compact conformally removable sets is conformally removable and that conformal removability is a local notion.",
-      "title": "CNED sets and Sobolev removability",
-      "url": "https://arxiv.org/abs/2612.05424",
+      "published": "2026-12-04T11:23:33Z",
+      "summary": "Let $\\mathbb H^n$ $(n\\geq 2)$ be the $n$-dimensional hyperbolic space and $Δ_{\\mathbb H^n}$ be the Laplace--Beltrami operator on $\\mathbb H^n$. Suppose $u=u(t,\\cdot)$ is the solution to the wave equation $\\partial^2_tu-\\left(Δ_{\\mathbb H^n}+\\tfrac{(n-1)^2}4\\operatorname{Id}\\right)u=0$ with initial data $(u,\\partial_tu)\\big|_{t=0}=(f,g)$. Set $p_n=2n/(n-1)$. In this article we show that the Euclidean local smoothing estimate at $p=p_n$ with an arbitrarily small Sobolev loss implies the corresponding estimate \\begin{align*} \\left(\\int_T^{T+1}\\|u(t,\\cdot)\\|^{p_n}_{L^{p_n}(\\mathbb H^n)}\\mathrm d t\\right)^{\\frac1{p_n}} \\lesssim_γ\\mathrm e^{\\frac T{p_n}}\\left(\\|(-Δ_{\\mathbb H^n})^{\\frac\\gamma2}f\\|_{L^{p_n}(\\mathbb H^n)}\\|(-Δ_{\\mathbb H^n})^{\\frac{γ-1}2}g\\|_{L^{p_n}(\\mathbb H^n)}\\right) \\end{align*} for all $T\\geq 0$ and $γ>0$ on $\\mathbb H^n$. Moreover, the exponential growth rate $\\mathrm e^{T/p_n}$ is optimal.",
+      "title": "Local smoothing estimates for the wave equation on hyperbolic spaces",
+      "url": "https://arxiv.org/abs/2612.07316",
       "version": 1
     },
     {
-      "arxiv_id": "2612.05405",
+      "arxiv_id": "2612.07291",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-04T11:07:49Z",
+      "summary": "For every $d \\in \\mathbb{N}$ there is an integer $N_d$ such that for every nonzero multilinear polynomial $f$ of degree $d$, its image $f(M_n(\\mathbb{C}))$ is a vector space for every $n \\geq N_d$.",
+      "title": "Asymptotic L'vov-Kaplansky conjecture",
+      "url": "https://arxiv.org/abs/2612.07291",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.07276",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-04T10:54:10Z",
+      "summary": "We study rational extensions of the Ornstein-Uhlenbeck process with killing associated with exceptional Hermite polynomials indexed by $F=\\{\\ell,\\ell+1\\}$. Writing the zeroth-order coefficient of the exceptional operator as a Rayleigh quotient of the squared Hermite Jacobi matrix, we determine its exact extrema and show that the optimal killing shift is given by the largest zero of $H_{\\ell+1}$. The resulting killed diffusion has a closed-form transition density, via the generalized Mehler formula, and its ground-state transform is the corresponding $Q$-process. Although the $L^2$ spectrum is discrete, the process admits infinitely many quasi-stationary distributions for $\\ell\\geq2$. We classify them completely through Wronskians of Hermite polynomials and parabolic cylinder functions, determine the explicit interval of absorption rates, and characterize their tails and moments. The principal one has Gaussian decay, while all others exhibit algebraic decay at at least one endpoint; among them is an explicit rational density.",
+      "title": "Optimal Killing and Quasi-Stationarity for Exceptional Hermite Diffusions",
+      "url": "https://arxiv.org/abs/2612.07276",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.07270",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-03T10:14:06Z",
-      "summary": "We introduce $\\mathsf{LGP(S4)}$, in which proof terms correspond to Gentzen-style sequent proofs, in contrast to Artemov's Logic of Proofs $\\mathsf{LP}$, whose proof terms we read as reflecting the structure of Hilbert-style proofs. Our proof system, $\\mathcal{G}\\mathsf{LGP(S4)}$, is a cut-free Gentzen-style sequent system, consisting of rules operating on sequents carrying terms that encode the structure of their proofs. We show that $\\mathcal{G}\\mathsf{LGP(S4)}$ enjoys the subformula and subterm properties, and prove the decidability of $\\mathsf{LGP(S4)}$. Furthermore, $\\mathsf{LGP(S4)}$, like $\\mathsf{LP}$, internalizes its own proofs and realizes $\\mathsf{S4}$, both in strengthened forms. In particular, we demonstrate that cut-free $\\mathsf{S4}$ sequent proofs can be realized directly, rule by rule, by proofs in $\\mathcal{G}\\mathsf{LGP(S4)}$. This realization process readily extends to $\\mathsf{LGP}$ counterparts of other modal logics and their sublogics, including their intuitionistic and substructural variants.",
-      "title": "A proof-theoretic generalization of the Logic of Proofs to sequent calculus",
-      "url": "https://arxiv.org/abs/2612.05405",
+      "published": "2026-12-04T10:52:16Z",
+      "summary": "We give a model-theoretic definition of a generalized ultralimit and show that it has a set-theoretic description that does not use model-theoretic notions. Using this description, we generalize the previously obtained model-theoretic characterization of the Comfort preorder on $\\sccω$. Next, we describe the structure of generalized ultrapowers of rank $ω$ built from the full model on a countable set with respect to a selective ultrafilter $\\mathfrak u$.",
+      "title": "Generalized Ultralimits and Their Applications in the Theory of Ultrafilters",
+      "url": "https://arxiv.org/abs/2612.07270",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.07210",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-04T10:14:34Z",
+      "summary": "Under the reciprocal map $x_y=1/m$, the momentum of the modified Camassa--Holm (mCH) equation becomes the inverse Jacobian of the physical coordinate. To understand how explicit solutions lose smoothness, we ask a direct question: which Wronskian zeros create a singularity at a finite point $x$, and which send $x$ to infinity? We answer this by merging two auxiliary Darboux energies while keeping one source energy separate. This confluent limit produces hyperbolic and trigonometric Wronskian families with a simple source pole. We prove that each main Wronskian has one real zero (of order $1$ or $3$), which pushes $x$ logarithmically to $\\pm\\infty$. In contrast, a finite-coordinate zero of $x_y$ of order $\\ell$ gives a momentum blow-up of order $\\ell/(\\ell+1)$ and a velocity slope in $C^{0,1/(\\ell+1)}$. We also vary the auxiliary phase derivative to build an explicit double zero of $x_y$ with a nonzero source; crossing this phase splits it into two simple zeros. Finally, we prove a uniform bound of $26$ real Jacobian zeros for the hyperbolic family, whereas the trigonometric family yields arbitrarily many distinct zeros on a fixed interval even with the source energy fixed.",
+      "title": "Auxiliary spectral coalescence and reciprocal singularities for the modified Camassa--Holm equation with self-consistent sources",
+      "url": "https://arxiv.org/abs/2612.07210",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.07073",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-04T08:35:51Z",
+      "summary": "Flat left-invariant pseudo-Riemannian metrics of index $s$ on simply connected nilpotent Lie groups correspond to simply transitive isometric actions of nilpotent groups on the pseudo-Euclidean space $\\mathbb R^{s,n-s}$. For $s=0$, Milnor showed that every nilpotent Lie group admitting a flat left-invariant Riemannian metric is abelian. For $s=1$ and $s=2$, Aubert-Medina and Boucetta-Lebzioui showed that the Lie algebras of such groups are obtained from abelian Riemannian Lie algebras by successive double extensions; the key point is that every central vector orthogonal to the center is parallel. We show, by a six-dimensional example, that this property fails for $s=3$. Nevertheless, we prove that for a non-abelian nilpotent Lie group with a flat left-invariant metric of signature $(3,n-3)$, $n\\geq 6$, the center of the Lie algebra is degenerate and contains a nonzero parallel vector orthogonal to it. Consequently, these Lie algebras are obtained from abelian Riemannian Lie algebras by three successive double extensions.",
+      "title": "Flat left-invariant pseudo-Riemannian metrics of index 3 on nilpotent Lie groups",
+      "url": "https://arxiv.org/abs/2612.07073",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.06807",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-04T03:46:31Z",
+      "summary": "We prove that, in a braided monoidal category that is abelian and left closed, every partial action of a Hopf algebra $H$ on an algebra $A$ has a minimal enveloping action, which is unique up to a unique isomorphism and terminal among all enveloping actions. This enveloping action lies inside the convolution algebra $[H,A]$, and its construction is functorial. The braiding need not be symmetric, and most proofs use string diagrams. Over vector spaces this result recovers the classical globalization theorem for partial actions of Hopf algebras; graded, super and anyonic vector spaces give further examples, as do abelian groups, whose tensor product is not exact.",
+      "title": "Globalization of partial Hopf actions in braided monoidal categories",
+      "url": "https://arxiv.org/abs/2612.06807",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.06576",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-03T21:59:39Z",
+      "summary": "We show that the set of points in the Heisenberg group with continued fraction coefficients $γ_i$ satisfying $\\lim_{n \\to \\infty} \\|γ_n\\| = \\infty$ has Hausdorff dimension equal to half that of the ambient space. This generalizes to the Heisenberg setting theorems of Good and Robert. In the process, we further refine the theory of continued fractions on the Heisenberg group, characterizing the behavior of the Gauss map when restricted to cylinder sets.",
+      "title": "On metric properties of Heisenberg continued fractions in $\\mathbb{R}^3$",
+      "url": "https://arxiv.org/abs/2612.06576",
       "version": 1
     }
   ],
