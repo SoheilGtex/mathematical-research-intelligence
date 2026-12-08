@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-06 | [A Dowker $P$-space of cardinality $\\aleph_2$ in ZFC](https://arxiv.org/abs/2612.09821) | math.LO |
-| 2026-12-06 | [Identity bases for five-element unital semirings](https://arxiv.org/abs/2612.09819) | math.RA |
-| 2026-12-06 | [On the Motzkin-Schmidt strip problem](https://arxiv.org/abs/2612.09811) | math.CA |
-| 2026-12-06 | [Cohen-Macaulay join-meet ideals of modular lattices with one diamond](https://arxiv.org/abs/2612.09798) | math.RA |
-| 2026-12-06 | [Resilient Continuous UAS Traffic Management in Urban Airspace](https://arxiv.org/abs/2612.09793) | math.LO |
-| 2026-12-06 | [On computability-theoretic aspects of infinite pictures](https://arxiv.org/abs/2612.09734) | math.LO |
-| 2026-12-06 | [An adaptive direct reconstruction method for a linearized problem of electrical impedance tomography](https://arxiv.org/abs/2612.09715) | math.NA |
-| 2026-12-06 | [A comparison of four variants of staggered semi-implicit CG-DG schemes for incompressible and weakly compressible flows](https://arxiv.org/abs/2612.09711) | math.NA |
-| 2026-12-06 | [A Mizohata--Takeuchi estimate for the cubic moment curve](https://arxiv.org/abs/2612.09672) | math.CA |
-| 2026-12-06 | [Arbitrary dimension drop of self-conformal attractors on the line](https://arxiv.org/abs/2612.09661) | math.CA |
+| 2026-12-07 | [Measures on Classes of Graphs I: Henson Graphs and Their Complements](https://arxiv.org/abs/2612.11673) | math.LO |
+| 2026-12-07 | [When does a solution of the set-theoretic braid equation arise from a skew left brace?](https://arxiv.org/abs/2612.11635) | math.RA |
+| 2026-12-07 | [Multiple periodic solutions for p(t)-Lienard equations with a singular nonlinearity of attractive type](https://arxiv.org/abs/2612.11617) | math.CA |
+| 2026-12-07 | [First-order approximations of infinitary AE-sentences](https://arxiv.org/abs/2612.11608) | math.LO |
+| 2026-12-07 | [Bases over a fixed field and the axiom of choice](https://arxiv.org/abs/2612.11596) | math.LO |
+| 2026-12-07 | [A hyperelastic isogeometric formulation for prestrained cables: Application to chordae tendineae in heart valve dynamics](https://arxiv.org/abs/2612.11593) | math.NA |
+| 2026-12-07 | [Nonconservativity of $CT^- + PS$ over $PA$](https://arxiv.org/abs/2612.11590) | math.LO |
+| 2026-12-07 | [Public debt and growth in Senegal: threshold econometrics and an optimal debt ceiling from stochastic singular control](https://arxiv.org/abs/2612.11586) | math.NA |
+| 2026-12-07 | [Source Time Reversal Method in Elasticity with Regularization by Mollifiers](https://arxiv.org/abs/2612.11581) | math.NA |
+| 2026-12-07 | [Existential definability in $\\mathbb{F}_p(t)$](https://arxiv.org/abs/2612.11560) | math.LO |
 
 ## Methodology
 
