@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-04 | [Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks](https://arxiv.org/abs/2612.07839) | math.NA |
-| 2026-12-04 | [Subnetwork sweeping of continuous-time Markov chains](https://arxiv.org/abs/2612.07833) | math.NA |
-| 2026-12-04 | [Sharp $L^9$ and high-amplitude $L^8$ estimates for two-dimensional cubic Weyl sums with general coefficients](https://arxiv.org/abs/2612.07774) | math.CA |
-| 2026-12-04 | [Reverse-Mode Differentiation through Port-Preserving Elimination Trees for Multi-Experiment Inverse Problems](https://arxiv.org/abs/2612.07710) | math.NA |
-| 2026-12-04 | [Stochastic Multilevel Trace Estimation for the Kirchhoff Index](https://arxiv.org/abs/2612.07698) | math.NA |
-| 2026-12-04 | [Frequency-explicit error analysis for the Helmholtz FEM with a Cartesian PML](https://arxiv.org/abs/2612.07684) | math.NA |
-| 2026-12-04 | [The manufacture of examples III: algorithms for identifying classical orthogonal polynomials](https://arxiv.org/abs/2612.07617) | math.CA |
-| 2026-12-04 | [The Euler Bracket and \\texorpdfstring{$\\Proj$}{Proj}](https://arxiv.org/abs/2612.07590) | math.LO |
-| 2026-12-04 | [Generalized Electrical Lie Algebras and Model Wonderful Varieties](https://arxiv.org/abs/2612.07548) | math.RA |
-| 2026-12-04 | [Directed schemes of ideals and cardinal characteristics, II: the null additive ideal](https://arxiv.org/abs/2612.07515) | math.LO |
+| 2026-12-06 | [A Dowker $P$-space of cardinality $\\aleph_2$ in ZFC](https://arxiv.org/abs/2612.09821) | math.LO |
+| 2026-12-06 | [Identity bases for five-element unital semirings](https://arxiv.org/abs/2612.09819) | math.RA |
+| 2026-12-06 | [On the Motzkin-Schmidt strip problem](https://arxiv.org/abs/2612.09811) | math.CA |
+| 2026-12-06 | [Cohen-Macaulay join-meet ideals of modular lattices with one diamond](https://arxiv.org/abs/2612.09798) | math.RA |
+| 2026-12-06 | [Resilient Continuous UAS Traffic Management in Urban Airspace](https://arxiv.org/abs/2612.09793) | math.LO |
+| 2026-12-06 | [On computability-theoretic aspects of infinite pictures](https://arxiv.org/abs/2612.09734) | math.LO |
+| 2026-12-06 | [An adaptive direct reconstruction method for a linearized problem of electrical impedance tomography](https://arxiv.org/abs/2612.09715) | math.NA |
+| 2026-12-06 | [A comparison of four variants of staggered semi-implicit CG-DG schemes for incompressible and weakly compressible flows](https://arxiv.org/abs/2612.09711) | math.NA |
+| 2026-12-06 | [A Mizohata--Takeuchi estimate for the cubic moment curve](https://arxiv.org/abs/2612.09672) | math.CA |
+| 2026-12-06 | [Arbitrary dimension drop of self-conformal attractors on the line](https://arxiv.org/abs/2612.09661) | math.CA |
 
 ## Methodology
 
