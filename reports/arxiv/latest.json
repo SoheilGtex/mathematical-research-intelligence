@@ -1,223 +1,223 @@
 {
   "papers": [
     {
-      "arxiv_id": "2612.11673",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-07T18:49:39Z",
-      "summary": "We compute the Harman--Snowden theta rings $Θ(\\mathcal{G}_n)$ of the classes of $K_n$-free graphs and $Θ(\\overline{\\mathcal{G}}_m)$ of their complements. In either family, when the forbidden graph has at least four vertices, the rationalized theta ring is not finitely generated as a $\\mathbb{Q}$-algebra. To our knowledge these are the first examples of this phenomenon in a finite relational language. Taking $n\\to\\infty$ for $K_n$-free graphs and $m\\to\\infty$ for $\\overline{K}_m$-free graphs, we obtain two families of measures on the class of all finite graphs. Consequently, the complete theta ring of the Rado graph is nonzero, which answers a question of Harman and Snowden. We interpret the coefficients of these measures as signed Euler characteristics of complexes of induced subgraphs.",
-      "title": "Measures on Classes of Graphs I: Henson Graphs and Their Complements",
-      "url": "https://arxiv.org/abs/2612.11673",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.11635",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-07T18:29:36Z",
-      "summary": "The study of the set-theoretic braid equation has recently been dominated by \\emph{skew left braces}, which are an equivalent reformulation of bijective \\emph{crossed homomorphisms} of groups, a very old notion which goes back to Hilbert. We establish three recognition criteria for a solution $(X, \\, R)$ of the braid equation to arise from a skew left brace: an intrinsic one, in terms of a group structure on the set $X$ satisfying three explicit conditions; a categorical one, in terms of the skew left brace of $(X, \\, R)$, which is infinite whenever $X \\neq \\emptyset$; and, for irretractable non-degenerate solutions, a simple group-theoretic one. We also show that the class of solutions arising from skew left braces is not equivalent to a variety of algebras, unlike the category of all solutions. Apart from the flip map, no Lyubashenko solution arises from a skew left brace. Moreover, among the Lyubashenko solutions we single out those given by translations in arbitrary abelian groups, for which we determine the isomorphism classes, their number and their automorphism groups; and we construct a second infinite family, consisting of involutive solutions on sets with $8m$ elements, $m \\geq 1$, which satisfy all the necessary conditions we identify, yet do not arise from skew left braces. Finally, we exhibit an isomorphism from the category of skew left braces onto a full subcategory of the idempotent solutions of the braid equation; as a consequence, the category of all solutions is alg-universal.",
-      "title": "When does a solution of the set-theoretic braid equation arise from a skew left brace?",
-      "url": "https://arxiv.org/abs/2612.11635",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.11617",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-07T18:19:32Z",
-      "summary": "We are concerned with the existence of multiple $T$-periodic solutions to an equation of type $$\\left (|u'|^{p(t)-2} u' \\right )'+f(u)u'+g(u)=h(t)\\quad \\mbox{ in }[0,T]$$ where $p:[0,T]\\to(1,\\infty)$ with $p(0)=p(T)$ and $h$ are continuous on $[0,T]$, $f,g$ are also continuous on $[0,\\infty)$, respectively $(0,\\infty)$. The mapping $g$ may have an attractive singularity (i.e. $g(x) \\to +\\infty$ as $x\\to 0+$). The obtained results allow us to establish the existence of at least two, a finite odd number, or an infinite number of solutions. Our approach relies on a recent continuation theorem, Leray-Schauder degree and the method of lower and upper solutions.",
-      "title": "Multiple periodic solutions for p(t)-Lienard equations with a singular nonlinearity of attractive type",
-      "url": "https://arxiv.org/abs/2612.11617",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.11608",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-07T18:12:50Z",
-      "summary": "We study classes of algebras axiomatized by conditions requiring that, for every finite tuple of parameters, a possibly infinite system of equations has a unique solution. Let $\\mathcal{Q}$ be a quasivariety and $\\mathcal{K} \\subseteq \\mathcal{Q}$ such that every algebra in $\\mathcal{Q}$ embeds into a member of $\\mathcal{K}$. We prove that if $\\mathcal{K}$ can be axiomatized relative to $\\mathcal{Q}$ by such conditions, then it can also be axiomatized by first-order sentences, each involving only finitely many equations and variables. We describe how these finite conditions fit together to recover the original infinitary axioms. We also characterize these classes by closure under direct products, nonempty intersections of subalgebras, and homomorphic images that belong to $\\mathcal{Q}$, removing a cardinality assumption from an earlier preservation theorem. Finally, we show that no fixed collection of first-order sentences can characterize all these classes by axiomatizability using its subsets.",
-      "title": "First-order approximations of infinitary AE-sentences",
-      "url": "https://arxiv.org/abs/2612.11608",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.11596",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-07T18:04:39Z",
-      "summary": "We prove in ZF that, for any fixed field K, the assertion that every K-vector space has a basis implies the axiom of choice. The proof constructs a linear retraction from the space of all matrices on an infinite ordinal to its subspace of finite-rank matrices. This retraction yields transversals for arbitrary partitions of ordinal power sets. We also give a permutation model with atoms in which every vector space over one fixed field of characteristic two has a basis, although choice for pairs fails.",
-      "title": "Bases over a fixed field and the axiom of choice",
-      "url": "https://arxiv.org/abs/2612.11596",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.11593",
+      "arxiv_id": "2612.13652",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-07T18:03:34Z",
-      "summary": "The chordae tendineae of the atrioventricular heart valves are slender, tension-dominated structures that exhibit a strain-stiffening stress-stretch response and may be prestrained in vivo. Isogeometric cable formulations provide a smooth, curvilinear centerline description well suited for such components. However, they commonly treat the reference configuration as stress-free and adopt the St. Venant-Kirchhoff (SVK) model, which cannot represent the full nonlinear, strain-stiffening behavior of the chordae. In this work, we develop a hyperelastic isogeometric cable formulation in which the axial response follows from a general uniaxial strain-energy density. The SVK, incompressible neo-Hookean, and Ogden models are expressed in a common energy, stress, and material-tangent framework, together with their tension-only forms for cables with negligible compressive resistance. A multiplicative axial prestrain is introduced to distinguish the analysis reference configuration from the stress-free configuration, so that initial cable tension can be prescribed without modifying the reference centerline. We verify the proposed formulation using three benchmark problems, for which the numerical results agree with the corresponding exact equilibrium solutions. We then verify the prestrain method using static and dynamic benchmarks, in which the prestrained cable reproduces the response of an initially shorter stress-free cable stretched to the same current configuration. Finally, we apply the Ogden cable model to a population-averaged mitral valve and simulate both closure and a full cardiac cycle with varying chordal prestrain, demonstrating its effect on leaflet coaptation and valve dynamics.",
-      "title": "A hyperelastic isogeometric formulation for prestrained cables: Application to chordae tendineae in heart valve dynamics",
-      "url": "https://arxiv.org/abs/2612.11593",
+      "published": "2026-12-08T18:35:25Z",
+      "summary": "We study a relaxed Randomized Kaczmarz (RK) method for inconsistent least-squares problems whose learning rate is chosen at each step to minimize an upper bound on the expected squared error. The resulting method converges in expectation to the least-squares solution: its error bound decays nearly exponentially, as for standard RK, before transitioning to an $\\mathcal{O}(1/k)$ rate. Numerical experiments illustrate the results.",
+      "title": "Bound-Optimized Randomized Kaczmarz for Least-Squares Problems",
+      "url": "https://arxiv.org/abs/2612.13652",
       "version": 1
     },
     {
-      "arxiv_id": "2612.11590",
+      "arxiv_id": "2612.13600",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-08T17:58:07Z",
+      "summary": "Voxel-based fast Fourier transform (FFT) methods enable efficient simulations of complex microstructures on structured grids, but conventional formulations cannot readily accommodate discontinuous interface jumps requiring independent one-sided traces. We address this limitation through an FFT-accelerated finite-volume Shifted Interface Method (FFT-Woodbury SIM) for scalar conduction problems on unfitted Cartesian grids. To preserve second-order local flux accuracy under interface shifting, a two-stage, one-sided quadratic patch recovery reconstructs independent field traces and true-normal fluxes at the physical interface, combines them into a weighted shared Robin flux, and transfers the resulting one-sided fluxes to Cartesian surrogate facets through a flux-constrained fit. This couples the two grains through a consistent weighted Robin relation without boundary-fitted meshing or variational gap integrals. The nodal finite-volume discretization yields a structured Cartesian Laplacian plus a correction supported only on interface-adjacent rows. A fast discrete sine transform inverts the base operator, while GMRES solves the resulting reduced capacitance system, whose size scales with interface-adjacent rather than bulk unknowns. In manufactured-solution tests on oblique bicrystals, Voronoi networks with triple junctions, and 3D interfaces, the volume-normalized nodal $L^2$ error decreases at approximately second order under grid refinement. A 15-grain polycrystal further demonstrates applicability to complex microstructures, validated against an independent interface-fitted finite element method (IFM) reference using continuous linear grainwise basis functions. Across all 2D and 3D benchmarks considered, FFT-Woodbury SIM achieves smaller errors or reference-relative discrepancies at lower serial assembly-plus-solve cost than the tested IFM discretizations.",
+      "title": "An Efficient FFT--Woodbury Shifted Interface Method for Robin Interfaces on Unfitted Cartesian Grids",
+      "url": "https://arxiv.org/abs/2612.13600",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.13529",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-08T17:12:06Z",
+      "summary": "In two space dimensions, a selected real algebraic characteristic root satisfies the full range of Sogge local smoothing estimates if and only if the normalized Puiseux germ on every accessible side of each interior exceptional direction has no pole. This is equivalent to regular singularity of the associated exponential connections. A pole forces the critical \\(L^4\\) estimate to fail on a fixed frequency annulus. In dimensions \\(n\\ge3\\), suppose two smooth roots satisfy the critical estimate and their difference vanishes to odd order \\(m\\) along a regular real analytic interface. Their maximum satisfies the full range if and only if the maximum rank of the second fundamental form of the angular interface is at most \\(2m\\). For an interface lying in the smooth real locus of a complex irreducible algebraic hypersurface, the criterion takes the form of a divisibility test on its bordered Hessian.",
+      "title": "Equivalent Algebraic Characterizations of Local Smoothing Estimates",
+      "url": "https://arxiv.org/abs/2612.13529",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.13493",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-08T16:54:03Z",
+      "summary": "We introduce the section ideal of an Ore extension of a commutative ring whose fixed ideal contains a regular element, and characterize it as the saturation of the commutator ideal. Over a Krull domain, it is principal on either side exactly when the class of the polar divisor vanishes, and under compatible gradings it obstructs graded simplicity. For a family of iterated quantized Weyl algebras at a root of unity, we show that the central powers of certain normal elements, which generate the section ideals for nonzero parameters over a domain, cut out the non-Azumaya locus, and for nonzero parameters over a domain we determine the generic Brauer class and its ramification. Over a smooth integral base with invertible parameters, the Poisson structure induced on the center by the deformation is relatively logarithmic symplectic, and the Brauer class and the symplectic form are images of a common element of Milnor $K$-theory, which depends on the deformation and not only on the algebra. We determine the semisimple quotient of every geometric central fiber, and show that the Poisson rank determines neither the dimensions nor the number of its simple modules. Finally, in positive characteristic, we identify the Azumaya locus of a differential polynomial ring defined by a nonzero restricted derivation of a finitely generated domain as the nonvanishing locus of the derivation.",
+      "title": "Section ideals and ramification of Ore extensions",
+      "url": "https://arxiv.org/abs/2612.13493",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.13466",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-08T16:25:35Z",
+      "summary": "Lattice Boltzmann methods are well established in computational fluid dynamics, where explicit time stepping and local update rules allow efficient implementations on parallel hardware such as graphics processing units. This makes the lattice Boltzmann method attractive for elastodynamics, which requires time-resolved solutions. Four lattice Boltzmann methods for elastodynamics have recently been proposed, a moment-chain and a multi-population scheme for linear and for nonlinear elasticity each. A systematic side-by-side comparison using identical test cases to identify the specific limitations of each scheme is lacking. Addressing this gap is the primary aim of this study. As a secondary goal, we make these models publicly available in a single open-source framework to facilitate benchmarking and practical applications. We reformulate the four schemes in a consistent notation and validate and analyse them using identical test cases. For the first time, the schemes are assessed jointly using manufactured solutions for plane strain in the small-strain limit, on periodic domains and on domains with Dirichlet, Neumann, and mixed boundary conditions. We identify errors in some bulk schemes and the boundary treatment and outline which models can be applied under which conditions. Furthermore, we propose modifications that yield second-order consistency for the moment-chain schemes at $τ= 0.5$, provided that instabilities remain below the discretisation error. We also demonstrate that the Neumann boundary treatment of the nonlinear schemes is inherently unstable, caused by the linear extrapolation of the tangential deformation gradient to the wall. Whenever stable, all schemes achieve comparable accuracy. Ultimately, alongside the bulk instability of the moment-chain schemes for $ν\\neq 0.25$, boundary treatment remains the primary factor limiting their use in nonlinear elastodynamics.",
+      "title": "A Comparative Study of Lattice Boltzmann Methods for Elastodynamics",
+      "url": "https://arxiv.org/abs/2612.13466",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.13457",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-07T18:02:11Z",
-      "summary": "I settle a long-standing open problem concerning the strength of the compositional truth theory over Peano Arithmetic. I show that the compositional truth theory $CT^-$ extended by the principle of propositional soundness, stating that all arithmetical sentences which are propositional tautologies are true, is deductively equivalent to $CT_0$, the compositional truth theory with bounded induction in the language containing the truth predicate.",
-      "title": "Nonconservativity of $CT^- + PS$ over $PA$",
-      "url": "https://arxiv.org/abs/2612.11590",
+      "published": "2026-12-08T16:19:35Z",
+      "summary": "We show that the field of rational numbers has finite existential rank: there is $N$ such that for every $n$, every diophantine subset of $\\mathbb{Q}^n$ has a definition with at most $N$ existential quantifiers.",
+      "title": "The field of rational numbers has finite existential rank",
+      "url": "https://arxiv.org/abs/2612.13457",
       "version": 1
     },
     {
-      "arxiv_id": "2612.11586",
+      "arxiv_id": "2612.13441",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-07T18:00:41Z",
-      "summary": "Senegal's public debt reached 118.4% of GDP in 2024, far above the 70% WAEMU ceiling. This paper investigates the debt ceiling that Senegal should target. First, it re-examines the widely cited claim that economic growth declines beyond a debt threshold of about 63% of GDP. Using data for 1981-2024 and advanced econometric techniques, including smooth transition models, Hansen threshold regressions, and bootstrap inference, the study finds no statistically significant debt threshold. Bootstrap p-values range from 0.29 to 0.97, while the confidence set covers most observed debt levels, indicating that the debt-growth relationship cannot reliably identify an optimal ceiling. The paper therefore derives the debt ceiling from a stochastic optimization framework. Public debt is modeled as a controlled stochastic process in which the government balances the costs of high debt against those of fiscal consolidation. The optimal policy is to keep debt below a ceiling, b*, and to consolidate only when that ceiling is reached. Under a baseline calibration for Senegal, the optimal ceiling is about 59% of GDP. Accounting for parameter uncertainty yields a median estimate of 49%, with a 90% interval of 21% to 122%, and a 74% probability that the optimal ceiling lies below the WAEMU norm. When fiscal adjustment is limited to 3% of GDP per year, the optimal trigger falls to 48%, and reducing debt below 70% takes about seven years on average. BCEAO fiscal data broadly support the calibration. A specification based on the government's historical fiscal response implies an even lower optimal ceiling of about 22% of GDP, with a 90% interval of 20% to 57%. Overall, although no empirical debt threshold is identified, the results suggest that Senegal's optimal debt level is likely below the current WAEMU ceiling.",
-      "title": "Public debt and growth in Senegal: threshold econometrics and an optimal debt ceiling from stochastic singular control",
-      "url": "https://arxiv.org/abs/2612.11586",
+      "published": "2026-12-08T16:10:59Z",
+      "summary": "We study unphysical perturbation growth in flux-differencing discretizations of the density-wave problem for the Euler equations. We identify a property of two-point fluxes, acoustic energy conservation, that guarantees the absence of sustained perturbation growth. We show that several popular entropy-conservative and kinetic-energy preserving fluxes fail to preserve acoustic energy, and demonstrate how this leads to unphysical perturbation growth that can compromise the accuracy and robustness of numerical simulations. We further show how entropy-conservative fluxes can be modified to preserve acoustic energy, but prove that these modifications come at the cost of introducing pressure dependence in the mass flux. The performance of entropy-conservative discretizations of the density-wave problem in near-vacuum conditions is studied in the context of acoustic energy conservation, and the impact of perturbation growth is compared to the inaccuracy of the logarithmic mean as a driver of the robustness issues near vacuum.",
+      "title": "Unphysical perturbation growth in flux-differencing semidiscretizations of the Euler density-wave problem: the role of acoustic energy conservation",
+      "url": "https://arxiv.org/abs/2612.13441",
       "version": 1
     },
     {
-      "arxiv_id": "2612.11581",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-07T17:55:54Z",
-      "summary": "We address the inverse problem of reconstructing a spatial seismic source $\\boldsymbol{f}(\\boldsymbol{x})$ from boundary measurements of the displacement velocity, in the framework of linear elasticity in homogeneous isotropic media, under the separability assumption $s(\\boldsymbol{x},t) = \\boldsymbol{f}(\\boldsymbol{x})g(t)$ with known temporal profile $g$. Following the Source Time Reversal (STR) methodology, the reconstruction reduces to solving a Volterra integral equation of the first kind that links the measured boundary data to the boundary trace of an auxiliary source-free problem. This deconvolution step is severely ill-posed and dictates the quality of the final reconstruction. We propose a new regularization strategy based on variational mollification, which reconstructs a convolution-smoothed version of the unknown by minimizing a quadratic functional with a frequency-dependent penalty. The mollifier width controls the frequency scale at which attenuation becomes appreciable. We prove that the regularized problem is well posed, establish an explicit error bound for exact data, and show that the method is consistent as $β\\to0^{+}$ for square-integrable traces under the stated kernel assumptions, and convergent for noisy data under an a priori choice of the mollifier width $β$. The forward and backward problems are discretized by continuous Lagrange finite elements with an explicit central-difference time scheme and a first-order absorbing boundary condition. In two-dimensional experiments with three temporal profiles, the methods perform comparably on noise-free data. Under additive Gaussian noise at nominal levels of $15\\%$ to $40\\%$, the ratio of the mean Tikhonov error to the mean mollification error ranges from $1.5$ to $3.4$ across the nine tested configurations. Mollification also gives a lower error in each of the $45$ paired noise realizations.",
-      "title": "Source Time Reversal Method in Elasticity with Regularization by Mollifiers",
-      "url": "https://arxiv.org/abs/2612.11581",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.11560",
+      "arxiv_id": "2612.13409",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-07T17:41:48Z",
-      "summary": "Assuming the results of the companion paper [Fpt-B], for each prime $p$, we give an existential formula in the language of rings uniformly defining $\\mathbb{F}_q[u]$ in $\\mathbb{F}_q(t)$ for $u\\in\\mathbb{F}_q(t)$, for all $q=p^ν$, and deduce that the existential theory of $\\mathbb{F}_q(t)$ in the language of rings is undecidable. We also characterize both the sets existentially definable with parameters, and the sets existentially definable without parameters. As a consequence of the uniformity we obtain that $\\overline{\\mathbb{F}}_p[t]$ is existentially definable in $\\overline{\\mathbb{F}}_p(t)$ with parameter $t$, so that the existential theory of $\\overline{\\mathbb{F}}_p(t)$ in the language with $t$ is undecidable.",
-      "title": "Existential definability in $\\mathbb{F}_p(t)$",
-      "url": "https://arxiv.org/abs/2612.11560",
+      "published": "2026-12-08T15:54:43Z",
+      "summary": "Let $G$ be the automorphism group of the countable universal homogeneous poset. For finite subposets $A$ and $B$, we bound the number of factors from their pointwise stabilizers needed to express any element fixing $A\\cap B$ pointwise. The upper bound is $2a+1$, where $a$ is the largest number of points in an increasing chain alternating between $A\\setminus B$ and $B\\setminus A$. For disjoint nonempty $A$ and $B$, some element requires at least $a$ factors. The product formula gives an elementary proof that every proper open subgroup has a finite orbit. Together with the small index theorem in a preprint of Lupini, it gives an affirmative answer to Glass's Problem~12.13 in the \\emph{Kourovka Notebook}. We also give the short deduction from the least-support theorem of Bojańczyk, Klin and Lasota.",
+      "title": "Stabilizer products and transitive subgroups of the random poset",
+      "url": "https://arxiv.org/abs/2612.13409",
       "version": 1
     },
     {
-      "arxiv_id": "2612.11539",
+      "arxiv_id": "2612.13407",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-07T17:27:52Z",
-      "summary": "Let $A$ be a $C^2$ simple closed curve in $\\mathbb{R}^d$. Differentiating the distance potential twice in arclength turns the signed equilibrium problem into a Fredholm equation of the second kind, $2ρ+Kρ=0$, with continuous kernel $K$. This equation always has a one-dimensional solution space. Hence the signed maximal distance integral $M(A)$ is finite and is attained by a unique signed measure $ρ\\,ds$ with continuous density, and $M^{+}(A)=M(A)$ if and only if $ρ\\ge0$. Consequences for curves where positivity matters: a point of zero curvature whose tangent line meets $A$ in a null set forces $M^{+}(A)<M(A)$. This covers every Fermat curve $|x|^q+|y|^q=1$ with $q>2$, in particular $x^4+y^4=1$ and $x^6+y^6=1$, and every non-convex algebraic oval. We also give a symmetry-reduced numerical scheme and an a posteriori certificate $C_n\\le M-M^{+}$ that converges to $M-M^{+}$. For $x^4+y^4=1$ and $x^6+y^6=1$ the certificate is positive, and $M-M^{+}\\approx0.0042338$ and $0.0109621$. Consequences for curves where it does not: strict positivity of $ρ$ is stable under $C^2$ perturbation, so every quartic and every sextic close enough to $(x^2+y^2)^m$ has $M^{+}=M$. For $x^4+x^2y^2+y^4=1$ and $x^6+2x^4y^2+2x^2y^4+y^6=1$ the computed densities are positive, with minima $0.010866$ and $0.058806$. This is strong numerical evidence that $M^{+}=M$, in which case the rendezvous number $r$ equals $M$. A spectrally accurate quadrature gives $M=1.33190\\,06084\\,92822\\,17948\\ldots$ for the quartic and $M=1.30910\\,27928\\,32879\\,03322\\ldots$ for the sextic, each to 46 decimals. Independently of whether $M^{+}=M$, we enclose $r$ rigorously, apart from floating-point rounding, in intervals of width $4\\times10^{-9}$. Mathematica code is included.",
-      "title": "When Positivity Matters III: Two Quartics and Two Sextics",
-      "url": "https://arxiv.org/abs/2612.11539",
+      "published": "2026-12-08T15:53:40Z",
+      "summary": "Multiscale preconditioners with spectral coarse spaces are robust for elliptic problems in high-contrast media, but the local eigenproblems that define their coarse spaces dominate the setup cost and are poorly suited to GPUs. We propose a three-grid multiscale preconditioner in which no eigenproblem is posed on the fine grid. Its coarse space is constructed directly from the connected high-conductivity components of each coarse block: the basis functions are indicator functions of these components and of the remaining background, and the coarse matrix is assembled explicitly from the fine-grid coefficients. This coarse space is further reduced to a small final space by local spectral problems posed on the coarse space, so that both the setup and the solve run entirely on GPUs. We prove that, with the directly constructed coarse space, the condition number of the two-grid preconditioner is bounded independently of the contrast and of the problem size, and that this robustness carries over to the three-grid preconditioner. Numerical experiments for three-dimensional coefficient fields with contrasts up to $10^6$ confirm that the directly constructed space attains iteration counts comparable to those of a spectral space of the same dimension at a significantly lower setup cost. Problems with $1024^3$ unknowns are solved on a single NVIDIA A100 GPU within $13$ seconds, and problems with $2048^3$ unknowns on eight A100 GPUs within $32$ seconds, considerably faster than with the GPU multigrid solvers of hypre and AmgX.",
+      "title": "A Massively Parallel Three-Grid Multiscale Preconditioner on GPUs for High-Contrast Flow Problems",
+      "url": "https://arxiv.org/abs/2612.13407",
       "version": 1
     },
     {
-      "arxiv_id": "2612.11538",
+      "arxiv_id": "2612.13383",
       "categories": [
-        "math.NA"
+        "math.LO"
       ],
-      "published": "2026-12-07T17:27:24Z",
-      "summary": "Data-Driven Computational Mechanics replaces phenomenological constitutive laws with discrete sets of material data, determining physical fields that satisfy balance and compatibility while remaining as close as possible to the data. Because constitutive variables are treated as independent fields, nothing in the formulation guarantees that the recovered states respect basic physical restrictions, even when the dataset itself is admissible. This work proposes numerical strategies for enforcing, as pointwise inequality constraints via Lagrange multipliers, admissibility conditions motivated by either thermodynamic or stability/well-posedness restrictions: the nonpositivity of the flux-gradient inner product in scalar diffusion-reaction problems and the nonnegativity of the stress-strain contraction in linear elasticity. Focusing on the optimization subproblem with fixed data assignment, the additional multiplier leads to a nonlinear optimality system with complementarity conditions, which we discretize with an inf-sup stable mixed finite element pair. Two solution strategies are investigated: a Newton-Uzawa scheme, which combines Newton linearization with a projected Uzawa update of the multiplier, and a Primal-Dual Active-Set (PDAS) method, interpreted as a semismooth Newton scheme. Numerical experiments show that both methods yield comparable accuracy in the physical fields, but PDAS enforces the constraints far more accurately and efficiently, recovering admissible fields even from noisy or partially inadmissible datasets.",
-      "title": "Contributions to Numerical Treatment of Thermodynamic Admissibility in Data-Driven Computational Mechanics",
-      "url": "https://arxiv.org/abs/2612.11538",
+      "published": "2026-12-08T15:41:07Z",
+      "summary": "Let \\(f_G(n)\\) be the order of the relatively free group of rank \\(n\\) in the variety generated by a finite group \\(G\\). We prove that \\((\\log f_G(n))^{1/n}\\) converges to an integer, answering Problem 21.102 of the \\emph{Kourovka Notebook}. For nontrivial \\(G\\), the ratio \\(\\log f_G(n+1)/\\log f_G(n)\\) has the same limit. More precisely, for each prime \\(p\\) dividing \\(|G|\\), the generating function of the \\(p\\)-adic valuations of \\(f_G(n)\\) is rational, with poles among the reciprocals of the integers from \\(1\\) to \\(|G|\\). The proof factors the order of the group of word maps into successive evaluation indices. Ordered identifications of variables give a finite automaton for each prime-power divisibility condition on these indices.",
+      "title": "The logarithmic free spectrum of a finite group",
+      "url": "https://arxiv.org/abs/2612.13383",
       "version": 1
     },
     {
-      "arxiv_id": "2612.11527",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-07T17:20:18Z",
-      "summary": "A given property P of ideals of a semiring S is said to follow the exchange principle iff any subtractive ideal I of S has P in the class I(S) of all ideals of S if and only if I has P in the subclass K(S) of subtractive ideals. We prove that several properties, e.g. primeness and semiprimenss, follow this exchange principle over arbitrary demirings. On the other hand, we provide counterexamples, even over commutative semirings, to the wrong claims that properties like being finitely generated, maximality, irreducibility, strong irreducibility follow the exchange principle. Moreover, we provide sufficient conditions that fix some of the wrong results/proofs in the literature.",
-      "title": "On the Exchange Principle for Semirings",
-      "url": "https://arxiv.org/abs/2612.11527",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.11326",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-07T15:43:49Z",
-      "summary": "In this paper, we aim to extend the minimal matrix factorization problem introduced by Lempel to finite chain rings and establish its connection to the shortest self-orthogonal embedding problem for linear codes over finite chain rings. For finite chain rings of odd characteristic, we show that a factorization A=BB^T always exists and completely determine the minimum number of columns of B. For finite chain rings of even characteristic, we provide conditions for the existence of such a factorization and establish tight bounds on the minimum number of columns of B whenever a factorization exists. In particular, when the characteristic is two, we determine the exact minimum number of columns of B. We also apply these results to the shortest self-orthogonal embedding problem in coding theory. We determine the exact minimum number of columns that must be appended to a generator matrix to obtain a self-orthogonal code when the characteristic is odd or two, and obtain bounds when the characteristic is even and greater than two. Moreover, for a given self-orthogonal code over a finite chain ring, we provide a range of lengths such that, for every length in this range, there exists a code whose shortest self-orthogonal embedding is the given self-orthogonal code.",
-      "title": "Minimal factorization of symmetric matrices over finite chain rings",
-      "url": "https://arxiv.org/abs/2612.11326",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.11296",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-07T15:25:50Z",
-      "summary": "In this paper, we prove that if a squarefree monomial ideal $I\\subseteq K[x_1,\\ldots,x_n]$, generated in distinct degrees, has componentwise linear quotients, then $I$ has linear quotients. Our result partially answers a question asked by Jahan and Zheng in \\cite{MR2557882}. We also give an example to negate the fact that componentwise linear monomial ideals have linear quotients.",
-      "title": "Squarefree monomial ideals with linear quotients",
-      "url": "https://arxiv.org/abs/2612.11296",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.11237",
+      "arxiv_id": "2612.13332",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-07T14:57:19Z",
-      "summary": "We construct an iterated function system, consisting of finitely many affine contractions on $\\mathbb{R}^3$ with a common invertible diagonal linear part, whose attractor has distinct lower and upper box dimensions. This provides a counterexample to the folklore conjecture that the box dimension of every self-affine set exists.",
-      "title": "Self-affine sets with distinct lower and upper box dimensions",
-      "url": "https://arxiv.org/abs/2612.11237",
+      "published": "2026-12-08T15:03:37Z",
+      "summary": "We determine the exact second-order asymptotic behaviour of the best constant $d_n = d_n(p)$ in the finite discrete Hardy inequality \\[ \\sum_{k=1}^{n}\\Big(\\frac{1}{k}\\sum_{j=1}^{k}a_j\\Big)^p \\leq d_n\\,\\sum_{k=1}^{n}a_k^p \\qquad (a_k \\ge 0) \\] across the entire range $1 < p < \\infty$. Specifically, we prove that \\[ d_n = \\left(\\frac{p}{p-1}\\right)^p - \\frac{2π^2}{\\ln^2 n}\\left(\\frac{p}{p-1}\\right)^{p+1} + o\\left(\\frac{1}{\\ln^2 n}\\right) \\qquad (n \\to \\infty) \\] for every $1 < p < \\infty$, and we construct an explicit ``almost extremal'' sequence realising this exact asymptotic rate. As a consequence, we also obtain the exact second-order asymptotic expansion for the best constant in the truncated integral Hardy inequality on $[1, T]$.",
+      "title": "Exact Asymptotics and Extremal Sequence for Hardy's Inequality in $\\ell_p$",
+      "url": "https://arxiv.org/abs/2612.13332",
       "version": 1
     },
     {
-      "arxiv_id": "2612.11199",
+      "arxiv_id": "2612.13318",
       "categories": [
-        "math.CA"
+        "math.LO"
       ],
-      "published": "2026-12-07T14:37:23Z",
-      "summary": "We consider the problem of exponential stability of an evolution equation with memory for kernels annihilated by a linear differential operator with constant coefficients. The Fourier method reduces the question to a family of polynomials whose coefficients grow with the eigenvalues of the spatial operator. Exponential decay of the distributed system then requires the roots of all members of this unbounded family to lie in the left half-plane and be separated from the imaginary axis by a common margin, a property we call uniform Hurwitz stability, which is strictly stronger than the Hurwitz stability of every member. We obtain necessary and sufficient conditions for it in terms of the coefficients. The criterion requires no computation of roots and no assumptions of sign, monotonicity, or integrability of the kernel. Applied to heat and wave equations with memory, the criterion yields a spectral condition necessary for exponential decay. It reproduces the known conditions for a single-exponential kernel and settles it in cases with sign-changing and multi-exponential kernels, for which explicit root analysis is not feasible.",
-      "title": "Uniform Hurwitz Stability of Polynomial Families with Unbounded Coefficients",
-      "url": "https://arxiv.org/abs/2612.11199",
+      "published": "2026-12-08T14:56:33Z",
+      "summary": "We study functions with the Baire property and partitions into meager sets on the finite powers of the Ellentuck space and on its countable power with three different topologies, most notably the stem-finite topology. Our main result characterizes the functions with the Baire property as those that are continuous in the classical topology on a comeager subset of some subcube of each Ellentuck cube. This generalizes theorems of B. Aniszczyk, R. Frankiewicz, and Sz. Plewik, as well as of A. Louveau and S. G. Simpson.",
+      "title": "Functions with the Baire property on Ellentuck cubes",
+      "url": "https://arxiv.org/abs/2612.13318",
       "version": 1
     },
     {
-      "arxiv_id": "2612.11148",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-07T14:03:57Z",
-      "summary": "We prove that the minimum $L^1$ norm of degree $n$ polynomials with complex coefficients of modulus at least 1 is attained by unimodular multiples of the rotated Dirichlet kernel. This answers a question of Borwein--Erdélyi--Ferguson--Lockhart.",
-      "title": "A weighted $L^1$ lower bound for polynomials",
-      "url": "https://arxiv.org/abs/2612.11148",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.11113",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-07T13:52:42Z",
-      "summary": "Consider the generalized Freud weight \\[w(x;t,λ)=|x|^{2λ+1}\\exp(-x^4+tx^2).\\] For the recurrence coefficients $β_n(t;λ)$ of the associated monic orthogonal polynomials, we derive the asymptotic expansion as $n\\to\\infty$ through order $n^{-5/2}$ and show that its coefficients have period two. The derived expansion differs from that in Theorem 4.1 of Clarkson and Jordaan [\\textit{J.\\ Approx.\\ Theory}, \\textbf{225} (2018) 148--175] from the coefficient $b_2$ onwards, that is, in the term of order $n^{-1/2}$. We prove that it holds to every order and that no expansion with parity-independent coefficients solves the string equation unless $λ=-\\tfrac12$, and give a recursion for all its coefficients. The same error appears in a recent preprint by Long, Tang and Min [arXiv:2608.08455v1]. As a corollary of the corrected expansion, Theorem 2.1a of Damelin [\\textit{Math.\\ Comp.}, \\textbf{73} (2004) 191--209] is extended, for this weight, from $t\\leq0$ to all real $t$.",
-      "title": "On the asymptotic expansion of the recurrence coefficients for generalized Freud weights",
-      "url": "https://arxiv.org/abs/2612.11113",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.10797",
+      "arxiv_id": "2612.13228",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-07T10:33:07Z",
-      "summary": "We construct a non-commutative extended birational representation of the affine Weyl group $W$ of type $D_{N+2}^{(1)}$ and investigate its extension $\\widetilde W$. For $N=2m+1$, we derive a non-commutative analog of the so-called $q$-Painlevé VI hierarchy introduced in \\cite{masuda2015q}. We establish sufficient conditions under which the hierarchy admits certain conserved quantities. These conditions lead to cyclic commutation relations between the dynamical variables, providing a realization of the hierarchy on quantum tori. We investigate the associated semiclassical Poisson structure and show that the commutative counterparts of the constructed hierarchy are birational symplectic maps. We also present explicitly the first two members of the hierarchy associated with types $D_5^{(1)}$ and $D_7^{(1)}$, respectively.",
-      "title": "A non-commutative sixth $q$-Painlevé hierarchy",
-      "url": "https://arxiv.org/abs/2612.10797",
+      "published": "2026-12-08T14:09:40Z",
+      "summary": "We introduce a graded bialgebra with a terminal property similar to the one of the Hopf algebra of quasi-symmetric functions, but in the category of non connected graded bialgebras. This bialgebra is defined as a sub-object of the graded dual and of the Sweedler dual of a noncommutative bialgebra generalizing the Hopf algebra of noncommutative symmetric functions. We also define a sub-object which can be given a second coproduct, cointeracting with the first one, and show that it is the terminal object of the category of graded double bialgebras. As an application, a example based on graphs, with a coproduct defined by contraction and deletion of edges, is studied. This leads to the notion of Bergman coloration of edges, used in the theory of matroids.",
+      "title": "Two graded terminal bialgebras",
+      "url": "https://arxiv.org/abs/2612.13228",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.13180",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-08T13:38:32Z",
+      "summary": "In this article, we introduce a generalized stereographic projection $π$ of a subset $D \\subset \\mathbb{R}^{n+1}$ on a unit sphere (or on a plane), and study the density of the chordal distance $ρ(x)=\\lim_{y \\to x}|π(y)-π(x)|/|y-x|$. In $\\mathbb{R}^2$, we analyze the existence of this density and address the converse problem of constructing $π(x)$ from a prescribed density $ρ(x)$. In particular, for the density $ρ(x)=2$, this converse problem of global construction is approached via approximation by rational Chebyshev functions. In $\\mathbb{R}^3$, we establish that the differentiable stereographic images of $X_3=0$ possessing a density are precisely its conformal stereographic images. Furthermore, in $\\mathbb{R}^2$ and $\\mathbb{R}^3$, certain projections are constructed that are differentiable almost everywhere, yet whose density exists at every point. We also illustrate several anomalous limiting phenomena of the densities for a convergent sequence of projections. Finally, in $\\mathbb{R}^2$, we provide a geometric interpretation of the density in terms of the limiting radius of the circle passing through $x$, $y$ and the north pole, as $y \\to x$.",
+      "title": "Density of the chordal distance for generalized stereographic projections",
+      "url": "https://arxiv.org/abs/2612.13180",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.12991",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-08T11:40:47Z",
+      "summary": "Let $R$ be a braided Hopf algebra in the Yetter--Drinfeld category ${}^{K}_{K}\\mathcal{YD}$ of a Hopf algebra $K$ over a field $k$. If both regular $R$-modules have finite uniform dimension, then the antipode of $R$ is bijective whenever the antipode of $K$ is bijective or the $K$-action on $R$ is locally finite. Over an arbitrary $K$, the prebraiding on Yetter--Drinfeld modules with locally finite action is invertible, and finite-dimensional Yetter--Drinfeld modules form a rigid braided monoidal category. If the bosonization $R\\# K$ is noetherian PI, then $R$ is noetherian PI and Auslander--Gorenstein and satisfies the AS-Gorenstein condition both with respect to the augmentation and in the sense of Wu and Zhang. Its left and right injective dimensions equal $\\operatorname{GKdim}_k(R\\# K)-\\operatorname{GKdim}_k K$. When $K$ is finite-dimensional, it suffices to assume that $R$ is noetherian PI; in this case $R$ is also GK-Cohen--Macaulay on both sides. We also establish Auslander--Gorenstein ascent and descent and Ext degree shifts for smash products with polycyclic-by-finite group algebras and enveloping algebras of finite-dimensional Lie algebras.",
+      "title": "Bijectivity of the antipode and Gorenstein properties of noetherian braided Hopf algebras",
+      "url": "https://arxiv.org/abs/2612.12991",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.12959",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-08T11:19:49Z",
+      "summary": "In this paper, we study the maximal truncation operator of rough oscillatory singular integrals $$T_{P,Ω}^* f(x) = \\sup_{\\varepsilon > 0} \\left| \\int_{|x-y| > \\varepsilon} e^{iP(x,y)} \\frac{Ω(x-y)}{|x-y|^n} f(y) dy \\right|,$$ where $P(x,y)$ is a real-valued polynomial, and $Ω$ satisfies $\\int_{\\mathbb S^{n-1}}Ωdσ=0$ and $Ω(rθ)=Ω(θ)$ for all $r>0$, $θ\\in\\mathbb S^{n-1}$. We establish a $(1,p)$ sparse bound for $T_{P,Ω}^*$, with the sparse constant growing at most linearly in $p'$. When $Ω\\in L^{q,1} \\log L$, the estimate includes the endpoint $p=q'$.",
+      "title": "Endpoint sparse bounds for oscillatory singular integrals with rough kernels",
+      "url": "https://arxiv.org/abs/2612.12959",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.12820",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-08T09:41:54Z",
+      "summary": "In this paper, we study the ring theoretic characterizations of Laurent phenomenon algebras (briefly, LP algebras). First, we obtain the unit group of LP algebras and show that all cluster variables are irreducible when all exchange polynomials are nontrivial. Second, we characterize the unique factorization of LP algebras through the Laurent phenomenon. Then, we give a criterion for a LP algebra to be a unique factorization domain. In addition, under the condition that the LP algebra is equal to its lower bound, we give a sufficient condition for the LP algebra to be a unique factorization domain. Finally, we show the unique factorization of upper LP algebras when the exchange polynomials are consistent with the corresponding exchange Laurent polynomials.",
+      "title": "A ring-theoretic perspective on Laurent phenomenon algebras",
+      "url": "https://arxiv.org/abs/2612.12820",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.12537",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-08T06:13:37Z",
+      "summary": "In the planar three-body problem with equal masses and Newtonian attraction, Chenciner and Montgomery proved in 2000 that the action has a collision-free minimiser among loops with the symmetry group $D_6$ of the figure eight. Whether this minimiser is unique has been open since; in 2002 Chenciner listed it among the global questions that \"seem to be out of reach at the moment\". We prove that it is unique: the minimisers are exactly the figure eight and its images under the isometries of the plane that preserve the symmetry class. Equivalently, the twelfth of the eight joining an Euler configuration to an isosceles one is the unique minimiser, up to the mirror, of the action among paths between these two sets of configurations, and it is nondegenerate. The proof is a calibration argument in the shape space: a piecewise polynomial subsolution of the Hamilton-Jacobi equation bounds the action of paths that leave a tube around the eight, and a field of extremals with no focal points calibrates the paths that stay in it. The finitely many inequalities this requires are verified in interval arithmetic. The verification is packaged as a certificate, read as untrusted data by a separate checker that recomputes every inequality and builds the covering itself; a mutated certificate is rejected. The subsolution has 13,248 cells (1.3e9 interval sub-boxes); the certificate has 11,556 leaves for the field, 2,190 further leaves for the boundary records and 230 boxes near the end.",
+      "title": "The figure eight is the unique action minimiser in its symmetry class",
+      "url": "https://arxiv.org/abs/2612.12537",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.12482",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-08T05:06:21Z",
+      "summary": "We extend Nguyen's shadow theorem from rational function fields in one variable to $F=K(t_1,\\ldots,t_d)$, where $d$ is fixed and $K$ is an ultraproduct of fields $k_s$. Using total-degree bounds and Gauss's lemma, we show that each finite separable extension of $F$ has shadows over $k_s(t_1,\\ldots,t_d)$ of the same degree for almost all $s$. In the Galois case the shadows have the same Galois group. The original extension is recovered as the algebraic part of the ultraproduct of its shadows. It follows that the maximal abelian extension of $F$ is the algebraic part of the ultraproduct of the component maximal abelian extensions. For any field containing a finite field, we use the normal basis theorem to realize every cyclic extension of degree $n$ by a Lang equation on the unit group of the group algebra of a cyclic group of order $n$. The solution fields generate the maximal abelian extension and give a componentwise description when the $k_s$ are finite, including when $K$ has characteristic zero. We also extend the shadow and transfer theorems to finitely generated, separably generated function fields. For such fields over arbitrary pseudofinite constants, an elementary embedding into an ultraproduct of finite fields gives shadows and a componentwise Lang description of the maximal abelian extension in both positive and zero characteristic.",
+      "title": "An analogue of the Kronecker--Weber theorem for function fields in several variables",
+      "url": "https://arxiv.org/abs/2612.12482",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.12139",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-07T22:03:25Z",
+      "summary": "We prove that the quotient of the enveloping algebra of the Witt algebra over a field of characteristic zero by any nonzero two-sided ideal satisfies a weak standard identity on the image of the Witt algebra. The result complements recent work by Pham on the ideal structure of the enveloping algebra of the Witt algebra. The proof relies on a recent theorem of Feigin, Kanel-Belov and Khoroshkin on submodules of symmetric powers of tensor density modules.",
+      "title": "Standard identities and two-sided ideals in the enveloping algebra of the Witt algebra",
+      "url": "https://arxiv.org/abs/2612.12139",
       "version": 1
     }
   ],
