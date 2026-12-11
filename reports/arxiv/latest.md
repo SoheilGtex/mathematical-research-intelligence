@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-08 | [Bound-Optimized Randomized Kaczmarz for Least-Squares Problems](https://arxiv.org/abs/2612.13652) | math.NA |
-| 2026-12-08 | [An Efficient FFT--Woodbury Shifted Interface Method for Robin Interfaces on Unfitted Cartesian Grids](https://arxiv.org/abs/2612.13600) | math.NA |
-| 2026-12-08 | [Equivalent Algebraic Characterizations of Local Smoothing Estimates](https://arxiv.org/abs/2612.13529) | math.CA |
-| 2026-12-08 | [Section ideals and ramification of Ore extensions](https://arxiv.org/abs/2612.13493) | math.RA |
-| 2026-12-08 | [A Comparative Study of Lattice Boltzmann Methods for Elastodynamics](https://arxiv.org/abs/2612.13466) | math.NA |
-| 2026-12-08 | [The field of rational numbers has finite existential rank](https://arxiv.org/abs/2612.13457) | math.LO |
-| 2026-12-08 | [Unphysical perturbation growth in flux-differencing semidiscretizations of the Euler density-wave problem: the role of acoustic energy conservation](https://arxiv.org/abs/2612.13441) | math.NA |
-| 2026-12-08 | [Stabilizer products and transitive subgroups of the random poset](https://arxiv.org/abs/2612.13409) | math.LO |
-| 2026-12-08 | [A Massively Parallel Three-Grid Multiscale Preconditioner on GPUs for High-Contrast Flow Problems](https://arxiv.org/abs/2612.13407) | math.NA |
-| 2026-12-08 | [The logarithmic free spectrum of a finite group](https://arxiv.org/abs/2612.13383) | math.LO |
+| 2026-12-10 | [Dunkl--Hausdorff operators: sharp norms, Dunkl--Wigner transform and Parseval--Goldstein relations](https://arxiv.org/abs/2612.16665) | math.CA |
+| 2026-12-10 | [Sharp entropic uncertainty relation for four quadratures](https://arxiv.org/abs/2612.16528) | math.CA |
+| 2026-12-10 | [On supports of smooth functions with vanishing $m$th differences of step $1/m$](https://arxiv.org/abs/2612.16511) | math.CA |
+| 2026-12-10 | [Sharp Thresholds for Global Boundedness in the Dieckerhoff--Zehnder Equation](https://arxiv.org/abs/2612.16416) | math.CA |
+| 2026-12-10 | [Positivity of odd diagonal Padé reciprocal coefficients](https://arxiv.org/abs/2612.16407) | math.CA |
+| 2026-12-10 | [Localized Approximate Eigenfunctions and Fourier Truncation for Incommensurate Schrödinger Operators](https://arxiv.org/abs/2612.16114) | math.NA |
+| 2026-12-10 | [Numerical approximation of slow-fast SDEs driven by fractional Brownian motion and standard Brownian motion](https://arxiv.org/abs/2612.16074) | math.NA |
+| 2026-12-10 | [Presenting integral queer Schur superalgebras](https://arxiv.org/abs/2612.15976) | math.RA |
+| 2026-12-10 | [Regularized Saddle-Free Newton: A Globally Convergent and Efficient Non-Convex Newton Method](https://arxiv.org/abs/2612.15946) | math.NA |
+| 2026-12-10 | [Evaluating Dot Products in Multisign Vector Spaces](https://arxiv.org/abs/2612.15936) | math.RA |
 
 ## Methodology
 
