@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-10 | [Dunkl--Hausdorff operators: sharp norms, Dunkl--Wigner transform and Parseval--Goldstein relations](https://arxiv.org/abs/2612.16665) | math.CA |
-| 2026-12-10 | [Sharp entropic uncertainty relation for four quadratures](https://arxiv.org/abs/2612.16528) | math.CA |
-| 2026-12-10 | [On supports of smooth functions with vanishing $m$th differences of step $1/m$](https://arxiv.org/abs/2612.16511) | math.CA |
-| 2026-12-10 | [Sharp Thresholds for Global Boundedness in the Dieckerhoff--Zehnder Equation](https://arxiv.org/abs/2612.16416) | math.CA |
-| 2026-12-10 | [Positivity of odd diagonal Padé reciprocal coefficients](https://arxiv.org/abs/2612.16407) | math.CA |
-| 2026-12-10 | [Localized Approximate Eigenfunctions and Fourier Truncation for Incommensurate Schrödinger Operators](https://arxiv.org/abs/2612.16114) | math.NA |
-| 2026-12-10 | [Numerical approximation of slow-fast SDEs driven by fractional Brownian motion and standard Brownian motion](https://arxiv.org/abs/2612.16074) | math.NA |
-| 2026-12-10 | [Presenting integral queer Schur superalgebras](https://arxiv.org/abs/2612.15976) | math.RA |
-| 2026-12-10 | [Regularized Saddle-Free Newton: A Globally Convergent and Efficient Non-Convex Newton Method](https://arxiv.org/abs/2612.15946) | math.NA |
-| 2026-12-10 | [Evaluating Dot Products in Multisign Vector Spaces](https://arxiv.org/abs/2612.15936) | math.RA |
+| 2026-12-10 | [A Bridging Identity Between the Group Fourier Transform and the Strichartz Fourier Transform on the Heisenberg Group](https://arxiv.org/abs/2612.17219) | math.CA |
+| 2026-12-10 | [Adaptive Spherical Framelet-TV Regularization on Nested Spherical Designs](https://arxiv.org/abs/2612.17168) | math.NA |
+| 2026-12-10 | [Graph Multirate Runge Kutta for Scalar Conservation Laws](https://arxiv.org/abs/2612.17073) | math.NA |
+| 2026-12-10 | [Hypergeometric evaluations via Euler's telescoping](https://arxiv.org/abs/2612.17049) | math.CA |
+| 2026-12-10 | [Compatible Weight-Adjusted Mass Preconditioning](https://arxiv.org/abs/2612.17006) | math.NA |
+| 2026-12-10 | [A Fully Adaptive Method for the Optimal Control of Semilinear Elliptic PDEs Under Uncertainty Using Low-Rank Tensors](https://arxiv.org/abs/2612.16997) | math.NA |
+| 2026-12-10 | [Planar Sobolev Extension and Trace](https://arxiv.org/abs/2612.16956) | math.CA |
+| 2026-12-10 | [Every transcendental entire function defines $\\mathbb{Z}$ over the real field](https://arxiv.org/abs/2612.16939) | math.LO |
+| 2026-12-10 | [Nonuniqueness of Substitutional Necessity](https://arxiv.org/abs/2612.16929) | math.LO |
+| 2026-12-10 | [Marcinkiewicz-type multiplier theorems and Littlewood--Paley inequalities for partitions with prescribed interval lengths](https://arxiv.org/abs/2612.16886) | math.CA |
 
 ## Methodology
 

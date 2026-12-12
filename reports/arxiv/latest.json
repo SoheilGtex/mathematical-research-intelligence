@@ -1,6 +1,138 @@
 {
   "papers": [
     {
+      "arxiv_id": "2612.17219",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-10T18:04:20Z",
+      "summary": "We record a pointwise identity relating the classical Weyl transform and the Strichartz Weyl transform, and show that it specialises to an analogous identity relating the classical, operator-valued group Fourier transform(GFT) on the Heisenberg group to the Strichartz Fourier transform(SFT). This sharpens the previously known relation between these two transforms, which held only at the level of squared norms. This bridging identity transports results in both directions. From the GFT-side, it yields simplified, unified proofs of existing SFT results, including Hardy's and Ingham's theorems. It also yields a kernel-free proof that Strichartz Fourier multiplier operators coincide with classical joint spectral multipliers, recovering the $L^p$-boundedness and translation-invariance results of Dasgupta and Gulia without the explicit convolution-kernel computation. The same mechanism yields a positivity transfer and a weighted Plancherel identity linking the SFT to Sobolev norms. Conversely, the same identity transports a family of weighted norm inequalities for the SFT, including Pitt's inequality, a Heisenberg-Pauli-Weyl uncertainty principle, and Paley's inequality, into corresponding statements for the GFT, previously unavailable outside the case $p=q=2$. We carry both the classical and the recent sharp Bochner-Riesz boundedness thresholds for the sublaplacian to the SFT-side, where this result was previously obtained via the Strichartz Weyl transform. We show that interpolation, the natural argument available on the SFT- side alone, cannot reproduce the sharp threshold. We do not reprove the existing theorems on either side. Our contribution is the bridging identity itself, and the two-directional transport of results between the group Fourier transform and the Strichartz Fourier transform.",
+      "title": "A Bridging Identity Between the Group Fourier Transform and the Strichartz Fourier Transform on the Heisenberg Group",
+      "url": "https://arxiv.org/abs/2612.17219",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.17168",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-10T17:34:45Z",
+      "summary": "We propose an adaptive spherical framelet-total variation (ASFTV) model for image restoration on the sphere $\\mathbb S^2$, which splits the unknown signal into a bandlimited component regularized by framelet sparsity and a geometric component regularized by total variation. Moreover, we discretize the model on a nested hierarchy of spherical $T$-designs, whose polynomial exactness degree is chosen relative to the harmonic bandlimit to ensure discretization consistency. The framelet penalty carries data-dependent weights built from the local cap-averaged wavelet energy, which gives spatially adaptive shrinkage on the sphere. Based on the frozen-weight convex surrogate of this nonconvex model, we develop a joint primal-dual algorithm of Loris-Verhoeven type in which both priors act on the same residual at every iteration, and we establish the existence of minimizers of the surrogate and the convergence of the joint iteration. Numerical experiments demonstrate the effectiveness of our approach for spherical denoising, inpainting, deblurring, and super-resolution of ETOPO data.",
+      "title": "Adaptive Spherical Framelet-TV Regularization on Nested Spherical Designs",
+      "url": "https://arxiv.org/abs/2612.17168",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.17073",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-10T16:48:57Z",
+      "summary": "We formulate conservative local time stepping for finite volume discretizations of conservation laws on a graph as an explicit sparse block Runge Kutta method, the Graph Multirate Runge Kutta (GMRK) method. Each cell advances with forward Euler substeps whose number is an integer power of a base $m\\ge 2$, all substeps are rows of one multirate Butcher tableau (MRBT), and each face flux is weighted by the substep of the finer of its two cells. The coefficients are indexed by cell and face and depend only on the refinement levels. A macro step consists of flux evaluations and products of state independent sparse matrices with vectors, and for linear transport it is a single affine map. For $m=2$, the method coincides with adaptive conservative time integration ($\\mathsf{ACTI}$). Among flux form methods, conservation holds for arbitrary stage fluxes if and only if the two cells of each face share its weights. Mass is conserved for every distribution of refinement levels, and a discrete maximum principle holds under the local forward Euler limit of each cell. The analysis is restricted only to first order discretizations in space and time. Numerical experiments confirm the algebraic form against its implementation to machine precision, and conservation and the maximum principle on heterogeneous transport problems, with up to three orders of magnitude fewer cell updates than a single rate method.",
+      "title": "Graph Multirate Runge Kutta for Scalar Conservation Laws",
+      "url": "https://arxiv.org/abs/2612.17073",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.17049",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-10T16:30:29Z",
+      "summary": "In this paper, we establish a pair of summation formulas for basic hypergeometric series by means of Euler's telescoping identity. Our approach is based on polynomial factorizations and yields evaluations in terms of quotients of infinite q-shifted factorials without imposing degree restrictions on the underlying polynomials. By taking suitable classical limits, we also obtain evaluations of generalized hypergeometric series at unity in terms of gamma functions. We show the applicability of our results through various explicit examples, including a family arising from Chebyshev polynomials of the first kind and families of evaluations at arbitrary positive integral powers of the base.",
+      "title": "Hypergeometric evaluations via Euler's telescoping",
+      "url": "https://arxiv.org/abs/2612.17049",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.17006",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-10T16:09:18Z",
+      "summary": "The weight-adjusted approximation of the inverse of a weighted mass matrix requires only two solves with the unweighted mass matrix and one product with the mass matrix of the reciprocal weight. Instead of replacing the mass matrix, as in weight-adjusted discontinuous Galerkin methods, we analyze it as a preconditioner for arbitrary finite-dimensional subspaces of scalar- or vector-valued $L^2$ and uniformly positive definite scalar or matrix weights. We prove sharp, mesh-independent bounds: all eigenvalues of the preconditioned mass matrix lie between one and the ratio of the arithmetic and harmonic means of the weight's extreme eigenvalues, and they cluster near one when the space nearly contains its image under multiplication by the weight. For spline spaces with identical component spaces, the condition number converges to one at least quadratically in the mesh size for smooth weights; for mixed-component spaces, it need not. We apply the preconditioner to mapped spline de Rham sequences. For each space, the complementary Piola transform with the inverse material tensor induces exactly the reciprocal weight. In two- and three-dimensional experiments, it requires fewer conjugate gradient iterations than the Jacobi, Kronecker and Loli-Sangalli-Tani preconditioners. For the $H(\\mathrm{curl})$ and $H(\\mathrm{div})$ spaces, it reduces the condition number three- to sevenfold and the solve time two- to fivefold relative to the best alternative. Scalar-space solve times are comparable.",
+      "title": "Compatible Weight-Adjusted Mass Preconditioning",
+      "url": "https://arxiv.org/abs/2612.17006",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.16997",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-10T16:05:12Z",
+      "summary": "In this paper, an adaptive algorithm for the numerical solution of optimal control problems under uncertainty is presented. A class of semilinear elliptic partial differential equations (PDEs) with uncertain coefficients is analyzed. It governs an optimal control problem, for which the existence of a solution is shown and an adjoint-based expression of the reduced gradient is derived. Error estimates for a deterministic problem are generalized to the stochastic setting to apply an inexact trust-region algorithm to the problem. This method requires the evaluation of the objective function of the optimal control problem and its gradient up to a certain accuracy. These error bounds are transferred to bounds on the solution of the state and adjoint equation. An adaptive solution technique with low-rank tensors for the arising PDEs is presented. It balances the error contributions stemming from the discretization of the physical and stochastic spaces as well as from the inexact solution of the discrete system. Numerical results illustrate the operation and the properties of the algorithm.",
+      "title": "A Fully Adaptive Method for the Optimal Control of Semilinear Elliptic PDEs Under Uncertainty Using Low-Rank Tensors",
+      "url": "https://arxiv.org/abs/2612.16997",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.16956",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-10T15:42:58Z",
+      "summary": "For $p\\in(1,2)$ and any set $E\\subset\\mathbb R^2$, we construct a linear extension operator from the Sobolev trace space $\\dot W^{2,p}(E)$ to $\\dot W^{2,p}(\\mathbb R^2)$, with norm bounded by a constant depending only on $p$. For any nonempty finite $E$, we characterize the trace seminorm by the $\\ell^p$ norm of at most $C\\#E$ linear functionals, each of depth at most six, where $C$ is absolute. The depth bound of six and the linear dependence of the number of functionals on $\\#E$ are both optimal. The proofs strongly depend on linear extension from the leaves of finite trees with arbitrary positive edge weights and on the constructions of a weighted tree and an auxiliary forest.",
+      "title": "Planar Sobolev Extension and Trace",
+      "url": "https://arxiv.org/abs/2612.16956",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.16939",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-10T15:36:51Z",
+      "summary": "Let $f\\colon\\mathbb{C}^n\\to\\mathbb{C}$ be an entire function that is not a polynomial. We show that $\\mathbb{Z}$ is definable in the expansion $(\\mathbb{R},+,\\cdot,f)$ of the real field. Thus in every expansion of the real field that does not define $\\mathbb{Z}$, every definable entire function is a polynomial. More generally, $\\mathbb{Z}$ is definable in the expansion of the real field by every holomorphic function of one variable with an isolated essential singularity. We also give an example of a closed irreducible analytic curve in $\\mathbb{C}^2$ that is not algebraic but is definable in an expansion of the real field that does not define $\\mathbb{Z}$.",
+      "title": "Every transcendental entire function defines $\\mathbb{Z}$ over the real field",
+      "url": "https://arxiv.org/abs/2612.16939",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.16929",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-10T15:27:53Z",
+      "summary": "We construct two Boolean truth assignments under the substitutional interpretation of necessity for any prescribed values of the propositional letters. The assignments disagree on whether Grzegorczyk's formula is necessary. The proof uses finite Kripke frames to construct the substitutions required by this interpretation. The core idea and technical work of the construction is due to ChatGPT sol 5.6 in Sep 14th. The text contained in the present paper was written entirely by the authors.",
+      "title": "Nonuniqueness of Substitutional Necessity",
+      "url": "https://arxiv.org/abs/2612.16929",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.16886",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-10T15:04:50Z",
+      "summary": "Given a partition of the real line into bounded intervals, we characterize when the two-sided weighted Littlewood--Paley inequalities hold for every partition with the same interval lengths, for all $1<p<\\infty$ and all Muckenhoupt weights $w\\in A_p$. The criterion is that the number of intervals with lengths in $[h,2h)$ be uniformly bounded over $h>0$. If this condition fails, there exists a partition with the same interval lengths for which the Littlewood--Paley property holds only at $p=2$. The periodic counterpart of this result provides an affirmative answer to a conjecture of Hare and Klemes. Under the same condition, we extend the classical Marcinkiewicz multiplier theorem and its weighted form due to Kurtz. For symbols of uniformly bounded quadratic variation, we obtain multiplier bounds on every unweighted $L^p$, $1<p<\\infty$, and on weighted $L^p$ for $2\\le p<\\infty$ and $w\\in A_{p/2}$, including $p=2$ with $w\\in A_1$. For symbols of uniformly bounded $s$-variation and power weights $|x|^α\\in A_p$, we determine the exact range of parameters $(p,s,α)$ for which the corresponding multiplier inclusion holds, and establish failure of strong type boundedness on the boundary of this range within the class of $A_p$ weights.",
+      "title": "Marcinkiewicz-type multiplier theorems and Littlewood--Paley inequalities for partitions with prescribed interval lengths",
+      "url": "https://arxiv.org/abs/2612.16886",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.16830",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-10T14:27:34Z",
+      "summary": "A simple, efficient second-order finite volume scheme for the two-dimensional shallow water equations with variable bottom topography is proposed and analyzed. The method combines hydrostatic reconstruction (HR) with the MUSCL-Hancock (MH) framework on Cartesian grids, requiring a single Riemann solve per interface per time step. The resulting MH-HR scheme is well balanced for the lake-at-rest equilibrium, maintains non-negativity of the water depth under the prescribed time-step restrictions, and achieves formal second-order accuracy in smooth, strictly wet regions. The bed-slope contribution in the Hancock predictor is discretized to preserve the lake-at-rest equilibrium, while positivity-preserving corrections are introduced in the reconstruction, predictor, and corrector steps. The theoretical analysis is carried out for the two-dimensional formulation, with the one-dimensional case following as a special case. Numerical experiments, including lake-at-rest configurations, smooth accuracy tests, dam-break problems with wet-dry interfaces, oscillating lakes, solitary-wave run-up on a sloping beach, and solitary-wave interaction with complex bathymetry, demonstrate the accuracy and robustness of the proposed scheme. Comparisons with the standard second-order MUSCL reconstruction with Runge-Kutta time scheme indicate comparable or better accuracy at a reduced computational cost, making the proposed method an efficient alternative for shallow water simulations.",
+      "title": "A well balanced MUSCL-Hancock scheme for shallow water equations",
+      "url": "https://arxiv.org/abs/2612.16830",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.16816",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-10T14:16:03Z",
+      "summary": "We introduce double Poisson $H$-pseudoalgebras over a cocommutative Hopf algebra $H$, generalizing double Poisson algebras, double Poisson vertex algebras and double multiplicative Poisson vertex algebras, and prove that their representation algebras carry Poisson $H$-pseudoalgebra structures. To relate double Poisson $H$-pseudoalgebra structures to noncommutative bivectors, we construct a double Schouten--Nijenhuis $H$-pseudobracket on the tensor algebra of double $H$-pseudoderivations for finitely generated $H$-differential algebras and relate this tensor algebra to multi-fold $H$-pseudobrackets. The associated noncommutative differential calculus shows that the double Jacobi identity is equivalent both to closure of the graph under the Dorfman $H$-pseudobracket and to compatibility of the double Koszul and Schouten--Nijenhuis $H$-pseudobrackets. As an application, we use the Lie algebra of local functionals induced by a double Poisson $H$-pseudobracket and its action on the underlying algebra to formulate Hamiltonian equations associated to double Poisson $H$-pseudoalgebras and construct integrable hierarchies from operators in a smash product.",
+      "title": "Double Poisson pseudoalgebras over cocommutative Hopf algebras",
+      "url": "https://arxiv.org/abs/2612.16816",
+      "version": 1
+    },
+    {
       "arxiv_id": "2612.16665",
       "categories": [
         "math.CA"
@@ -12,69 +144,69 @@
       "version": 1
     },
     {
-      "arxiv_id": "2612.16528",
+      "arxiv_id": "2612.16651",
       "categories": [
-        "math.CA"
+        "math.LO"
       ],
-      "published": "2026-12-10T10:51:04Z",
-      "summary": "In this letter, we establish sharp Shannon entropic uncertainty relation for four arbitrary one-dimensional quadratures. The optimal lower bound is determined and the extremal behavior is characterized for states of finite second moments. As consequences, we obtain the corresponding sharp result for four linear canonical transforms and a counterexample to an entropic uncertainty conjecture of Hertz and Cerf.",
-      "title": "Sharp entropic uncertainty relation for four quadratures",
-      "url": "https://arxiv.org/abs/2612.16528",
+      "published": "2026-12-10T12:28:53Z",
+      "summary": "Using small cancellation theory over free products of groups, we construct a new functor from the category of graphs to the category of groups. It is an almost full embedding: every nontrivial homomorphism between groups in its image is induced by a unique map of graphs followed by conjugation by a unique element of the target group. Moreover, unlike the restriction to simple graphs of the functor constructed by Przeździecki [28], it sends vertex-surjective maps to surjective homomorphisms and preserves every existing colimit. We give two kinds of applications. The first concerns topological groups. Passing to inverse limits, we obtain an almost full embedding of the category of limit-onto inverse systems of graphs into the category of topological groups and continuous homomorphisms, whose values are prodiscrete groups. Under this embedding epimorphisms correspond to homomorphisms with dense image and regular monomorphisms to closed topological embeddings. The second concerns descriptive set theory. We prove that, on countably infinite perfect groups, the epimorphism relation is an invariantly universal quasi-order, and that the same holds for the relation of admitting a nontrivial homomorphism, once restricted to a suitable isomorphism-invariant Borel class of such groups.",
+      "title": "An almost full embedding of graphs into topological groups via small cancellation",
+      "url": "https://arxiv.org/abs/2612.16651",
       "version": 1
     },
     {
-      "arxiv_id": "2612.16511",
+      "arxiv_id": "2612.16606",
       "categories": [
-        "math.CA"
+        "math.LO"
       ],
-      "published": "2026-12-10T10:34:33Z",
-      "summary": "A description is obtained of the sets $K\\subset [0,1]$ that can occur as supports of functions $f\\in C^{\\infty}(\\mathbb{R})$ whose $m$th differences with step $1/m$ vanish at zero. In particular, it is shown that the Brutman--Passow problem on divided differences has nontrivial solutions in the class $C^{\\infty}[0,1]$.",
-      "title": "On supports of smooth functions with vanishing $m$th differences of step $1/m$",
-      "url": "https://arxiv.org/abs/2612.16511",
+      "published": "2026-12-10T11:58:35Z",
+      "summary": "Awodey's Martin-Löf algebras are a type-theoretic counterpart of the Zermelo-Fraenkel algebras of algebraic set theory, with one acknowledged gap: they have no successor operation. Working with the polynomial universes of Aberlé and Spivak in homotopy type theory, we study what a successor can be. For a polynomial $p$ we consider Palmgren's universe operator, the inductive-recursive universe $\\mathcal{U}(p)$ generated by $p$ under $\\mathbf{1}$, $Σ$ and $Π$, and we introduce its univalent closure $\\overline{\\mathcal{U}}(p)$, defined by a proposition-valued inductive predicate on the universe. We prove that $\\overline{\\mathcal{U}}(p)$ is the initial univalent polynomial with unit, $Σ$- and $Π$-structures under $p$, so that $\\overline{\\mathcal{U}}$ is a closure operator; that the Rezk completion of $\\mathcal{U}(p)$ embeds in $\\overline{\\mathcal{U}}(p)$, with equality exactly when that completion is closed under $Σ$ and $Π$; that equality holds for finitary $p$ and fails for the polynomial of pointed types. The successor of a polynomial $u$ is $\\mathrm{succ}(u)=\\overline{\\mathcal{U}}(u^{+})$, where $u^{+}$ adjoins a name for the type of positions of $u$; it is the least univalent Martin-Löf polynomial containing $u$ as an internal family, and it is closed under the polynomial functor of $u$. Finally we formulate a superuniverse structure on a polynomial universe as a single cartesian lens, on a par with the lenses for $Σ$ and $Π$, and derive from it a universe operator and a successor on positions. Whether a univalent superuniverse can be constructed is left open.",
+      "title": "A universe operator and a successor for polynomial universes",
+      "url": "https://arxiv.org/abs/2612.16606",
       "version": 1
     },
     {
-      "arxiv_id": "2612.16416",
+      "arxiv_id": "2612.16604",
       "categories": [
-        "math.CA"
+        "math.LO"
       ],
-      "published": "2026-12-10T09:27:41Z",
-      "summary": "We prove that every solution of the Duffing equation \\[ \\ddot{x}+x^{2n+1}+\\sum_{i=0}^{d}p_i(t)x^i=0, \\qquad p_i\\in C^0(\\mathbb{R}/\\mathbb{Z}), \\] is globally bounded whenever $d\\le d_n:=1+\\lfloor n/2\\rfloor$. At the very next degree, we construct a coefficient $p$ for which the equation \\[ \\ddot{x}+x^{2n+1}+p(t)x^{d_n+1}=0, \\qquad p\\in C^0(\\mathbb{R}/\\mathbb{Z}), \\] admits escaping solutions. More generally, for each degree $i\\ge2$ we identify the regularity classes that guarantee boundedness and those that contain a coefficient with an escaping solution. This classification covers the $L^p$ scale for low-degree coefficients and the Hölder scale $C^γ$ for higher-degree coefficients, including all endpoint cases.",
-      "title": "Sharp Thresholds for Global Boundedness in the Dieckerhoff--Zehnder Equation",
-      "url": "https://arxiv.org/abs/2612.16416",
+      "published": "2026-12-10T11:57:45Z",
+      "summary": "Aberlé and Spivak axiomatise models of dependent type theory as polynomial universes: univalent polynomials in homotopy type theory equipped with cartesian lenses expressing closure under type formers. Every polynomial has a universal univalent quotient, its Rezk completion, and they leave open which conditions on a non-univalent polynomial guarantee that its completion is again closed under $Σ$ or $Π$. We answer this as follows. (1) The completion of $u$ is closed under a dependent type former $F$ exactly when the image of $u$ in the universe is closed under $F$. (2) A sufficient condition is that $u$ is merely closed under $F$ and that the fibres of $u$ are projective with respect to the unit of the completion, a choice principle that holds automatically for univalent polynomials and for polynomials with finite fibres. (3) The condition cannot be dropped: we exhibit a polynomial with $Σ$- and $Π$-structures whose completion has no $Π$-structure, and a polynomial with a $Σ$-structure whose completion has no $Σ$-structure. Both counterexamples are theorems of plain homotopy type theory with a circle; no choice-violating model is required. Projectivity is not necessary.",
+      "title": "When is the Rezk completion of a polynomial closed under $Σ$ and $Π$?",
+      "url": "https://arxiv.org/abs/2612.16604",
       "version": 1
     },
     {
-      "arxiv_id": "2612.16407",
+      "arxiv_id": "2612.16475",
       "categories": [
-        "math.CA"
+        "math.RA"
       ],
-      "published": "2026-12-10T09:23:36Z",
-      "summary": "We prove that for every odd $n$ the reciprocal of the denominator of the diagonal $[n/n]$ Padé approximant to the exponential has strictly positive Maclaurin coefficients. This settles the diagonal case of a conjecture of Fasi and Higham and implies the same positivity for the approximants themselves. For $n\\ge 7$ the proof starts from Cauchy's integral formula for a coefficient. The reciprocal is expanded in powers of the Padé error, and for each term of the expansion the path of integration is moved to a curve on which the integrand is positive. Each coefficient thereby becomes a sum of positive integrals, of tails of integrals over the imaginary axis, and of a remainder, and we show that the positive integrals outweigh the tails and the remainder. The degrees one, three and five are settled by direct computation.",
-      "title": "Positivity of odd diagonal Padé reciprocal coefficients",
-      "url": "https://arxiv.org/abs/2612.16407",
+      "published": "2026-12-10T10:05:36Z",
+      "summary": "Let $W_n$ denote the Lie algebra of formal vector fields in $n$ variables over a field $\\kk$ of characteristic zero and $L_0$ its subalgebra of vector fields vanishing at the origin. We show that the complements of $L_0$ in $W_n$ are, up to isomorphism, precisely the $n$-dimensional Lie algebras. The Lie bracket of any $n$-dimensional Lie algebra is thereby described as a deformation of the abelian Lie algebra of constant vector fields using deformation maps, a notion that generalizes the Chevalley--Eilenberg $1$-cocycles. Moreover, isomorphic complements are conjugate by a formal change of coordinates, and every isomorphism between them is induced by a unique formal change of coordinates. Similar results hold for universal enveloping algebras, but not for finite-dimensional Hopf algebras: in general, no factorization of a Hopf algebra has all $n$-dimensional Hopf algebras as complements. Finally, we show that the deformation maps with values in the linear vector fields correspond bijectively to the right-symmetric algebra structures on $\\kk^n$ and to the relative Rota--Baxter operators of weight zero on $\\mathfrak{gl}_n(\\kk)$ with respect to its natural module $\\kk^n$. The Lie algebras they realize are exactly those admitting a left-symmetric (pre-Lie) structure.",
+      "title": "Every finite-dimensional Lie algebra is a deformation of the abelian Lie algebra",
+      "url": "https://arxiv.org/abs/2612.16475",
       "version": 1
     },
     {
-      "arxiv_id": "2612.16114",
+      "arxiv_id": "2612.16423",
       "categories": [
-        "math.NA"
+        "math.RA"
       ],
-      "published": "2026-12-10T04:48:40Z",
-      "summary": "In this paper, we investigate quantum states of incommensurate Schrödinger operators using the irrational-window-filter projection method (IWFPM) and local effective theory. Theoretically, we establish a connection between the two approaches to provide a mathematical understanding of the localized states computed by IWFPM. We extend the local effective approximation to repeated centers and match its Fourier indices with those of IWFPM. For this extended construction, we establish a residual estimate and provide quantitative guidance for Fourier truncation. As an application, we study a one-dimensional Schrödinger operator with a Gaussian-comb potential. We first test the localized approximate eigenfunctions obtained from local effective theory by evaluating their physical residuals, finding numerical behavior consistent with the theoretical estimate. For small mismatch parameters, the effective energies and local wavefunction profiles agree closely with independently computed finite IWFPM eigenpairs. Over larger physical intervals, the IWFPM densities exhibit repeated peaks near the locations predicted by the extended local effective construction. The two approaches also show closely matching Fourier-mass distributions, and the IWFPM results support the theoretical prediction for Fourier truncation widths. For larger mismatch parameters, the localized approximations have large physical residuals, whereas IWFPM still produces numerical approximations with small residuals on the tested intervals and different spatial profiles.",
-      "title": "Localized Approximate Eigenfunctions and Fourier Truncation for Incommensurate Schrödinger Operators",
-      "url": "https://arxiv.org/abs/2612.16114",
+      "published": "2026-12-10T09:32:09Z",
+      "summary": "We give the sandpile group of a wired rectangle a commutative ring structure by choosing a corner. Each configuration is obtained from a grain at that corner by applying a polynomial in the two path matrices. Composing the corresponding operators multiplies configurations, and the toppling relations generate an ideal. We use the quotient ring to determine the $p$-primary part of the group for every odd prime $p$. Put $M=m+1$ and $N=n+1$ for an $m\\times n$ rectangle. When $p\\nmid MN$, a finite table for $p$ gives all cyclic factors of order at least $p^2$ by divisibility tests on $M$ and $N$. In general, the factors supported by the prime-to-$p$ parts of $M$ and $N$ reappear with their orders multiplied by $p^{v_p(MN)}$. We give the orders and multiplicities of the remaining factors as well.",
+      "title": "Rectangular sandpile rings and their $p$-primary structure",
+      "url": "https://arxiv.org/abs/2612.16423",
       "version": 1
     },
     {
-      "arxiv_id": "2612.16074",
+      "arxiv_id": "2612.16242",
       "categories": [
-        "math.NA"
+        "math.RA"
       ],
-      "published": "2026-12-10T04:02:08Z",
-      "summary": "This paper aims to study the numerical approximation for a class of slow-fast stochastic differential equations driven by mixed noises, in which the slow component is driven by multiplicative fractional Brownian motion with Hurst parameter $H>1/2$, while the fast component is driven by standard Brownian motion. Inspired by the heterogeneous multiscale method employed in [10], we first establish a strong averaging principle with an explicit optimal convergence rate $1/2$. To the best of our knowledge, this is the first result establishing the optimal convergence rate in this setting. We then construct a numerical scheme by combining a macro-solver modified Euler--Maruyama scheme for the averaged equation with micro-solver that approximates the exact averaged drift. Finally, we establish the strong convergence of the numerical solution to the exact solution with an explicit rate. This rate depends explicitly on the scale parameter $\\varepsilon$, the Hurst parameter $H$, the macro-time step size $Δ_1$ and micro-time step size $Δ_2$, and the number $M$ of micro time steps. Two examples are taken to verify the theoretical results.",
-      "title": "Numerical approximation of slow-fast SDEs driven by fractional Brownian motion and standard Brownian motion",
-      "url": "https://arxiv.org/abs/2612.16074",
+      "published": "2026-12-10T07:05:57Z",
+      "summary": "Let $\\mathfrak{q}(n)$ be the queer Lie superalgebra over an algebraically closed field of characteristic $p>2$, let $Z_{\\mathcal{P}}$ be the $p$-center of $U(\\mathfrak{q}(n))$, and let $h_1,\\ldots,h_n$ be the even diagonal standard basis elements. For each positive odd integer $j$, let $q_j\\in\\mathbb{Z}[h_1,\\ldots,h_n]$ be the coefficient of $T^j$ in $\\prod_{i=1}^n(1+h_iT)/(1-h_iT)$; we first construct an even central element in the enveloping algebra over $\\mathbb{Z}_{(p)}$ whose unshifted Harish-Chandra image is $q_j$, and then reduce its coefficients modulo $p$ to obtain an even central element $\\widehat{q}_j\\in U(\\mathfrak{q}(n))$. The elements $\\widehat{q}_j$ with $1\\leq j<np$ and $j$ odd generate the supercenter over $Z_{\\mathcal{P}}$. The supercenter is a purely even domain and is free of rank $p^n$ over $Z_{\\mathcal{P}}$.",
+      "title": "Generators and Freeness of the Supercenter of the Universal Enveloping Algebra of $\\mathfrak{q}(n)$ in Odd Characteristic",
+      "url": "https://arxiv.org/abs/2612.16242",
       "version": 1
     },
     {
@@ -86,138 +218,6 @@
       "summary": "Queer Schur superalgebras $\\mathcal{Q}(n,r)$ are foundational objects in super-representation theory, providing a crucial bridge between the representation theories of queer Lie superalgebras $\\mathfrak{q}(n)$ and Sergeev algebras. Let $\\mathcal{U}(\\mathfrak{q}(n))$ denote the universal enveloping algebra of the queer Lie superalgebra $\\mathfrak{q}(n)$. There exists a canonical surjective superalgebra homomorphism $φ_r:\\mathcal{U}(\\mathfrak{q}(n))\\to\\mathcal{Q}(n,r)$. Set $\\mathcal{Q}(n,r)_{\\mathbb{Z}}=φ_r(\\mathcal{U}(\\mathfrak{q}(n))_{\\mathbb{Z}})$, where $\\mathcal{U}(\\mathfrak{q}(n))_{\\mathbb{Z}}$ is the integral form of $\\mathcal{U}(\\mathfrak{q}(n))$. For a commutative ring $\\mathscr{R}$, define $\\mathcal{Q}(n,r)_{\\mathscr{R}}=\\mathcal{Q}(n,r)_{\\mathbb{Z}}\\otimes_{\\mathbb{Z}}\\mathscr{R}$. In this paper, we establish a presentation of $\\mathcal{Q}(n,r)_{\\mathscr{R}}$ by explicit generators and relations over an arbitrary commutative ring $\\mathscr{R}$. We further extend this result to the quantum setting, obtaining an analogous presentation for the quantum queer Schur superalgebra over any parameter ring. As a key application, we employ these presentations to construct Frobenius morphisms for both the classical and quantum queer Schur superalgebras. These morphisms furnish the necessary framework for exploring characteristic-dependent phenomena in super-representation theory.",
       "title": "Presenting integral queer Schur superalgebras",
       "url": "https://arxiv.org/abs/2612.15976",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.15946",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-10T00:51:36Z",
-      "summary": "We present a novel second-order method for smooth unconstrained non-convex optimization which we call Regularized Saddle-Free Newton (R-SFN). This work builds upon several existing ideas related to improving the theoretical and practical performance of Newton's method. In particular, we develop a non-linear transformation of the Hessian which ensures it is positive definite at each iteration by approximating the regularized matrix absolute value. We show that, with a particular form of regularization proportional to the norm of the gradient and an appropriate deterministic perturbation, our method converges globally to approximate second-order stationarity with $\\mathcal{O}(ε^{-3/2})$ iteration complexity. Moreover, our method inherits the property of local quadratic convergence that is central to Newton-type methods. Beyond theory, we describe an efficient matrix-free Krylov subspace method for computing the update via Lanczos function approximation (LFA), ensuring our algorithm is scalable to higher dimensional problems. Furthermore, we detail a simple linesearch procedure that circumvents knowledge of any global constants. Using the CUTEst optimization benchmark, we empirically show that R-SFN is competitive with Adaptive Regularization with Cubics (ARC), which is considered among the state of the art for general non-convex solvers.",
-      "title": "Regularized Saddle-Free Newton: A Globally Convergent and Efficient Non-Convex Newton Method",
-      "url": "https://arxiv.org/abs/2612.15946",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.15936",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-10T00:36:51Z",
-      "summary": "The classical dot product relates relative orientation to norms and distance. When a coordinate admits more than two signs, this relationship breaks down: metric polarization cannot distinguish certain oriented-orthogonal configurations from oriented-opposite ones, while oriented products depend on grouping. How can we distinguish these geometric relations while preserving norms and distance? We address this problem within Multisign Algebra, whose vector spaces with real magnitudes are finite products of metric spiders with $s \\geq 2$ cyclically labelled branches. Using sign division and magnitude multiplication, we verify three two-coordinate geometric axioms and establish necessary and sufficient conditions for lossless grouping and geometric admissibility. We prove the existence of conservative two-coordinate representations for every pair in at least two coordinates and construct direct and successive reductions. For $s>2$, negative metric polarization excludes precisely the nonzero neutral values from the attainable spectrum, whereas nonnegative polarization determines a unique admissible product. For $s>2$ and at least three coordinates, we prove that no scalar selector universally satisfies both conjugation equivariance and simultaneous permutation invariance. We develop a contribution-based selector that returns sets when a compatible scalar choice is impossible within this model. All 18,027 test pairs pass the conservation and selection symmetry checks. Among 18,000 stratified pairs, the selector returns singletons in 99.82% of cases and retains the canonical product in 99.69%. A nine-method benchmark comprising 1,620 timings yields a median of 188 ms for constructive selection with reconstruction at $10^5$ coordinates. These results establish a framework for studying relative orientation while preserving pairwise multisign geometry.",
-      "title": "Evaluating Dot Products in Multisign Vector Spaces",
-      "url": "https://arxiv.org/abs/2612.15936",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.15915",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-09T23:53:27Z",
-      "summary": "We complete the classification, up to graded algebra isomorphism, of finite-dimensional real division algebras with a homogeneous basis $\\{v_g:g\\in G\\}$ satisfying $v_gv_h=C(g,h)v_{gh}$, where $G$ is a finite group and $C(g,h)\\in\\{\\pm1\\}$. No associativity or associator symmetry is assumed. The dimension theorem reduces the problem to groups of orders $1,2,4,8$. Combining the earlier abelian classification with the results proved here gives exactly fifteen graded-isomorphism classes: the real, complex, quaternion, tesseranion, and octonion algebras, four classes graded by $\\mathbb{Z}_4\\times\\mathbb{Z}_2$, and six classes graded by $Q_8$. No division algebra in this class is graded by $D_4$ or $\\mathbb{Z}_8$. The principal new obstruction settles the unrestricted cyclic case. A balanced-cycle criterion for semilinear signed permutations, combined with homogeneous principal isotopy, reduces every hypothetical $\\mathbb{Z}_8$-graded example to two normal forms with six essential signs. Eight universal determinant identities exclude both forms without enumerating their sign parameters. For $Q_8$, exact determinant and orbit verifications classify a seven-sign family into six graded-isomorphism classes. We also give finite linear obstructions for elementary abelian groups of rank at least four and for $D_4$. All computations use exact arithmetic. The classification extends precisely to real scalar tables whose positive part is a homogeneous coboundary; arbitrary real scalar tables lie outside this assertion.",
-      "title": "Classification of Sign-Twisted Graded Real Division Algebras",
-      "url": "https://arxiv.org/abs/2612.15915",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.15880",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-09T22:52:41Z",
-      "summary": "We study column subset selection when the columns of a matrix come in equal-sized blocks that must be selected whole. In column-pivoted QR, the norm of a residual column is also its volume. For a block these quantities can differ, and we study the pivot rule that chooses the residual block of largest volume. For a matrix augmented with an identity, we bound the worst volume relative to the best and show that this bound is attained. In this setting greedy pivoting retains at least a fraction $1 - 1/e$ of the optimal log-volume. A maximum-volume selection can miss the bounds on residual singular values that rank-revealing QR gives for other selections of the same number of blocks. Equal block widths also let us represent each block as one tubal column of a third-order tensor. We define a volume through the singular tubes of the $\\star_{\\mathbf{M}}$-product. This tubal volume bounds block volume from above for every orthogonal transform $\\mathbf{M}$. For a single residual block, the minimum tubal volume over such transforms is its matrix volume, giving a tensor interpretation of the greedy pivot rule. We compare pivot rules with demonstrations on weather tower placement and gate set tomography.",
-      "title": "Block Column Subset Selection: Understanding Greedy Volume Pivoting",
-      "url": "https://arxiv.org/abs/2612.15880",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.15877",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-09T22:51:58Z",
-      "summary": "We prove that nested spherical designs can be chosen uniformly well-separated. For each $d\\ge2$, every strictly increasing sequence of degrees admits a strictly nested sequence of spherical designs whose separation is at least $ρ_d N^{-1/d}$, where $N$ is the number of points and $ρ_d>0$ depends only on $d$. The main step is an extension theorem for a given finite set $X\\subset\\mathbb S^d$. Let $δ_X$ be its minimum Euclidean distance between distinct points, with $δ_X=+\\infty$ when $X$ has at most one point. For every integer $t'\\ge1$ and every integer $K\\ge A_d\\max\\{(t')^d,δ_X^{-d}\\}$, there is a spherical $t'$-design $X'\\supsetneq X$ with exactly $K$ points and separation at least $ρ_dK^{-1/d}$, where $A_d>0$ depends only on $d$. Taking $X=\\emptyset$ gives a standard design, and taking $X$ to be a $t$-design with $t\\le t'$ gives a nested pair. We prove the theorem by replacing points in the Bondarenko-Radchenko-Viazovska construction and bounding the difference between each inserted and removed evaluation by a Marcinkiewicz-Zygmund inequality. The resulting chains have optimal-order point counts when the degrees grow sufficiently rapidly. Subtracting the two design identities gives necessary growth conditions for strict nested chains. We compute well-separated numerical nested designs on $\\mathbb S^2$ by minimizing the spherical functional $A_{N,t}$ with a separation penalty, using a trust-region method. The experiments use nine families of initial point sets. With $N=(t+1)^2$, the spiral chain reaches $t=400$. We also certify 17 nearby exact nested chains by a computer-assisted proof using joint interval contraction tests.",
-      "title": "Uniformly well-separated nested spherical designs",
-      "url": "https://arxiv.org/abs/2612.15877",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.15720",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-09T19:30:21Z",
-      "summary": "We study the pseudofiniteness of infinite regular graphs, motivated by recent assertions in the literature concerning their model-theoretic properties. We construct a connected countably infinite $3$-regular graph that is not pseudofinite, and extend the construction to $r$-regular graphs for every integer $r\\geq 3$. Our examples are based on a combinatorial arrangement of triangles and other finite configurations whose definable incidence relations yield incompatible counting conditions in finite graphs. These results provide counterexamples to assertions of Markhabatov and Sudoplatov in [Approximations of Regular Graphs, 2022] concerning infinite regular graphs, and show that regularity does not guarantee pseudofiniteness.",
-      "title": "A short note on the pseudofiniteness of regular graphs",
-      "url": "https://arxiv.org/abs/2612.15720",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.15704",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-09T19:18:36Z",
-      "summary": "Let $L$ be a frame, and let $\\mathcal{R}L$ be the set of frame homomorphisms from $\\mathcal{O}(\\mathbb{R})$ to $L$. We study the pointfree continuous functional calculus associated with two elements of $\\mathcal{R}L$. Given $α,β\\in\\mathcal{R}L$ and a continuous map $F:\\mathbb{R}^{2}\\to\\mathbb{R}$, we construct a frame homomorphism $F(α,β):\\mathcal{O}(\\mathbb{R})\\to L$. We give two proofs of this construction. The first is categorical and uses the universal property of the coproduct of frames. The second starts from an explicit formula on rational open intervals and verifies, in four steps, the relations needed to extend that assignment to a frame homomorphism. A corollary identifies the homomorphism obtained by the second method with $F(α,β)$ from the first. We also record the finite-variable extension. No spatiality, separation, or complete-regularity assumption on $L$ is required.",
-      "title": "Continuous Functional Calculus for Frame-Valued Real Functions: Categorical and Rational-Interval Constructions",
-      "url": "https://arxiv.org/abs/2612.15704",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.15468",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-09T18:50:44Z",
-      "summary": "We investigate scalar polynomial functions on the ring $\\mathrm{Ut}_n(\\mathbb{F}_q)$ of upper triangular $n \\times n$ matrices over a finite field $\\mathbb{F}_q$. In the one variable case, we determine the null ideal $N_{\\mathbb{F}_q}(\\mathrm{Ut}_n(\\mathbb{F}_q))$, we count scalar polynomial functions, the scalar permutation polynomials, and the scalar unit-valued polynomial functions on $\\mathrm{Ut}_n(\\mathbb{F}_q)$. A polynomial permutes $\\mathrm{Ut}_n(\\mathbb{F}_q)$, $n\\geq 2$, if and only if it permutes $\\mathbb{F}_q$ and its derivative has no zero in $\\mathbb{F}_q$. The proportions of scalar polynomial permutations and scalar unit-valued polynomial functions in the set of scalar polynomial functions are independent of $n$. In the multivariate case, we show that the null ideal $N^{(k)}_{\\mathbb{F}_q}(\\mathrm{Ut}_n(\\mathbb{F}_q))$ in $k$ variables equals the $n$-th power of the ideal $(x_1^q-x_1,\\ldots,x_k^q-x_k)$ of $\\mathbb{F}_q^k$. Furthermore, we canonically represent scalar polynomial functions in $k$ variables and find their numbers explicitly.",
-      "title": "Scalar polynomial functions of triangular matrices over finite fields",
-      "url": "https://arxiv.org/abs/2612.15468",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.15138",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-09T15:22:05Z",
-      "summary": "We prove that the existence of a universal sofic ultraproduct group with trivial outer automorphism group is independent of ZFC. More precisely, we study the automorphisms of the metric ultraproduct groups $S_{\\mathcal{F}}:=\\prod_{\\mathcal{F}}\\bigl(\\operatorname{Sym}(\\operatorname{PSL}_3(\\mathbb{F}_p)),d_H\\bigr)$ for certain special ultrafilters $\\mathcal{F}$ on the set of primes, whose existence was proven to be consistent by Shelah. These ultrafilters have the special property that they admit few isomorphisms between the (discrete) ultraproducts of certain sequences of finite incidence structures and between ultraproducts of finite fields. In particular, we show using such assumptions on $\\mathcal{F}$ that all automorphisms of the corresponding group $S_{\\mathcal{F}}$ are inner. In the same models witnessing this behaviour, we show that the set of ultrafilters $\\mathcal{U}$ on $\\mathbb{N}$ for which $S_{\\mathcal{U}}$ has trivial outer automorphism group is dense in $\\mathbb{N}^*$. Under this assumption, we also show that the outer automorphism group of every metric reduced product of symmetric groups $\\operatorname{Sym}(k_n)$ (for $k_n \\to \\infty$) with respect to the Hamming distance naturally embeds into the group of homeomorphisms of the Stone-Čech remainder of $\\mathbb{N}$.",
-      "title": "A universal sofic ultraproduct group with trivial outer automorphism group",
-      "url": "https://arxiv.org/abs/2612.15138",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.14981",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-09T13:35:32Z",
-      "summary": "It was conjectured that every dangerous acyclic digraph contains the Yablo digraph as a finitary minor. We construct a countable acyclic digraph on which there is a paradox (a Boolean network without a fixed point), but which contains no such minor. This refutes Conjectures A and D of Beringer (2025). A second counterexample to D is the countably infinite bidirected star, whose maximal acyclic spanning subdigraphs all have finite character. We also construct an acyclic digraph of cardinality continuum with neither a kernel nor a finitary Yablo minor, refuting Conjectures W and C. We also prove that every dangerous acyclic digraph with at most countably many ends contains a finitary Yablo minor, removing the normality assumption in Beringer's theorem.",
-      "title": "A Note on Dangerous Digraphs without Finitary Yablo Minors",
-      "url": "https://arxiv.org/abs/2612.14981",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.14963",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-09T13:25:26Z",
-      "summary": "We prove that the common zero set of two coprime exponential polynomials with polynomial coefficients and phases decomposes into a finite union $U$ of preimages of $\\mathbb{Z}$ under nonconstant polynomials and a remainder. The number of remaining zeros in $|z|\\le R$ grows at most polylogarithmically in $R$, and both $U$ and the remainder are uniquely determined by the common zero set. For linear phases, this bound applies to all common zeros. Assuming Schanuel's conjecture, the remainder is finite, which establishes a generalization of Shapiro's conjecture.",
-      "title": "Structure of Common Zeros of Exponential Polynomials",
-      "url": "https://arxiv.org/abs/2612.14963",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.14818",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-09T11:36:47Z",
-      "summary": "We characterize oracle-sensitive degree in bounded step recursion along arbitrary strict descents. For each block of a uniformly source-definable symmetric Boolean aggregation with nonempty active budget set, the minimum deterministic degree equals dependent orbit-cover rank, clock-tree capacity and single-clock growth rank: the least $e$ such that $D_ρ(B)^k=O(D_ρ(C(B))^e)$ on active budgets for a legal oracle-free unary clock $C$ whose depth dominates $D_ρ(B)$. Nonadaptive sources attain all block minima simultaneously. Polynomial-time computable descents realize every positive deterministic-randomized degree pair $(a,b)$ with $1\\le b\\le a\\le k$. Even identical depth maps, active orbits and full maximum-depth reach profiles determine neither degree. Probabilistic clock capacities bracket randomized degree, with an exact degree-at-most-one characterization. Arbitrary Turing degrees coexist with common reach data and fixed symmetric degree spectra, yet the recursion algebras are pairwise incomparable. For predecessor descent, admissibility and equivalence of legal oracle-free unary Boolean sources are $Π^0_1$-complete; testing deterministic or bounded-error randomized degree at most fixed $0\\le d<k$ is $Σ^0_2$-complete. A scalar compiler connects the model to classical space complexity and characterizes degree-at-most-one transcript laws at a fixed space scale by boundedly many announced query blocks; exact first-one stopping at unbounded lengths requires degree two. Every deterministic adaptive branching program for exact majority on $N\\ge4$ bits with width at most $W$ through layer $\\lfloor N/4\\rfloor$ requires at least $N+\\lfloor N/(8W)\\rfloor$ worst-case queries, even with unrestricted later width. A scalar-interface extension gives $B^k+Ω_F(B^{k-1})$ queries for every fixed legal exact predecessor source $F$ computing majority on $k$-dimensional grids, $k\\ge2$.",
-      "title": "Step Recursion: Exact Oracle Degrees, Clock Capacity and Adaptive Query Lower Bounds",
-      "url": "https://arxiv.org/abs/2612.14818",
       "version": 1
     }
   ],
