@@ -1,223 +1,223 @@
 {
   "papers": [
     {
-      "arxiv_id": "2612.17219",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-10T18:04:20Z",
-      "summary": "We record a pointwise identity relating the classical Weyl transform and the Strichartz Weyl transform, and show that it specialises to an analogous identity relating the classical, operator-valued group Fourier transform(GFT) on the Heisenberg group to the Strichartz Fourier transform(SFT). This sharpens the previously known relation between these two transforms, which held only at the level of squared norms. This bridging identity transports results in both directions. From the GFT-side, it yields simplified, unified proofs of existing SFT results, including Hardy's and Ingham's theorems. It also yields a kernel-free proof that Strichartz Fourier multiplier operators coincide with classical joint spectral multipliers, recovering the $L^p$-boundedness and translation-invariance results of Dasgupta and Gulia without the explicit convolution-kernel computation. The same mechanism yields a positivity transfer and a weighted Plancherel identity linking the SFT to Sobolev norms. Conversely, the same identity transports a family of weighted norm inequalities for the SFT, including Pitt's inequality, a Heisenberg-Pauli-Weyl uncertainty principle, and Paley's inequality, into corresponding statements for the GFT, previously unavailable outside the case $p=q=2$. We carry both the classical and the recent sharp Bochner-Riesz boundedness thresholds for the sublaplacian to the SFT-side, where this result was previously obtained via the Strichartz Weyl transform. We show that interpolation, the natural argument available on the SFT- side alone, cannot reproduce the sharp threshold. We do not reprove the existing theorems on either side. Our contribution is the bridging identity itself, and the two-directional transport of results between the group Fourier transform and the Strichartz Fourier transform.",
-      "title": "A Bridging Identity Between the Group Fourier Transform and the Strichartz Fourier Transform on the Heisenberg Group",
-      "url": "https://arxiv.org/abs/2612.17219",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.17168",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-10T17:34:45Z",
-      "summary": "We propose an adaptive spherical framelet-total variation (ASFTV) model for image restoration on the sphere $\\mathbb S^2$, which splits the unknown signal into a bandlimited component regularized by framelet sparsity and a geometric component regularized by total variation. Moreover, we discretize the model on a nested hierarchy of spherical $T$-designs, whose polynomial exactness degree is chosen relative to the harmonic bandlimit to ensure discretization consistency. The framelet penalty carries data-dependent weights built from the local cap-averaged wavelet energy, which gives spatially adaptive shrinkage on the sphere. Based on the frozen-weight convex surrogate of this nonconvex model, we develop a joint primal-dual algorithm of Loris-Verhoeven type in which both priors act on the same residual at every iteration, and we establish the existence of minimizers of the surrogate and the convergence of the joint iteration. Numerical experiments demonstrate the effectiveness of our approach for spherical denoising, inpainting, deblurring, and super-resolution of ETOPO data.",
-      "title": "Adaptive Spherical Framelet-TV Regularization on Nested Spherical Designs",
-      "url": "https://arxiv.org/abs/2612.17168",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.17073",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-10T16:48:57Z",
-      "summary": "We formulate conservative local time stepping for finite volume discretizations of conservation laws on a graph as an explicit sparse block Runge Kutta method, the Graph Multirate Runge Kutta (GMRK) method. Each cell advances with forward Euler substeps whose number is an integer power of a base $m\\ge 2$, all substeps are rows of one multirate Butcher tableau (MRBT), and each face flux is weighted by the substep of the finer of its two cells. The coefficients are indexed by cell and face and depend only on the refinement levels. A macro step consists of flux evaluations and products of state independent sparse matrices with vectors, and for linear transport it is a single affine map. For $m=2$, the method coincides with adaptive conservative time integration ($\\mathsf{ACTI}$). Among flux form methods, conservation holds for arbitrary stage fluxes if and only if the two cells of each face share its weights. Mass is conserved for every distribution of refinement levels, and a discrete maximum principle holds under the local forward Euler limit of each cell. The analysis is restricted only to first order discretizations in space and time. Numerical experiments confirm the algebraic form against its implementation to machine precision, and conservation and the maximum principle on heterogeneous transport problems, with up to three orders of magnitude fewer cell updates than a single rate method.",
-      "title": "Graph Multirate Runge Kutta for Scalar Conservation Laws",
-      "url": "https://arxiv.org/abs/2612.17073",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.17049",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-10T16:30:29Z",
-      "summary": "In this paper, we establish a pair of summation formulas for basic hypergeometric series by means of Euler's telescoping identity. Our approach is based on polynomial factorizations and yields evaluations in terms of quotients of infinite q-shifted factorials without imposing degree restrictions on the underlying polynomials. By taking suitable classical limits, we also obtain evaluations of generalized hypergeometric series at unity in terms of gamma functions. We show the applicability of our results through various explicit examples, including a family arising from Chebyshev polynomials of the first kind and families of evaluations at arbitrary positive integral powers of the base.",
-      "title": "Hypergeometric evaluations via Euler's telescoping",
-      "url": "https://arxiv.org/abs/2612.17049",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.17006",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-10T16:09:18Z",
-      "summary": "The weight-adjusted approximation of the inverse of a weighted mass matrix requires only two solves with the unweighted mass matrix and one product with the mass matrix of the reciprocal weight. Instead of replacing the mass matrix, as in weight-adjusted discontinuous Galerkin methods, we analyze it as a preconditioner for arbitrary finite-dimensional subspaces of scalar- or vector-valued $L^2$ and uniformly positive definite scalar or matrix weights. We prove sharp, mesh-independent bounds: all eigenvalues of the preconditioned mass matrix lie between one and the ratio of the arithmetic and harmonic means of the weight's extreme eigenvalues, and they cluster near one when the space nearly contains its image under multiplication by the weight. For spline spaces with identical component spaces, the condition number converges to one at least quadratically in the mesh size for smooth weights; for mixed-component spaces, it need not. We apply the preconditioner to mapped spline de Rham sequences. For each space, the complementary Piola transform with the inverse material tensor induces exactly the reciprocal weight. In two- and three-dimensional experiments, it requires fewer conjugate gradient iterations than the Jacobi, Kronecker and Loli-Sangalli-Tani preconditioners. For the $H(\\mathrm{curl})$ and $H(\\mathrm{div})$ spaces, it reduces the condition number three- to sevenfold and the solve time two- to fivefold relative to the best alternative. Scalar-space solve times are comparable.",
-      "title": "Compatible Weight-Adjusted Mass Preconditioning",
-      "url": "https://arxiv.org/abs/2612.17006",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.16997",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-10T16:05:12Z",
-      "summary": "In this paper, an adaptive algorithm for the numerical solution of optimal control problems under uncertainty is presented. A class of semilinear elliptic partial differential equations (PDEs) with uncertain coefficients is analyzed. It governs an optimal control problem, for which the existence of a solution is shown and an adjoint-based expression of the reduced gradient is derived. Error estimates for a deterministic problem are generalized to the stochastic setting to apply an inexact trust-region algorithm to the problem. This method requires the evaluation of the objective function of the optimal control problem and its gradient up to a certain accuracy. These error bounds are transferred to bounds on the solution of the state and adjoint equation. An adaptive solution technique with low-rank tensors for the arising PDEs is presented. It balances the error contributions stemming from the discretization of the physical and stochastic spaces as well as from the inexact solution of the discrete system. Numerical results illustrate the operation and the properties of the algorithm.",
-      "title": "A Fully Adaptive Method for the Optimal Control of Semilinear Elliptic PDEs Under Uncertainty Using Low-Rank Tensors",
-      "url": "https://arxiv.org/abs/2612.16997",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.16956",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-10T15:42:58Z",
-      "summary": "For $p\\in(1,2)$ and any set $E\\subset\\mathbb R^2$, we construct a linear extension operator from the Sobolev trace space $\\dot W^{2,p}(E)$ to $\\dot W^{2,p}(\\mathbb R^2)$, with norm bounded by a constant depending only on $p$. For any nonempty finite $E$, we characterize the trace seminorm by the $\\ell^p$ norm of at most $C\\#E$ linear functionals, each of depth at most six, where $C$ is absolute. The depth bound of six and the linear dependence of the number of functionals on $\\#E$ are both optimal. The proofs strongly depend on linear extension from the leaves of finite trees with arbitrary positive edge weights and on the constructions of a weighted tree and an auxiliary forest.",
-      "title": "Planar Sobolev Extension and Trace",
-      "url": "https://arxiv.org/abs/2612.16956",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.16939",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-10T15:36:51Z",
-      "summary": "Let $f\\colon\\mathbb{C}^n\\to\\mathbb{C}$ be an entire function that is not a polynomial. We show that $\\mathbb{Z}$ is definable in the expansion $(\\mathbb{R},+,\\cdot,f)$ of the real field. Thus in every expansion of the real field that does not define $\\mathbb{Z}$, every definable entire function is a polynomial. More generally, $\\mathbb{Z}$ is definable in the expansion of the real field by every holomorphic function of one variable with an isolated essential singularity. We also give an example of a closed irreducible analytic curve in $\\mathbb{C}^2$ that is not algebraic but is definable in an expansion of the real field that does not define $\\mathbb{Z}$.",
-      "title": "Every transcendental entire function defines $\\mathbb{Z}$ over the real field",
-      "url": "https://arxiv.org/abs/2612.16939",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.16929",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-10T15:27:53Z",
-      "summary": "We construct two Boolean truth assignments under the substitutional interpretation of necessity for any prescribed values of the propositional letters. The assignments disagree on whether Grzegorczyk's formula is necessary. The proof uses finite Kripke frames to construct the substitutions required by this interpretation. The core idea and technical work of the construction is due to ChatGPT sol 5.6 in Sep 14th. The text contained in the present paper was written entirely by the authors.",
-      "title": "Nonuniqueness of Substitutional Necessity",
-      "url": "https://arxiv.org/abs/2612.16929",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.16886",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-10T15:04:50Z",
-      "summary": "Given a partition of the real line into bounded intervals, we characterize when the two-sided weighted Littlewood--Paley inequalities hold for every partition with the same interval lengths, for all $1<p<\\infty$ and all Muckenhoupt weights $w\\in A_p$. The criterion is that the number of intervals with lengths in $[h,2h)$ be uniformly bounded over $h>0$. If this condition fails, there exists a partition with the same interval lengths for which the Littlewood--Paley property holds only at $p=2$. The periodic counterpart of this result provides an affirmative answer to a conjecture of Hare and Klemes. Under the same condition, we extend the classical Marcinkiewicz multiplier theorem and its weighted form due to Kurtz. For symbols of uniformly bounded quadratic variation, we obtain multiplier bounds on every unweighted $L^p$, $1<p<\\infty$, and on weighted $L^p$ for $2\\le p<\\infty$ and $w\\in A_{p/2}$, including $p=2$ with $w\\in A_1$. For symbols of uniformly bounded $s$-variation and power weights $|x|^α\\in A_p$, we determine the exact range of parameters $(p,s,α)$ for which the corresponding multiplier inclusion holds, and establish failure of strong type boundedness on the boundary of this range within the class of $A_p$ weights.",
-      "title": "Marcinkiewicz-type multiplier theorems and Littlewood--Paley inequalities for partitions with prescribed interval lengths",
-      "url": "https://arxiv.org/abs/2612.16886",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.16830",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-10T14:27:34Z",
-      "summary": "A simple, efficient second-order finite volume scheme for the two-dimensional shallow water equations with variable bottom topography is proposed and analyzed. The method combines hydrostatic reconstruction (HR) with the MUSCL-Hancock (MH) framework on Cartesian grids, requiring a single Riemann solve per interface per time step. The resulting MH-HR scheme is well balanced for the lake-at-rest equilibrium, maintains non-negativity of the water depth under the prescribed time-step restrictions, and achieves formal second-order accuracy in smooth, strictly wet regions. The bed-slope contribution in the Hancock predictor is discretized to preserve the lake-at-rest equilibrium, while positivity-preserving corrections are introduced in the reconstruction, predictor, and corrector steps. The theoretical analysis is carried out for the two-dimensional formulation, with the one-dimensional case following as a special case. Numerical experiments, including lake-at-rest configurations, smooth accuracy tests, dam-break problems with wet-dry interfaces, oscillating lakes, solitary-wave run-up on a sloping beach, and solitary-wave interaction with complex bathymetry, demonstrate the accuracy and robustness of the proposed scheme. Comparisons with the standard second-order MUSCL reconstruction with Runge-Kutta time scheme indicate comparable or better accuracy at a reduced computational cost, making the proposed method an efficient alternative for shallow water simulations.",
-      "title": "A well balanced MUSCL-Hancock scheme for shallow water equations",
-      "url": "https://arxiv.org/abs/2612.16830",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.16816",
+      "arxiv_id": "2612.18972",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-10T14:16:03Z",
-      "summary": "We introduce double Poisson $H$-pseudoalgebras over a cocommutative Hopf algebra $H$, generalizing double Poisson algebras, double Poisson vertex algebras and double multiplicative Poisson vertex algebras, and prove that their representation algebras carry Poisson $H$-pseudoalgebra structures. To relate double Poisson $H$-pseudoalgebra structures to noncommutative bivectors, we construct a double Schouten--Nijenhuis $H$-pseudobracket on the tensor algebra of double $H$-pseudoderivations for finitely generated $H$-differential algebras and relate this tensor algebra to multi-fold $H$-pseudobrackets. The associated noncommutative differential calculus shows that the double Jacobi identity is equivalent both to closure of the graph under the Dorfman $H$-pseudobracket and to compatibility of the double Koszul and Schouten--Nijenhuis $H$-pseudobrackets. As an application, we use the Lie algebra of local functionals induced by a double Poisson $H$-pseudobracket and its action on the underlying algebra to formulate Hamiltonian equations associated to double Poisson $H$-pseudoalgebras and construct integrable hierarchies from operators in a smash product.",
-      "title": "Double Poisson pseudoalgebras over cocommutative Hopf algebras",
-      "url": "https://arxiv.org/abs/2612.16816",
+      "published": "2026-12-11T18:32:40Z",
+      "summary": "For every group action on an oriented tree, we construct a distinguished triangle in equivariant algebraic bivariant $K$-theory, which in particular gives rise to a long exact sequence of Weibel's homotopy $K$-theory groups for the crossed product analogous to that of Pimsner in the $C^*$-algebraic setting. As an application of the distinguished triangle, we show that if $G$ is a group acting on a tree and its stabilizers satisfy the homotopy $K$-theory isomorphism conjecture with coefficients in an arbitrary $G$-algebra, then $G$ itself satisfies the conjecture. This recovers a result due to Bartels and Lück. Finally, we place our results within the framework of discretization for ample groupoids: we show that homotopy $K$-theory and groupoid homology satisfy discretization for translation groupoids arising from group actions on oriented trees.",
+      "title": "Algebraic bivariant $K$-theory for groups acting on trees",
+      "url": "https://arxiv.org/abs/2612.18972",
       "version": 1
     },
     {
-      "arxiv_id": "2612.16665",
+      "arxiv_id": "2612.18942",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-11T18:09:28Z",
+      "summary": "For a separable metrizable space $X$, let $B_1(X)$ be the space of real-valued Baire-one functions with the topology of pointwise convergence. We show that the existence of an uncountable separable metrizable space $X$ with Lindelöf $B_1(X)$ is independent of ZFC. The negative direction follows from Borel's conjecture, since we prove that Lindelöfness of $B_1(X)$ implies the Rothberger property of $X$. On the positive side, we show that for every Luzin set $X$ and metrizable $Y$, the space $B_1(X,Y)$ is an $F_{σδ}$-subset of $Y^X$, and is $K_{σδ}$ when $Y$ is compact. For dense Luzin sets with no nonempty countable open subsets, we characterize Lindelöfness through reflection properties of compact sets of colorings and their countable projections. These properties yield examples under Jensen's diamond and in Cohen extensions for which even $B_1(X)^ω$ is Lindelöf.",
+      "title": "Lindelöf Spaces of Baire-One Functions: Luzin Sets and Independence",
+      "url": "https://arxiv.org/abs/2612.18942",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.18939",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-11T18:07:51Z",
+      "summary": "We analyse Taylor-Hood elements Pk+1-Pk for the Stokes equations on unfitted meshes, with the Dirichlet condition imposed by Nitsche's method. To obtain robustness for cut elements without adding stabilization to the forms, the degrees of freedom of cut elements with only a small part in the domain are constrained by extension from nearby elements. We prove inf-sup stability, independent of how the boundary cuts the mesh, and construct a Fortin operator; optimal order error estimates follow. The proof rests on three conditions on the spaces: the extension is local and bounded, the extension of the pressure is stable in the H1 seminorm, and a local inf-sup condition holds on patches of elements. We analyse the interplay between the domain, the mesh and the method for the stability of the extension, and verify all three conditions for two concrete pairs, one bubble- free for P2-P1 and one with element bubbles for every k >= 1. On quasi-uniform meshes the condition number is of the same order in the mesh size as on a fitted mesh. Numerical examples are provided.",
+      "title": "Inf-sup Stability of Extended Cut Taylor-Hood Elements",
+      "url": "https://arxiv.org/abs/2612.18939",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.18923",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-11T17:59:14Z",
+      "summary": "A. Skowroński asked whether a tame triangular algebra is simply connected if and only if its first Hochschild cohomology group vanishes. We show that neither implication holds. If the characteristic of the base field is different from 2, we give a tame triangular algebra of dimension 15 whose first Hochschild cohomology group vanishes but which is not simply connected. Over an arbitrary algebraically closed field we give a tame simply connected algebra of dimension 25 whose first Hochschild cohomology group is non-zero.",
+      "title": "Simple connectedness and the first Hochschild cohomology of tame algebras: two counterexamples",
+      "url": "https://arxiv.org/abs/2612.18923",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.18901",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-11T17:41:29Z",
+      "summary": "We study extensions of first-order logic by a path quantifier $Q^{\\mathrm{pth}}_k$. Two formulas specify the steps of a walk on $k$-tuples, with the first taking priority whenever it allows a step. The quantifier says that there is a unique shortest admissible walk between the given endpoints. On finite structures, every $\\mathbb{L}(Q^{\\mathrm{pth}}_k)$-formula is equivalent to a formula of least fixed-point logic. We also compare $Q^{\\mathrm{pth}}_k$ with two related quantifiers, one using overlapping tuples and the other comparing path lengths. For every fixed $p\\in(0,1)$, the random graphs $G_{n,p}$ satisfy the $0$-$1$ law for $\\mathbb{L}(Q^{\\mathrm{pth}}_1)$. For sparse graphs $G_{n,p_n}$ with $p_n\\asymp n^{-α}$ and quadratic irrational $α\\in(0,1)$, we construct a sentence of $\\mathbb{L}(Q^{\\mathrm{pth}}_2)$ whose probability has limit inferior $0$ and limit superior $1$. This includes the type (A) model $G_{n,n^{-α}}$. The type (B) model has two independent directed edge relations with probabilities $n^{-(1+α_1)}$ and $n^{-(1-α_2)}$, where $0<α_1<α_2<1/4$ and $1,α_1,α_2$ are linearly independent over $\\mathbb{Q}$. Here the first-order $0$-$1$ law implies the $0$-$1$ law for $\\mathbb{L}(Q^{\\mathrm{pth}}_k)$ provided that, for each fixed pair of first-order step formulas of arity at most $k$, the lengths of all unique shortest admissible walks are bounded by a constant with high probability, uniformly in the endpoints and parameters. The same failure of convergence as in type (A) occurs whenever $(1-α_2)/(1-mα_1)$ is quadratic irrational for some integer $m\\geq0$ with $mα_1<α_2$. This includes every admissible pair with quadratic irrational $α_2$.",
+      "title": "Path logics and the 0-1 law I",
+      "url": "https://arxiv.org/abs/2612.18901",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.18887",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-11T17:32:28Z",
+      "summary": "In this article, we present three sequent calculi for the logic of demodalised analytic implication (DAI), introduced in [Dunn, 1972] and [Epstein, 1987, 1990]. For each calculus, we investigate cut admissibility and establish its soundness and completeness with respect to one of the semantics proposed in [Epstein, 1987, 1990]. Furthermore, using the second of these calculi, we prove the decidability of DAI. The first two calculi are formulated in languages that extend the standard language of DAI with auxiliary expressions, allowing certain components of semantics to be represented syntactically. These calculi correspond to two tableau-based approaches to DAI proposed in [Carnielli, 1987] (cf. [Jarmużek and Mateusz Klonowski, 2021]) and [Jarmużek and Mateusz Klonowski, 2022b], respectively. The third calculus, by contrast, is purely syntactic, being formulated entirely in the language of DAI, and is related to the natural deduction-style proof system presented in [Klonowski, 2026a] (cf. [Klonowski, 2026a]). Each of the three calculi plays a distinct role in our study. The first provides a natural starting point for the study of sequent calculi for DAI, as it corresponds to the first non-axiomatic proof system for this logic. The second is particularly useful in investigating the decidability of DAI, since a slight modification of this calculus allows us to develop a decision procedure for sequent provability. The third represents an attempt to eliminate from the language of the sequent calculus the auxiliary expressions that explicitly represent components of the semantic structures of DAI.",
+      "title": "Some sequent calculi for the logic of demodalised analytic implication",
+      "url": "https://arxiv.org/abs/2612.18887",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.18875",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-10T12:41:03Z",
-      "summary": "The Hausdorff operator $H_φ$ and its adjoint $H^{\\ast}_φ$ associated with the multidimensional Dunkl transform are studied on the weighted Lebesgue spaces $L^p(\\mathbb{R}^d,μ_k)$, $1\\leq p<\\infty$. Boundedness results which are sharp for nonnegative kernels and intertwining relations with the Dunkl transform are proved, and the norms of the Dunkl--Hardy type operators with kernels $t^{-a}\\mathbb{1}_{(1,\\infty)}(t)$ are computed. Next, the Dunkl--Wigner transform of $H_φf$ and of $H^{\\ast}_φf$ is expressed as a Hausdorff mean of Dunkl--Wigner transforms of $f$ with dilated windows, the norm of the Dunkl--Wigner transform in $L^2$ is computed, and it is shown that in rank one this transform satisfies no Moyal identity. Finally, Parseval--Goldstein type relations for $H_φ$ and $H^{\\ast}_φ$ are obtained, together with their versions involving the Dunkl operators and the Dunkl Laplacian.",
-      "title": "Dunkl--Hausdorff operators: sharp norms, Dunkl--Wigner transform and Parseval--Goldstein relations",
-      "url": "https://arxiv.org/abs/2612.16665",
+      "published": "2026-12-11T17:26:31Z",
+      "summary": "For the Legendre function of the first kind $P_ν$ with real $ν>0$, we prove that its positive second logarithmic derivative with respect to $x$, where $z=\\cosh x$, namely $(z^2-1)(P_ν'/P_ν)'+zP_ν'/P_ν$, is strictly decreasing on $z>1$. The proof combines a classical integral representation with an integrating-factor identity derived from the Legendre equation. We also obtain a sharp right-sided Liouville--Weyl fractional extension of this second logarithmic derivative through orders $0\\leα\\le1$, with both signs occurring at every higher order. A product inequality follows; at degree $1/2$ the result describes the perimeter of an ellipse under area-preserving deformation. For the Legendre function of the second kind $Q_ν$, writing $z=\\cosh x$, we prove that $(-1)^k\\frac{\\mathrm d^k}{\\mathrm dx^k}\\log Q_ν(\\cosh x)>0$ for every $k\\ge1$, $x>0$, and $ν>-1$. This stronger hierarchy is a Legendre specialization of established hypergeometric coefficient and ratio theory. A positive linear combination of Legendre solutions shows that the common differential equation alone does not force this decrease of the second logarithmic derivative.",
+      "title": "Decreasing Second Logarithmic Derivatives and Complete Monotonicity for Legendre Functions",
+      "url": "https://arxiv.org/abs/2612.18875",
       "version": 1
     },
     {
-      "arxiv_id": "2612.16651",
+      "arxiv_id": "2612.18870",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-11T17:22:39Z",
+      "summary": "A record of a labeled rooted forest is a vertex whose label exceeds those of its ancestors. Cutting above the records splits the forest into bonsai trees, whose label sets form its record partition. Using a Hopf morphism from the Connes--Kreimer algebra to the dual of the symmetric functions in noncommuting variables, we prove that a rooted forest is determined, up to isomorphism, by the record partitions of its labelings, counted with multiplicity. We conjecture that the expected numbers of bonsai trees of each order determine a tree, and verify this up to 26 vertices.",
+      "title": "Record partitions determine rooted forests: a Hopf-algebraic approach",
+      "url": "https://arxiv.org/abs/2612.18870",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.18868",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-10T12:28:53Z",
-      "summary": "Using small cancellation theory over free products of groups, we construct a new functor from the category of graphs to the category of groups. It is an almost full embedding: every nontrivial homomorphism between groups in its image is induced by a unique map of graphs followed by conjugation by a unique element of the target group. Moreover, unlike the restriction to simple graphs of the functor constructed by Przeździecki [28], it sends vertex-surjective maps to surjective homomorphisms and preserves every existing colimit. We give two kinds of applications. The first concerns topological groups. Passing to inverse limits, we obtain an almost full embedding of the category of limit-onto inverse systems of graphs into the category of topological groups and continuous homomorphisms, whose values are prodiscrete groups. Under this embedding epimorphisms correspond to homomorphisms with dense image and regular monomorphisms to closed topological embeddings. The second concerns descriptive set theory. We prove that, on countably infinite perfect groups, the epimorphism relation is an invariantly universal quasi-order, and that the same holds for the relation of admitting a nontrivial homomorphism, once restricted to a suitable isomorphism-invariant Borel class of such groups.",
-      "title": "An almost full embedding of graphs into topological groups via small cancellation",
-      "url": "https://arxiv.org/abs/2612.16651",
+      "published": "2026-12-11T17:20:42Z",
+      "summary": "Given a tracial von Neumann algebra $M$ and a nonprincipal ultrafilter $\\mathcal{U}$ on $\\mathbb{N}$, the ultrapower bicommutant of $M$ is defined to be $B_{\\mathcal{U}}(M) = (M' \\cap M^{\\mathcal{U}})' \\cap M^{\\mathcal{U}}$. The hyperfinite II$_1$ factor $R$ satisfies $B_{\\mathcal{U}}(R) = R$, and a question of Connes and Takesaki, popularized by Popa, asks whether the equality $B_{\\mathcal{U}}(M) = M$ forces $M$ to be amenable. We show that it does not. We construct a countable, residually finite, ICC group $Γ$ containing the free group $\\mathbb{F}_2$ such that the nonamenable II$_1$ factor $L(Γ)$ equals its own ultrapower bicommutant. We also use the dynamical characterization of the Haagerup property to show that every countable nonamenable group with the Haagerup property is a counterexample to a related conjecture of Popa about groups normalizing ultraproduct MASAs. On the other hand, we show that the answer is positive under a model-theoretic hypothesis: if $M$ is a separable II$_1$ factor with $B_{\\mathcal{U}}(M) = M$ that has the same three-quantifier theory as $R$ (for instance, if $M$ is elementarily equivalent to $R$), then $M \\cong R$. In particular, for the group $Γ$ constructed above, we have that $L(Γ)$ does not have the same three-quantifier theory as $R$.",
+      "title": "A counterexample to the ultrapower bicommutant conjecture",
+      "url": "https://arxiv.org/abs/2612.18868",
       "version": 1
     },
     {
-      "arxiv_id": "2612.16606",
+      "arxiv_id": "2612.18823",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-10T11:58:35Z",
-      "summary": "Awodey's Martin-Löf algebras are a type-theoretic counterpart of the Zermelo-Fraenkel algebras of algebraic set theory, with one acknowledged gap: they have no successor operation. Working with the polynomial universes of Aberlé and Spivak in homotopy type theory, we study what a successor can be. For a polynomial $p$ we consider Palmgren's universe operator, the inductive-recursive universe $\\mathcal{U}(p)$ generated by $p$ under $\\mathbf{1}$, $Σ$ and $Π$, and we introduce its univalent closure $\\overline{\\mathcal{U}}(p)$, defined by a proposition-valued inductive predicate on the universe. We prove that $\\overline{\\mathcal{U}}(p)$ is the initial univalent polynomial with unit, $Σ$- and $Π$-structures under $p$, so that $\\overline{\\mathcal{U}}$ is a closure operator; that the Rezk completion of $\\mathcal{U}(p)$ embeds in $\\overline{\\mathcal{U}}(p)$, with equality exactly when that completion is closed under $Σ$ and $Π$; that equality holds for finitary $p$ and fails for the polynomial of pointed types. The successor of a polynomial $u$ is $\\mathrm{succ}(u)=\\overline{\\mathcal{U}}(u^{+})$, where $u^{+}$ adjoins a name for the type of positions of $u$; it is the least univalent Martin-Löf polynomial containing $u$ as an internal family, and it is closed under the polynomial functor of $u$. Finally we formulate a superuniverse structure on a polynomial universe as a single cartesian lens, on a par with the lenses for $Σ$ and $Π$, and derive from it a universe operator and a successor on positions. Whether a univalent superuniverse can be constructed is left open.",
-      "title": "A universe operator and a successor for polynomial universes",
-      "url": "https://arxiv.org/abs/2612.16606",
+      "published": "2026-12-11T16:57:52Z",
+      "summary": "We study two types of pseudofinite abelian groups constructed by using direct sum and direct product. Their Szmielew invariants are calculated, and their elementary equivalence is demonstrated using these invariants. Their structural properties, including elementary embeddability, are examined.",
+      "title": "On Some Pseudofinite Abelian Groups",
+      "url": "https://arxiv.org/abs/2612.18823",
       "version": 1
     },
     {
-      "arxiv_id": "2612.16604",
+      "arxiv_id": "2612.18820",
       "categories": [
-        "math.LO"
+        "math.CA"
       ],
-      "published": "2026-12-10T11:57:45Z",
-      "summary": "Aberlé and Spivak axiomatise models of dependent type theory as polynomial universes: univalent polynomials in homotopy type theory equipped with cartesian lenses expressing closure under type formers. Every polynomial has a universal univalent quotient, its Rezk completion, and they leave open which conditions on a non-univalent polynomial guarantee that its completion is again closed under $Σ$ or $Π$. We answer this as follows. (1) The completion of $u$ is closed under a dependent type former $F$ exactly when the image of $u$ in the universe is closed under $F$. (2) A sufficient condition is that $u$ is merely closed under $F$ and that the fibres of $u$ are projective with respect to the unit of the completion, a choice principle that holds automatically for univalent polynomials and for polynomials with finite fibres. (3) The condition cannot be dropped: we exhibit a polynomial with $Σ$- and $Π$-structures whose completion has no $Π$-structure, and a polynomial with a $Σ$-structure whose completion has no $Σ$-structure. Both counterexamples are theorems of plain homotopy type theory with a circle; no choice-violating model is required. Projectivity is not necessary.",
-      "title": "When is the Rezk completion of a polynomial closed under $Σ$ and $Π$?",
-      "url": "https://arxiv.org/abs/2612.16604",
+      "published": "2026-12-11T16:57:36Z",
+      "summary": "We develop a framework for Gabor frames on vector bundles with windows in an $L^2$-bundle and establish their existence. Applying this framework, we construct a solution scheme for the transport equation on the tangent bundle $TS^n$ of the $n$-sphere and prove that the associated Gabor frame coefficients are invariant along characteristic curves. Finally, we present an alternative construction of Gabor frames on vector bundles via parallel transport.",
+      "title": "On The Existence of Gabor Frames on Vector Bundles",
+      "url": "https://arxiv.org/abs/2612.18820",
       "version": 1
     },
     {
-      "arxiv_id": "2612.16475",
+      "arxiv_id": "2612.18800",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-11T16:35:43Z",
+      "summary": "We present a framework for the solution of inverse problems in mechanics with high-order isogeometric and finite element discretizations of the governing equations, using the optimization of a discrete loss (ODIL). We study problems described by linear elliptic partial differential equations (PDEs) with unknown boundary conditions or material parameters, which are inferred together with the system state from sparse and noisy measurements. The PDE is first discretized and the inverse problem is then cast as the minimization of a loss comprising the residuals of the discrete system and the misfit between the discrete solution and the measurements, with gradients computed by automatic differentiation. The framework is flexible with respect to the underlying discretization: we employ B-spline discretizations on single- and multi-patch geometries, as well as immersed discretizations of level-set geometries on Cartesian background meshes with high-order quadrature on cut elements, thereby handling complex solids without body-fitted volumetric meshing. To accelerate the convergence of gradient-based optimizers, we deploy a hierarchy of nested spline spaces generated by knot refinement. This decomposition reduces the reconstruction error by an order of magnitude. We assess the framework on Poisson and linear elasticity problems in two and three dimensions, including the reconstruction of unknown Dirichlet data, the recovery of solution fields from sparse interior data at different noise levels, and the identification of the Young's modulus of an elastic plate and of an immersed three-dimensional gyroid from noisy displacement measurements. We demonstrate that the method infers material properties with high accuracy while it is highly computationally efficient.",
+      "title": "Solving inverse problems in solid mechanics using isogeometric and immersed discretizations by optimizing a discrete loss",
+      "url": "https://arxiv.org/abs/2612.18800",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.18771",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-11T16:20:40Z",
+      "summary": "We propose a physics-residual conformal prediction framework for Deep Operator Network (DeepONet) surrogates of stochastic partial differential equations under distribution shift. Data-driven conformal wrappers lose coverage when shifted errors exceed training-range cutoffs, whereas raw residuals amplify high-frequency oscillations and mix forcing with bias. Assuming known forcing metadata, we precondition equation residuals with a constant-coefficient Poisson resolvent via the discrete sine transform, integrating twice spatially to track solution error in energy space without out-of-distribution solution labels at deployment. Pairing this resolvent with a moment-decoupled DeepONet and last-layer Laplace variance separates aleatoric scatter from epistemic error without ensembles, while optional weak-form Galerkin updates refine sparse-sensor predictions. We prove two-sided energy equivalence for elliptic diffusion, bound reconstruction and nonlinear perturbations, and establish finite-width bands, finite-sample marginal validity for unweighted exchangeable calibration, and drift-dependent bounds for similarity-weighted calibration under explicit assumptions. Across elliptic, cubic, two-dimensional, geological (20-seed confidence intervals), and 5-seed parabolic benchmarks, the proposed DeepONet configurations maintain near-nominal to conservative field-level coverage where standard conformal baselines collapse. On one-dimensional linear diffusion, they achieve up to 3.5-fold lower Winkler scores than coverage-compliant baselines. Five-seed ablations also identify limits under extreme sensor aliasing, forcing misspecification, and aggressive posterior contraction.",
+      "title": "Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift",
+      "url": "https://arxiv.org/abs/2612.18771",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.18741",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-11T16:04:55Z",
+      "summary": "We present an extension of the multi-scale spectral generalized finite element method (MS-GFEM), originally introduced by Babuska & Lipton (Multiscale Model. Simul. 9, 2011) for linear problems, to efficiently solve large-scale nonlinear problems in composite structures, without relying on any scale separation assumptions. The method constructs a high-quality coarse approximation space by solving local generalized eigenproblems within A-harmonic subspaces across subdomains. We extend MS-GFEM to include nonlinear behaviour, such as geometric nonlinearities for large displacements and cohesive zones to model inter-ply decohesion in aerospace components. The nonlinear MS-GFEM framework is integrated into an inexact Newton-Raphson solver using a two-scale strategy: the coarse space is updated at each load step and held fixed during the inner nonlinear iterations. To solve the full problem efficiently, a two-level, restricted additive Schwarz (RAS) domain decomposition method is used. It combines local subdomain solves with the global coarse approximation. This reduces a nonlinear problem with over two million degrees of freedom to a global coarse problem approx. 200 times smaller, solved alongside independent local problems of a few thousand DoF each. This enables a robust, scalable and parallel solution in just a few hours, without requiring prior knowledge of a domain decomposition or the position of nonlinearities.",
+      "title": "Nonlinear Multiscale Spectral Generalized Finite Element Method with Applications to Aerospace Composites",
+      "url": "https://arxiv.org/abs/2612.18741",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.18729",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-11T15:54:00Z",
+      "summary": "We study the vertical Littlewood--Paley $g$-function of the heat semigroup at the origin for radial initial data of the form $u_0(x)=A(\\log |x|^2)$. For data in the global Gaussian existence class, the pointwise heat evolution reduces to a convolution in logarithmic time. For Schwartz profiles, the square-function energy admits an exact Fourier representation with multiplier \\[ m_d(ξ)=|ξ|^2\\frac{|Γ(d/2-iξ)|^2}{Γ(d/2)^2}. \\] The multiplier behaves as $|ξ|^2$ near zero and decays exponentially at high logarithmic frequencies. Consequently, the square-function seminorm is not equivalent to the homogeneous $\\dot H^1$ seminorm. For profiles constant on logarithmic intervals of fixed length $\\ell>0$, the conjunction of Gaussian admissibility and finiteness of the square function is equivalent to square summability of the jumps between consecutive intervals. The square-function energy is comparable to the squared $\\ell^2$ norm of the jumps, with constants depending only on $d$ and $\\ell$. Necessity follows from a distributional rigidity lemma for the translates of the logarithmic kernel. As $\\ell\\downarrow0$, the optimal lower constant is comparable to $\\ell^{-d}e^{-π^2/\\ell}$, while the optimal upper constant is asymptotic to $\\ell^{-1}$. These estimates quantify the dependence of annular stability on the logarithmic spacing.",
+      "title": "Pointwise Heat Square Functions: Spectral Filtering and Annular Stability",
+      "url": "https://arxiv.org/abs/2612.18729",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.18713",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-11T15:44:03Z",
+      "summary": "In this paper, we discuss an inverse problem for identifying the order $γ$ of a singularity in weakly singular memory kernels in the integro-differential equations of both parabolic and hyperbolic type stated in a spatial bounded domain $Ω\\subset\\mathbb{R}^{n},$ $n\\geq 1$. The particular cases of such problems arise in the linear viscoelasticity and the heat conduction in materials with memory. To prove the global well-posedness of this problem, we propose a unified approach (for both types of equations) based on the explicit formula linking $γ$ with a unique local classical solution ''in average'' of the corresponding direct problems. The existence of more regular solutions and stability estimates are also addressed in the work. Moreover, the proposed method gives rise to a constructive regularized numerical algorithm to reconstruct a singular part of memory kernels, which is effective in the practically important case of discrete noisy measurements. Finally, the performance of this algorithm demonstrated by series numerical tests for one-, two- and three-dimensional domain $Ω$.",
+      "title": "On an Analytical and Numerical Approach to the Identification of Memory Kernels in Thermomechanics",
+      "url": "https://arxiv.org/abs/2612.18713",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.18614",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-10T10:05:36Z",
-      "summary": "Let $W_n$ denote the Lie algebra of formal vector fields in $n$ variables over a field $\\kk$ of characteristic zero and $L_0$ its subalgebra of vector fields vanishing at the origin. We show that the complements of $L_0$ in $W_n$ are, up to isomorphism, precisely the $n$-dimensional Lie algebras. The Lie bracket of any $n$-dimensional Lie algebra is thereby described as a deformation of the abelian Lie algebra of constant vector fields using deformation maps, a notion that generalizes the Chevalley--Eilenberg $1$-cocycles. Moreover, isomorphic complements are conjugate by a formal change of coordinates, and every isomorphism between them is induced by a unique formal change of coordinates. Similar results hold for universal enveloping algebras, but not for finite-dimensional Hopf algebras: in general, no factorization of a Hopf algebra has all $n$-dimensional Hopf algebras as complements. Finally, we show that the deformation maps with values in the linear vector fields correspond bijectively to the right-symmetric algebra structures on $\\kk^n$ and to the relative Rota--Baxter operators of weight zero on $\\mathfrak{gl}_n(\\kk)$ with respect to its natural module $\\kk^n$. The Lie algebras they realize are exactly those admitting a left-symmetric (pre-Lie) structure.",
-      "title": "Every finite-dimensional Lie algebra is a deformation of the abelian Lie algebra",
-      "url": "https://arxiv.org/abs/2612.16475",
+      "published": "2026-12-11T14:50:06Z",
+      "summary": "In this thesis we construct a monoidal fibred double category (also known as a proarrow equipment or framed bicategory) of cocommutative Hopf al- gebras, algebra morphisms, and bimodules in an arbitrary closed symmetric monoidal category $\\mathcal{V}$ with sufficient coequalisers. That is, we construct a double category of cocommutative Hopf algebras and bimodules where the data of the strict 1-cells can be recovered from the loose 1-cells. We provide some background on enriched categories, bicategories, and double categories. We will also provide background about Hopf algebras and modules taken in an enriched category $\\mathcal{\\underline{V}}$ and prove several results about Hopf algebras and modules using intuitive string diagrammatic proofs in the general setting of an enriched category. We introduce the idea of a monoidal bifibration using the example of a functor from a category of representations to the category of groups and then show how this can be used to construct a monoidal fibred double category. We generalise this construction to modules and cocommutative Hopf algebras in a closed symmetric monoidal category $\\mathcal{V}$ and explicitly construct a monoidal fibred double category of Hopf algebras and modules. We show this is equivalent to a double category of Hopf algebras and bimod- ules to explicitly describe the data of the constructed double category.",
+      "title": "Constructing Monoidal Double Categories of Bimodules",
+      "url": "https://arxiv.org/abs/2612.18614",
       "version": 1
     },
     {
-      "arxiv_id": "2612.16423",
+      "arxiv_id": "2612.18556",
       "categories": [
-        "math.RA"
+        "math.CA"
       ],
-      "published": "2026-12-10T09:32:09Z",
-      "summary": "We give the sandpile group of a wired rectangle a commutative ring structure by choosing a corner. Each configuration is obtained from a grain at that corner by applying a polynomial in the two path matrices. Composing the corresponding operators multiplies configurations, and the toppling relations generate an ideal. We use the quotient ring to determine the $p$-primary part of the group for every odd prime $p$. Put $M=m+1$ and $N=n+1$ for an $m\\times n$ rectangle. When $p\\nmid MN$, a finite table for $p$ gives all cyclic factors of order at least $p^2$ by divisibility tests on $M$ and $N$. In general, the factors supported by the prime-to-$p$ parts of $M$ and $N$ reappear with their orders multiplied by $p^{v_p(MN)}$. We give the orders and multiplicities of the remaining factors as well.",
-      "title": "Rectangular sandpile rings and their $p$-primary structure",
-      "url": "https://arxiv.org/abs/2612.16423",
+      "published": "2026-12-11T14:16:19Z",
+      "summary": "A closed set $F\\subseteq \\mathbb{R}^n$ is said to be $c$-removable if any continuous function $f\\colon \\mathbb{R}^n\\to \\mathbb{R}$ that is locally convex on the complement of $F$ is necessarily convex everywhere. The three main results of this paper are about this notion: first, we study two classes of sets - graphs of Lipschitz functions and Cartesian products - and provide a characterization of $c$-removability in those two special cases. The first one, in particular, provides an example of nontrivial $c$-removable continuum in the plane. Second, we give an example of non-$c$-removable discontinuum that is minimal from the point of view of measure (it is contained in a curve of finite length).",
+      "title": "On Removable Sets for Convex Functions II",
+      "url": "https://arxiv.org/abs/2612.18556",
       "version": 1
     },
     {
-      "arxiv_id": "2612.16242",
+      "arxiv_id": "2612.18533",
       "categories": [
-        "math.RA"
+        "math.CA"
       ],
-      "published": "2026-12-10T07:05:57Z",
-      "summary": "Let $\\mathfrak{q}(n)$ be the queer Lie superalgebra over an algebraically closed field of characteristic $p>2$, let $Z_{\\mathcal{P}}$ be the $p$-center of $U(\\mathfrak{q}(n))$, and let $h_1,\\ldots,h_n$ be the even diagonal standard basis elements. For each positive odd integer $j$, let $q_j\\in\\mathbb{Z}[h_1,\\ldots,h_n]$ be the coefficient of $T^j$ in $\\prod_{i=1}^n(1+h_iT)/(1-h_iT)$; we first construct an even central element in the enveloping algebra over $\\mathbb{Z}_{(p)}$ whose unshifted Harish-Chandra image is $q_j$, and then reduce its coefficients modulo $p$ to obtain an even central element $\\widehat{q}_j\\in U(\\mathfrak{q}(n))$. The elements $\\widehat{q}_j$ with $1\\leq j<np$ and $j$ odd generate the supercenter over $Z_{\\mathcal{P}}$. The supercenter is a purely even domain and is free of rank $p^n$ over $Z_{\\mathcal{P}}$.",
-      "title": "Generators and Freeness of the Supercenter of the Universal Enveloping Algebra of $\\mathfrak{q}(n)$ in Odd Characteristic",
-      "url": "https://arxiv.org/abs/2612.16242",
+      "published": "2026-12-11T14:03:16Z",
+      "summary": "The Hausdorff operator $H_φ$ and its adjoint $H^{\\ast}_φ$ associated with the multidimensional Dunkl transform are studied on the weighted Lebesgue spaces $L^p(\\mathbb{R}^d,μ_k)$, $1\\leq p<\\infty$, by means of their symbol, which is a Mellin transform of $φ$. It is shown that on $L^2(\\mathbb{R}^d,μ_k)$ the operator $H_φ$ is unitarily equivalent to a Fourier multiplier in the logarithmic radial variable, and the Dunkl wavelet transforms of $H_φf$ and of $H^{\\ast}_φf$ are expressed by means of the Dunkl wavelet transform of $f$. Next, an invertibility criterion of Wiener type is proved, namely the operator $I+H_ψ$ is invertible on $L^p(\\mathbb{R}^d,μ_k)$ if and only if its symbol does not vanish, and its inverse is then again of the form $I+H_χ$. As a consequence, the spectrum of $H_φ$ is determined, and it is a circle for the Dunkl--Hardy operator. Finally, it is shown that $H_φ$ never sends a frame of $L^2(\\mathbb{R}^d,μ_k)$ to a frame, while $I+H_ψ$ does so exactly when its symbol does not vanish, the canonical dual frame being then given by a Hausdorff operator, and a continuous version of this result for the Dunkl wavelet transform is obtained.",
+      "title": "Wiener's lemma, spectrum and frames for Dunkl--Hausdorff operators and the Dunkl wavelet transform",
+      "url": "https://arxiv.org/abs/2612.18533",
       "version": 1
     },
     {
-      "arxiv_id": "2612.15976",
+      "arxiv_id": "2612.18512",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-10T01:41:34Z",
-      "summary": "Queer Schur superalgebras $\\mathcal{Q}(n,r)$ are foundational objects in super-representation theory, providing a crucial bridge between the representation theories of queer Lie superalgebras $\\mathfrak{q}(n)$ and Sergeev algebras. Let $\\mathcal{U}(\\mathfrak{q}(n))$ denote the universal enveloping algebra of the queer Lie superalgebra $\\mathfrak{q}(n)$. There exists a canonical surjective superalgebra homomorphism $φ_r:\\mathcal{U}(\\mathfrak{q}(n))\\to\\mathcal{Q}(n,r)$. Set $\\mathcal{Q}(n,r)_{\\mathbb{Z}}=φ_r(\\mathcal{U}(\\mathfrak{q}(n))_{\\mathbb{Z}})$, where $\\mathcal{U}(\\mathfrak{q}(n))_{\\mathbb{Z}}$ is the integral form of $\\mathcal{U}(\\mathfrak{q}(n))$. For a commutative ring $\\mathscr{R}$, define $\\mathcal{Q}(n,r)_{\\mathscr{R}}=\\mathcal{Q}(n,r)_{\\mathbb{Z}}\\otimes_{\\mathbb{Z}}\\mathscr{R}$. In this paper, we establish a presentation of $\\mathcal{Q}(n,r)_{\\mathscr{R}}$ by explicit generators and relations over an arbitrary commutative ring $\\mathscr{R}$. We further extend this result to the quantum setting, obtaining an analogous presentation for the quantum queer Schur superalgebra over any parameter ring. As a key application, we employ these presentations to construct Frobenius morphisms for both the classical and quantum queer Schur superalgebras. These morphisms furnish the necessary framework for exploring characteristic-dependent phenomena in super-representation theory.",
-      "title": "Presenting integral queer Schur superalgebras",
-      "url": "https://arxiv.org/abs/2612.15976",
+      "published": "2026-12-11T13:44:45Z",
+      "summary": "Of the 4,717 five-element semirings with zero, 4,583 are finitely based and 134 are nonfinitely based, in the binary signature and with zero named. Earlier classifications leave 2,719 types with nonidempotent addition and no multiplicative identity. Exactly 25 of these are nonfinitely based. Among all 134 negative cases, precisely three have a finitely based subsemiring of additive idempotents. For two opposite examples, the directed \\(n\\)-cycle identity follows from identities in at most \\(k\\) variables exactly when \\(k\\ge n\\), for every \\(n\\ge5\\).",
+      "title": "Identity bases for five-element semirings with zero",
+      "url": "https://arxiv.org/abs/2612.18512",
       "version": 1
     }
   ],

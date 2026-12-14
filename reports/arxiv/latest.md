@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-10 | [A Bridging Identity Between the Group Fourier Transform and the Strichartz Fourier Transform on the Heisenberg Group](https://arxiv.org/abs/2612.17219) | math.CA |
-| 2026-12-10 | [Adaptive Spherical Framelet-TV Regularization on Nested Spherical Designs](https://arxiv.org/abs/2612.17168) | math.NA |
-| 2026-12-10 | [Graph Multirate Runge Kutta for Scalar Conservation Laws](https://arxiv.org/abs/2612.17073) | math.NA |
-| 2026-12-10 | [Hypergeometric evaluations via Euler's telescoping](https://arxiv.org/abs/2612.17049) | math.CA |
-| 2026-12-10 | [Compatible Weight-Adjusted Mass Preconditioning](https://arxiv.org/abs/2612.17006) | math.NA |
-| 2026-12-10 | [A Fully Adaptive Method for the Optimal Control of Semilinear Elliptic PDEs Under Uncertainty Using Low-Rank Tensors](https://arxiv.org/abs/2612.16997) | math.NA |
-| 2026-12-10 | [Planar Sobolev Extension and Trace](https://arxiv.org/abs/2612.16956) | math.CA |
-| 2026-12-10 | [Every transcendental entire function defines $\\mathbb{Z}$ over the real field](https://arxiv.org/abs/2612.16939) | math.LO |
-| 2026-12-10 | [Nonuniqueness of Substitutional Necessity](https://arxiv.org/abs/2612.16929) | math.LO |
-| 2026-12-10 | [Marcinkiewicz-type multiplier theorems and Littlewood--Paley inequalities for partitions with prescribed interval lengths](https://arxiv.org/abs/2612.16886) | math.CA |
+| 2026-12-11 | [Algebraic bivariant $K$-theory for groups acting on trees](https://arxiv.org/abs/2612.18972) | math.RA |
+| 2026-12-11 | [Lindelöf Spaces of Baire-One Functions: Luzin Sets and Independence](https://arxiv.org/abs/2612.18942) | math.LO |
+| 2026-12-11 | [Inf-sup Stability of Extended Cut Taylor-Hood Elements](https://arxiv.org/abs/2612.18939) | math.NA |
+| 2026-12-11 | [Simple connectedness and the first Hochschild cohomology of tame algebras: two counterexamples](https://arxiv.org/abs/2612.18923) | math.RA |
+| 2026-12-11 | [Path logics and the 0-1 law I](https://arxiv.org/abs/2612.18901) | math.LO |
+| 2026-12-11 | [Some sequent calculi for the logic of demodalised analytic implication](https://arxiv.org/abs/2612.18887) | math.LO |
+| 2026-12-11 | [Decreasing Second Logarithmic Derivatives and Complete Monotonicity for Legendre Functions](https://arxiv.org/abs/2612.18875) | math.CA |
+| 2026-12-11 | [Record partitions determine rooted forests: a Hopf-algebraic approach](https://arxiv.org/abs/2612.18870) | math.RA |
+| 2026-12-11 | [A counterexample to the ultrapower bicommutant conjecture](https://arxiv.org/abs/2612.18868) | math.LO |
+| 2026-12-11 | [On Some Pseudofinite Abelian Groups](https://arxiv.org/abs/2612.18823) | math.LO |
 
 ## Methodology
 
