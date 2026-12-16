@@ -1,223 +1,223 @@
 {
   "papers": [
     {
-      "arxiv_id": "2612.18972",
+      "arxiv_id": "2612.22919",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-11T18:32:40Z",
-      "summary": "For every group action on an oriented tree, we construct a distinguished triangle in equivariant algebraic bivariant $K$-theory, which in particular gives rise to a long exact sequence of Weibel's homotopy $K$-theory groups for the crossed product analogous to that of Pimsner in the $C^*$-algebraic setting. As an application of the distinguished triangle, we show that if $G$ is a group acting on a tree and its stabilizers satisfy the homotopy $K$-theory isomorphism conjecture with coefficients in an arbitrary $G$-algebra, then $G$ itself satisfies the conjecture. This recovers a result due to Bartels and Lück. Finally, we place our results within the framework of discretization for ample groupoids: we show that homotopy $K$-theory and groupoid homology satisfy discretization for translation groupoids arising from group actions on oriented trees.",
-      "title": "Algebraic bivariant $K$-theory for groups acting on trees",
-      "url": "https://arxiv.org/abs/2612.18972",
+      "published": "2026-12-14T18:53:53Z",
+      "summary": "A symplectic Lie algebra is called flat if its natural symplectic product is left-symmetric. In this paper, we prove that every flat symplectic Lie algebra has nilpotency class at most four. Moreover, we characterize flatness for split cotangent extensions of left-symmetric algebras. Finally, using this characterization, we construct an explicit $18$-dimensional example whose nilpotency class is exactly four, showing that the bound is sharp.",
+      "title": "A sharp nilpotency bound for flat symplectic Lie algebras",
+      "url": "https://arxiv.org/abs/2612.22919",
       "version": 1
     },
     {
-      "arxiv_id": "2612.18942",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-11T18:09:28Z",
-      "summary": "For a separable metrizable space $X$, let $B_1(X)$ be the space of real-valued Baire-one functions with the topology of pointwise convergence. We show that the existence of an uncountable separable metrizable space $X$ with Lindelöf $B_1(X)$ is independent of ZFC. The negative direction follows from Borel's conjecture, since we prove that Lindelöfness of $B_1(X)$ implies the Rothberger property of $X$. On the positive side, we show that for every Luzin set $X$ and metrizable $Y$, the space $B_1(X,Y)$ is an $F_{σδ}$-subset of $Y^X$, and is $K_{σδ}$ when $Y$ is compact. For dense Luzin sets with no nonempty countable open subsets, we characterize Lindelöfness through reflection properties of compact sets of colorings and their countable projections. These properties yield examples under Jensen's diamond and in Cohen extensions for which even $B_1(X)^ω$ is Lindelöf.",
-      "title": "Lindelöf Spaces of Baire-One Functions: Luzin Sets and Independence",
-      "url": "https://arxiv.org/abs/2612.18942",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.18939",
+      "arxiv_id": "2612.22903",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-11T18:07:51Z",
-      "summary": "We analyse Taylor-Hood elements Pk+1-Pk for the Stokes equations on unfitted meshes, with the Dirichlet condition imposed by Nitsche's method. To obtain robustness for cut elements without adding stabilization to the forms, the degrees of freedom of cut elements with only a small part in the domain are constrained by extension from nearby elements. We prove inf-sup stability, independent of how the boundary cuts the mesh, and construct a Fortin operator; optimal order error estimates follow. The proof rests on three conditions on the spaces: the extension is local and bounded, the extension of the pressure is stable in the H1 seminorm, and a local inf-sup condition holds on patches of elements. We analyse the interplay between the domain, the mesh and the method for the stability of the extension, and verify all three conditions for two concrete pairs, one bubble- free for P2-P1 and one with element bubbles for every k >= 1. On quasi-uniform meshes the condition number is of the same order in the mesh size as on a fitted mesh. Numerical examples are provided.",
-      "title": "Inf-sup Stability of Extended Cut Taylor-Hood Elements",
-      "url": "https://arxiv.org/abs/2612.18939",
+      "published": "2026-12-14T18:49:15Z",
+      "summary": "Using Clifford algebras, we extend the theory of real and complex continued fractions with full alphabet to arbitrary dimension. We obtain sharp derivative estimates for the positive eigenfunction of the corresponding Perron--Frobenius operator and establish that the optimal bounded distortion constant is four in every dimension. These estimates allow us to extend the Falk--Nussbaum approach to arbitrary dimension and obtain rigorous upper and lower bounds for Hausdorff dimensions. We apply this method to compute sharp, certified dimension estimates for the full continued fraction systems in dimensions two, three, four, and five. As further applications, we establish that the dimension spectra are full in dimensions two and three.",
+      "title": "Rigorous Hausdorff dimension estimates for continued fractions in $\\mathbb{R}^d$ and applications to dimension spectra",
+      "url": "https://arxiv.org/abs/2612.22903",
       "version": 1
     },
     {
-      "arxiv_id": "2612.18923",
+      "arxiv_id": "2612.22866",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-14T18:33:22Z",
+      "summary": "Explicit finite volume schemes for conservation laws are stable under a Courant-Friedrichs-Lewy (CFL) condition involving the Lipschitz constant of the flux on the range of the numerical solution. For stochastic scalar conservation laws with locally Lipschitz fluxes of polynomial growth, including the Burgers flux, and linearly growing multiplicative noise, such as $u\\,\\mathrm{d}W$, with coefficients neither bounded nor compactly supported, no pathwise $L^\\infty$ bound is available for the numerical solution, so a deterministic CFL condition cannot be imposed directly. We overcome this obstruction by truncating the arguments of the monotone numerical fluxes at a level $λ_δ=h^{-\\varrho}\\to+\\infty$. Under $Δt\\le c\\,h^{1+γ}$, $γ>0$, the truncated scheme satisfies a deterministic CFL condition and has mesh-uniform moments of all orders. A union bound over cells and time steps shows that the truncation level is reached with probability tending to zero, so the truncated and original schemes coincide with probability tending to one. The truncated scheme converges to the unique kinetic solution of the Cauchy problem in $L^p(Ω\\times\\mathbb{T}^N\\times(0,T))$ for every $p<\\infty$, while the original scheme converges to the same solution in probability. The argument also provides a constructive proof of existence of a kinetic solution to the Cauchy problem, in the every-time sense, and is a hyperbolic counterpart of truncated and tamed explicit schemes for stochastic differential equations and parabolic stochastic partial differential equations.",
+      "title": "Convergence of explicit finite volume schemes for stochastic scalar conservation laws with superlinear flux and linearly growing multiplicative noise",
+      "url": "https://arxiv.org/abs/2612.22866",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.22828",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-14T18:08:48Z",
+      "summary": "We prove that the bilinear Hilbert transform maps $L^{p_1}(\\mathbb R)\\times L^{p_2}(\\mathbb R)$ to $L^p(\\mathbb R)$ whenever $1<p_1,p_2\\leq\\infty$, $1/2<p<\\infty$, and $1/p=1/p_1+1/p_2$. Our approach is based on estimates for functions dominated in absolute value by characteristic functions of sets of finite measure. In the set supporting the first input function, we select pairs of subsets with large normalized convolution energy and remove a portion of one of the two subsets. For functions supported on the remaining sets, estimates for the moments of their autocorrelations yield improved bounds for their Fourier coefficients. By restricting the lengths of the intervals on which we test the Fourier coefficients and combining the resulting estimates with wave packet analysis, we obtain a bound for the contribution of the remaining sets. We repeat the selection on the removed sets with increasing thresholds. The resulting estimates are summable. The desired strong-type bounds are then obtained by multilinear Marcinkiewicz interpolation.",
+      "title": "The bilinear Hilbert transform in the full range of exponents",
+      "url": "https://arxiv.org/abs/2612.22828",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.22806",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-14T17:57:26Z",
+      "summary": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, sparse measurements, or a few examples. Trained under a joint-embedding predictive architecture (JEPA), OLM learns an operator latent space that organizes itself by the characteristics of the equations without any labels. Since this space identifies the governing equation of each problem, OLM operates as a predictor-corrector: it returns a fast prediction, which a classical solver then corrects by imposing the identified equation, lowering the error from a few percent to as low as $10^{-11}$. This scheme can be read as a Bayesian update, in which the operator latent space is the prior over PDEs and the solver gives the posterior. As a result, OLM reaches solver precision at a small fraction of the time and cost of frontier LLM agents, identifies the equation even when it changes in time, recovers coupled fields that were never observed, and reconstructs experimental flows, from the wake of a cylinder to the motion of cerebrospinal fluid in the brain of a living mouse. These results suggest that AI for the physical world should embed its equations rather than only describe them, combining the reliability of numerical solvers with the accessibility of written descriptions and measurements.",
+      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "url": "https://arxiv.org/abs/2612.22806",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.22785",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-14T17:48:57Z",
+      "summary": "A coarse space constructed from an existing fine grid can reduce the number of unknowns while preserving the geometry represented by the fine grid. We develop an aggregated finite element method for the Poisson problem by grouping fine elements into triangle-like aggregates over the entire domain. Each aggregate contains three coarse vertices and three polyline edges that follow the fine grid edges. Shared vertex and edge degrees of freedom further reduce global unknowns in the generally nonconforming space. Under some geometric admissibility conditions, we prove the uniform unisolvence of the aggregate degrees of freedom and derive the corresponding a priori error estimates for the resulting discretization. Furthermore, the aggregated finite element space is used to construct a two level preconditioner for the standard conforming finite element system on the fine grid. It is proved that the spectral condition number of the preconditioned system is bounded independently of the fine grid size, the aggregate size, and their ratio. The numerical experiments confirm the predicted convergence rates and show that the number of preconditioned iterations is nearly unchanged under grid refinement.",
+      "title": "The Aggregated Grid Finite Element Method for the Poisson Equation",
+      "url": "https://arxiv.org/abs/2612.22785",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.22769",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-14T17:41:35Z",
+      "summary": "We prove a strong $L^2$ maximal inequality for planar line averages in directions $(1,u(a,b))$ when $u$ is Borel measurable and uniformly Lipschitz in $b$. The estimate holds at all scales if $u$ depends only on $a$. It yields almost everywhere differentiation of locally square-integrable functions along Lipschitz unit vector fields. We order intersecting segments by length and test angular density along the line supporting the shorter segment at the first scale above a threshold. An ordered weak-type $(1,1)$ estimate already suffices for planar differentiation. Planar slicing and a spherical estimate give the corresponding maximal and differentiation theorems for Lipschitz hyperplane fields in $\\mathbb{R}^n$, $n\\ge3$. In each setting we determine the sharp uniform radius for the $L^2$ maximal inequality.",
+      "title": "Zygmund's differentiation conjecture for planar Lipschitz vector fields",
+      "url": "https://arxiv.org/abs/2612.22769",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.22734",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-14T17:23:22Z",
+      "summary": "We propose an extended generalized pseudo-compressibility model as a tunable affine combination of the generalized pseudo-compressibility (GPC) and artificial-compressibility (AC) formulations, combining explicit simulation with exact recovery of incompressible steady solutions. Eigenstructure analysis identifies four constraints on the pseudo-sound speed and guides the development of Osher- and Lax-Friedrichs-type approximate Riemann solvers within a path-conservative framework. The exact one-dimensional GPC Riemann solution is also derived to assess shock-capturing performance. Numerical experiments confirm the designed order of accuracy, convergence to the discrete AC steady solution, and accurate explicit simulations of unsteady incompressible flows at sufficiently large pseudo-sound speeds. Omitting the nonconservative interface contribution produces an intermediate-pressure bias of approximately 7.7% and error stagnation under mesh refinement, whereas the two path-conservative solvers agree to four significant figures. The GPC steady-state error scales with the square of the pseudo-Mach number and is eliminated by switching to the AC limit once the flow becomes quasi-steady. Retaining pressure advection substantially reduces frame dependence. A tunable pressure-density stiffness parameter controls the effective coupling, allowing the framework to accommodate both incompressible and weakly compressible regimes.",
+      "title": "Path-conservative Riemann solvers for a unified artificial-compressibility method for incompressible flows based on the generalized pseudo-compressibility model",
+      "url": "https://arxiv.org/abs/2612.22734",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.22694",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-11T17:59:14Z",
-      "summary": "A. Skowroński asked whether a tame triangular algebra is simply connected if and only if its first Hochschild cohomology group vanishes. We show that neither implication holds. If the characteristic of the base field is different from 2, we give a tame triangular algebra of dimension 15 whose first Hochschild cohomology group vanishes but which is not simply connected. Over an arbitrary algebraically closed field we give a tame simply connected algebra of dimension 25 whose first Hochschild cohomology group is non-zero.",
-      "title": "Simple connectedness and the first Hochschild cohomology of tame algebras: two counterexamples",
-      "url": "https://arxiv.org/abs/2612.18923",
+      "published": "2026-12-14T17:02:52Z",
+      "summary": "It is a common belief among experts in operad theory, which is reinforced by the most authoritative references in the domain, that there exist two closely related products of operads, the Hadamard product and the Manin white product, and that whenever the Hadamard product is generated by its binary operations, it coincides with the Manin white product. In fact, there is an intermediate product, which we propose to call the Segre product of operads, which always embeds in the Hadamard product and receives a surjective map from the Manin product; its relationship with both of them is the focus of the paper. We give examples showing that the canonical map from the Manin white product to the Hadamard product can fail to be an isomorphism in essentially different ways, and establish a criterion for the Hadamard product with a given operad to always coincide with the Manin product; this criterion requires one to verify conditions in arities three and four. We also classify all operads with one binary generator to which our Hadamard-to-Manin criterion applies.",
+      "title": "Are Manin white products of quadratic operads quadratic?",
+      "url": "https://arxiv.org/abs/2612.22694",
       "version": 1
     },
     {
-      "arxiv_id": "2612.18901",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-11T17:41:29Z",
-      "summary": "We study extensions of first-order logic by a path quantifier $Q^{\\mathrm{pth}}_k$. Two formulas specify the steps of a walk on $k$-tuples, with the first taking priority whenever it allows a step. The quantifier says that there is a unique shortest admissible walk between the given endpoints. On finite structures, every $\\mathbb{L}(Q^{\\mathrm{pth}}_k)$-formula is equivalent to a formula of least fixed-point logic. We also compare $Q^{\\mathrm{pth}}_k$ with two related quantifiers, one using overlapping tuples and the other comparing path lengths. For every fixed $p\\in(0,1)$, the random graphs $G_{n,p}$ satisfy the $0$-$1$ law for $\\mathbb{L}(Q^{\\mathrm{pth}}_1)$. For sparse graphs $G_{n,p_n}$ with $p_n\\asymp n^{-α}$ and quadratic irrational $α\\in(0,1)$, we construct a sentence of $\\mathbb{L}(Q^{\\mathrm{pth}}_2)$ whose probability has limit inferior $0$ and limit superior $1$. This includes the type (A) model $G_{n,n^{-α}}$. The type (B) model has two independent directed edge relations with probabilities $n^{-(1+α_1)}$ and $n^{-(1-α_2)}$, where $0<α_1<α_2<1/4$ and $1,α_1,α_2$ are linearly independent over $\\mathbb{Q}$. Here the first-order $0$-$1$ law implies the $0$-$1$ law for $\\mathbb{L}(Q^{\\mathrm{pth}}_k)$ provided that, for each fixed pair of first-order step formulas of arity at most $k$, the lengths of all unique shortest admissible walks are bounded by a constant with high probability, uniformly in the endpoints and parameters. The same failure of convergence as in type (A) occurs whenever $(1-α_2)/(1-mα_1)$ is quadratic irrational for some integer $m\\geq0$ with $mα_1<α_2$. This includes every admissible pair with quadratic irrational $α_2$.",
-      "title": "Path logics and the 0-1 law I",
-      "url": "https://arxiv.org/abs/2612.18901",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.18887",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-11T17:32:28Z",
-      "summary": "In this article, we present three sequent calculi for the logic of demodalised analytic implication (DAI), introduced in [Dunn, 1972] and [Epstein, 1987, 1990]. For each calculus, we investigate cut admissibility and establish its soundness and completeness with respect to one of the semantics proposed in [Epstein, 1987, 1990]. Furthermore, using the second of these calculi, we prove the decidability of DAI. The first two calculi are formulated in languages that extend the standard language of DAI with auxiliary expressions, allowing certain components of semantics to be represented syntactically. These calculi correspond to two tableau-based approaches to DAI proposed in [Carnielli, 1987] (cf. [Jarmużek and Mateusz Klonowski, 2021]) and [Jarmużek and Mateusz Klonowski, 2022b], respectively. The third calculus, by contrast, is purely syntactic, being formulated entirely in the language of DAI, and is related to the natural deduction-style proof system presented in [Klonowski, 2026a] (cf. [Klonowski, 2026a]). Each of the three calculi plays a distinct role in our study. The first provides a natural starting point for the study of sequent calculi for DAI, as it corresponds to the first non-axiomatic proof system for this logic. The second is particularly useful in investigating the decidability of DAI, since a slight modification of this calculus allows us to develop a decision procedure for sequent provability. The third represents an attempt to eliminate from the language of the sequent calculus the auxiliary expressions that explicitly represent components of the semantic structures of DAI.",
-      "title": "Some sequent calculi for the logic of demodalised analytic implication",
-      "url": "https://arxiv.org/abs/2612.18887",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.18875",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-11T17:26:31Z",
-      "summary": "For the Legendre function of the first kind $P_ν$ with real $ν>0$, we prove that its positive second logarithmic derivative with respect to $x$, where $z=\\cosh x$, namely $(z^2-1)(P_ν'/P_ν)'+zP_ν'/P_ν$, is strictly decreasing on $z>1$. The proof combines a classical integral representation with an integrating-factor identity derived from the Legendre equation. We also obtain a sharp right-sided Liouville--Weyl fractional extension of this second logarithmic derivative through orders $0\\leα\\le1$, with both signs occurring at every higher order. A product inequality follows; at degree $1/2$ the result describes the perimeter of an ellipse under area-preserving deformation. For the Legendre function of the second kind $Q_ν$, writing $z=\\cosh x$, we prove that $(-1)^k\\frac{\\mathrm d^k}{\\mathrm dx^k}\\log Q_ν(\\cosh x)>0$ for every $k\\ge1$, $x>0$, and $ν>-1$. This stronger hierarchy is a Legendre specialization of established hypergeometric coefficient and ratio theory. A positive linear combination of Legendre solutions shows that the common differential equation alone does not force this decrease of the second logarithmic derivative.",
-      "title": "Decreasing Second Logarithmic Derivatives and Complete Monotonicity for Legendre Functions",
-      "url": "https://arxiv.org/abs/2612.18875",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.18870",
+      "arxiv_id": "2612.22692",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-11T17:22:39Z",
-      "summary": "A record of a labeled rooted forest is a vertex whose label exceeds those of its ancestors. Cutting above the records splits the forest into bonsai trees, whose label sets form its record partition. Using a Hopf morphism from the Connes--Kreimer algebra to the dual of the symmetric functions in noncommuting variables, we prove that a rooted forest is determined, up to isomorphism, by the record partitions of its labelings, counted with multiplicity. We conjecture that the expected numbers of bonsai trees of each order determine a tree, and verify this up to 26 vertices.",
-      "title": "Record partitions determine rooted forests: a Hopf-algebraic approach",
-      "url": "https://arxiv.org/abs/2612.18870",
+      "published": "2026-12-14T17:01:15Z",
+      "summary": "We study the Poisson geometry of character varieties of compact oriented surfaces $S$ with non-empty boundary using double brackets on non-commutative surface algebras. Our main result establishes a local-to-global reduction procedure for computing the induced Goldman brackets associated with arbitrary closed curves. We show that these brackets are determined by the double-bracket computations in two complexity-one cases: the one-holed torus $Σ_{1,1}$ and the four-holed sphere $Σ_{0,4}$, which provide the elementary building blocks for computing Goldman brackets on $S$. Starting from an ideal triangulation of $S$ and the associated spectral network, we express the holonomies of closed curves in terms of rank-one holonomies on a ramified double covering $\\widehat S$ and compute the induced Poisson brackets between trace and determinant functions. We make this construction explicit for $\\text{GL}_2(\\mathbb C)$-character varieties of the one-holed torus and the four-holed sphere and derive the corresponding $\\text{GL}_2$ analogues of the Markov and Fricke cubic relations.",
+      "title": "Goldman brackets revisited: a local-to-global construction via double brackets",
+      "url": "https://arxiv.org/abs/2612.22692",
       "version": 1
     },
     {
-      "arxiv_id": "2612.18868",
+      "arxiv_id": "2612.22681",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-11T17:20:42Z",
-      "summary": "Given a tracial von Neumann algebra $M$ and a nonprincipal ultrafilter $\\mathcal{U}$ on $\\mathbb{N}$, the ultrapower bicommutant of $M$ is defined to be $B_{\\mathcal{U}}(M) = (M' \\cap M^{\\mathcal{U}})' \\cap M^{\\mathcal{U}}$. The hyperfinite II$_1$ factor $R$ satisfies $B_{\\mathcal{U}}(R) = R$, and a question of Connes and Takesaki, popularized by Popa, asks whether the equality $B_{\\mathcal{U}}(M) = M$ forces $M$ to be amenable. We show that it does not. We construct a countable, residually finite, ICC group $Γ$ containing the free group $\\mathbb{F}_2$ such that the nonamenable II$_1$ factor $L(Γ)$ equals its own ultrapower bicommutant. We also use the dynamical characterization of the Haagerup property to show that every countable nonamenable group with the Haagerup property is a counterexample to a related conjecture of Popa about groups normalizing ultraproduct MASAs. On the other hand, we show that the answer is positive under a model-theoretic hypothesis: if $M$ is a separable II$_1$ factor with $B_{\\mathcal{U}}(M) = M$ that has the same three-quantifier theory as $R$ (for instance, if $M$ is elementarily equivalent to $R$), then $M \\cong R$. In particular, for the group $Γ$ constructed above, we have that $L(Γ)$ does not have the same three-quantifier theory as $R$.",
-      "title": "A counterexample to the ultrapower bicommutant conjecture",
-      "url": "https://arxiv.org/abs/2612.18868",
+      "published": "2026-12-14T16:54:30Z",
+      "summary": "We study atomless Nakano lattices with a named modular. The exponent $p$ has essential range $[r,s]$, where $1\\leq r\\leq s<\\infty$. Over arbitrary small real sets we describe definable closure in terms of $p$ and ratios of parameters. We characterize nondividing of finite tuples by equality of band projections and of joint conditional distributions of ratios, and construct the unique nonforking extensions of their types. Conditional slices of rational linear forms give countable real canonical bases. Over a single nonzero positive element $a$, the least definably closed real nonforking bases form a Boolean algebra isomorphic to the measure algebra of the distribution of $p$ under $a^p dμ$. When $r<s$, a nonalgebraic one-type over $a$ can have an atomless elementary model as its least such base. We prove weak elimination of metric imaginaries and show that full elimination fails.",
+      "title": "Independence and canonical bases in atomless Nakano lattices",
+      "url": "https://arxiv.org/abs/2612.22681",
       "version": 1
     },
     {
-      "arxiv_id": "2612.18823",
+      "arxiv_id": "2612.22676",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-11T16:57:52Z",
-      "summary": "We study two types of pseudofinite abelian groups constructed by using direct sum and direct product. Their Szmielew invariants are calculated, and their elementary equivalence is demonstrated using these invariants. Their structural properties, including elementary embeddability, are examined.",
-      "title": "On Some Pseudofinite Abelian Groups",
-      "url": "https://arxiv.org/abs/2612.18823",
+      "published": "2026-12-14T16:51:33Z",
+      "summary": "We prove that the weak pigeonhole principle $\\mathrm{PHP}^{n^2}_n$ is both necessary and sufficient to derive \"tight\" Resolution lower bounds when working over polynomial-size constant-depth Frege systems. This addresses a problem of Pudlák, who asked whether these systems can prove Resolution lower bounds in polynomial size---a question closely related to automating propositional proof search. We first present a new proof complexity reduction showing that $\\mathrm{PHP}^{n^2}_n$ is necessary: any constant-depth Frege proof of a \"tight\" Resolution lower bound implies a proof of the weak pigeonhole principle with a polynomial overhead in size. Previous reductions relating weak pigeonhole principles and Resolution lower bounds (de Rezende et al., STOC 2021; Li et al., STOC 2026) only preserved width measures and did not scale polynomially with proof size. Our reduction also works within $\\mathsf{Res}(k)$ when using the onto version of the pigeonhole principle. Conversely, we show that $\\mathrm{PHP}^{n^2}_n$ is sufficient over polynomial-size constant-depth Frege by formalizing tight Resolution lower bounds invoking the principle only once. Previous formalizations in this regime appealed to known quasipolynomial-size proofs of the weak pigeonhole principle but also incurred other quasipolynomial blow-ups elsewhere in the proofs.",
+      "title": "Resolution Lower Bounds versus the Weak Pigeonhole Principle",
+      "url": "https://arxiv.org/abs/2612.22676",
       "version": 1
     },
     {
-      "arxiv_id": "2612.18820",
+      "arxiv_id": "2612.22577",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-11T16:57:36Z",
-      "summary": "We develop a framework for Gabor frames on vector bundles with windows in an $L^2$-bundle and establish their existence. Applying this framework, we construct a solution scheme for the transport equation on the tangent bundle $TS^n$ of the $n$-sphere and prove that the associated Gabor frame coefficients are invariant along characteristic curves. Finally, we present an alternative construction of Gabor frames on vector bundles via parallel transport.",
-      "title": "On The Existence of Gabor Frames on Vector Bundles",
-      "url": "https://arxiv.org/abs/2612.18820",
+      "published": "2026-12-14T16:05:18Z",
+      "summary": "We prove that for every $λ>0$ the $L^p$ norm of the Bessel conjugate operator is the Pichorides constant $C_p$ when $p=2$ or $p\\ge3$. As $p\\downarrow1$ the norm is asymptotic to $2/(π(p-1))$ uniformly in $λ$. We adapt the Calderón--Zygmund method of rotations to express the operator as a weighted average of one-dimensional Hilbert transforms of even functions. The key to our analytic proof for $p\\ge3$ is a modification of the Bellman function constructed by Osękowski for Hilbert-space-valued orthogonal martingales.",
+      "title": "Sharp bounds for the Bessel conjugate operator",
+      "url": "https://arxiv.org/abs/2612.22577",
       "version": 1
     },
     {
-      "arxiv_id": "2612.18800",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-11T16:35:43Z",
-      "summary": "We present a framework for the solution of inverse problems in mechanics with high-order isogeometric and finite element discretizations of the governing equations, using the optimization of a discrete loss (ODIL). We study problems described by linear elliptic partial differential equations (PDEs) with unknown boundary conditions or material parameters, which are inferred together with the system state from sparse and noisy measurements. The PDE is first discretized and the inverse problem is then cast as the minimization of a loss comprising the residuals of the discrete system and the misfit between the discrete solution and the measurements, with gradients computed by automatic differentiation. The framework is flexible with respect to the underlying discretization: we employ B-spline discretizations on single- and multi-patch geometries, as well as immersed discretizations of level-set geometries on Cartesian background meshes with high-order quadrature on cut elements, thereby handling complex solids without body-fitted volumetric meshing. To accelerate the convergence of gradient-based optimizers, we deploy a hierarchy of nested spline spaces generated by knot refinement. This decomposition reduces the reconstruction error by an order of magnitude. We assess the framework on Poisson and linear elasticity problems in two and three dimensions, including the reconstruction of unknown Dirichlet data, the recovery of solution fields from sparse interior data at different noise levels, and the identification of the Young's modulus of an elastic plate and of an immersed three-dimensional gyroid from noisy displacement measurements. We demonstrate that the method infers material properties with high accuracy while it is highly computationally efficient.",
-      "title": "Solving inverse problems in solid mechanics using isogeometric and immersed discretizations by optimizing a discrete loss",
-      "url": "https://arxiv.org/abs/2612.18800",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.18771",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-11T16:20:40Z",
-      "summary": "We propose a physics-residual conformal prediction framework for Deep Operator Network (DeepONet) surrogates of stochastic partial differential equations under distribution shift. Data-driven conformal wrappers lose coverage when shifted errors exceed training-range cutoffs, whereas raw residuals amplify high-frequency oscillations and mix forcing with bias. Assuming known forcing metadata, we precondition equation residuals with a constant-coefficient Poisson resolvent via the discrete sine transform, integrating twice spatially to track solution error in energy space without out-of-distribution solution labels at deployment. Pairing this resolvent with a moment-decoupled DeepONet and last-layer Laplace variance separates aleatoric scatter from epistemic error without ensembles, while optional weak-form Galerkin updates refine sparse-sensor predictions. We prove two-sided energy equivalence for elliptic diffusion, bound reconstruction and nonlinear perturbations, and establish finite-width bands, finite-sample marginal validity for unweighted exchangeable calibration, and drift-dependent bounds for similarity-weighted calibration under explicit assumptions. Across elliptic, cubic, two-dimensional, geological (20-seed confidence intervals), and 5-seed parabolic benchmarks, the proposed DeepONet configurations maintain near-nominal to conservative field-level coverage where standard conformal baselines collapse. On one-dimensional linear diffusion, they achieve up to 3.5-fold lower Winkler scores than coverage-compliant baselines. Five-seed ablations also identify limits under extreme sensor aliasing, forcing misspecification, and aggressive posterior contraction.",
-      "title": "Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift",
-      "url": "https://arxiv.org/abs/2612.18771",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.18741",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-11T16:04:55Z",
-      "summary": "We present an extension of the multi-scale spectral generalized finite element method (MS-GFEM), originally introduced by Babuska & Lipton (Multiscale Model. Simul. 9, 2011) for linear problems, to efficiently solve large-scale nonlinear problems in composite structures, without relying on any scale separation assumptions. The method constructs a high-quality coarse approximation space by solving local generalized eigenproblems within A-harmonic subspaces across subdomains. We extend MS-GFEM to include nonlinear behaviour, such as geometric nonlinearities for large displacements and cohesive zones to model inter-ply decohesion in aerospace components. The nonlinear MS-GFEM framework is integrated into an inexact Newton-Raphson solver using a two-scale strategy: the coarse space is updated at each load step and held fixed during the inner nonlinear iterations. To solve the full problem efficiently, a two-level, restricted additive Schwarz (RAS) domain decomposition method is used. It combines local subdomain solves with the global coarse approximation. This reduces a nonlinear problem with over two million degrees of freedom to a global coarse problem approx. 200 times smaller, solved alongside independent local problems of a few thousand DoF each. This enables a robust, scalable and parallel solution in just a few hours, without requiring prior knowledge of a domain decomposition or the position of nonlinearities.",
-      "title": "Nonlinear Multiscale Spectral Generalized Finite Element Method with Applications to Aerospace Composites",
-      "url": "https://arxiv.org/abs/2612.18741",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.18729",
+      "arxiv_id": "2612.22544",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-11T15:54:00Z",
-      "summary": "We study the vertical Littlewood--Paley $g$-function of the heat semigroup at the origin for radial initial data of the form $u_0(x)=A(\\log |x|^2)$. For data in the global Gaussian existence class, the pointwise heat evolution reduces to a convolution in logarithmic time. For Schwartz profiles, the square-function energy admits an exact Fourier representation with multiplier \\[ m_d(ξ)=|ξ|^2\\frac{|Γ(d/2-iξ)|^2}{Γ(d/2)^2}. \\] The multiplier behaves as $|ξ|^2$ near zero and decays exponentially at high logarithmic frequencies. Consequently, the square-function seminorm is not equivalent to the homogeneous $\\dot H^1$ seminorm. For profiles constant on logarithmic intervals of fixed length $\\ell>0$, the conjunction of Gaussian admissibility and finiteness of the square function is equivalent to square summability of the jumps between consecutive intervals. The square-function energy is comparable to the squared $\\ell^2$ norm of the jumps, with constants depending only on $d$ and $\\ell$. Necessity follows from a distributional rigidity lemma for the translates of the logarithmic kernel. As $\\ell\\downarrow0$, the optimal lower constant is comparable to $\\ell^{-d}e^{-π^2/\\ell}$, while the optimal upper constant is asymptotic to $\\ell^{-1}$. These estimates quantify the dependence of annular stability on the logarithmic spacing.",
-      "title": "Pointwise Heat Square Functions: Spectral Filtering and Annular Stability",
-      "url": "https://arxiv.org/abs/2612.18729",
+      "published": "2026-12-14T15:48:14Z",
+      "summary": "Let $n\\geq 2$ and $s\\in (0,1)$. We prove that, among sets of finite volume in $\\mathbb R^n$ with a given positive finite classical perimeter, balls uniquely maximize the fractional $s$-perimeter, up to sets of measure zero. This answers a question of Maz'ya. We deduce this result from a stronger comparison of the classical and fractional isoperimetric deficits. The proof relies on a pairing of the endpoints of one-dimensional sections at different scales and a comparison with the distribution of chord lengths in a ball. We also obtain a quantitative stability estimate in terms of the Fraenkel asymmetry.",
+      "title": "A Sharp Fractional Perimeter Inequality and a Comparison of Isoperimetric Deficits",
+      "url": "https://arxiv.org/abs/2612.22544",
       "version": 1
     },
     {
-      "arxiv_id": "2612.18713",
+      "arxiv_id": "2612.22427",
       "categories": [
-        "math.NA"
+        "math.CA"
       ],
-      "published": "2026-12-11T15:44:03Z",
-      "summary": "In this paper, we discuss an inverse problem for identifying the order $γ$ of a singularity in weakly singular memory kernels in the integro-differential equations of both parabolic and hyperbolic type stated in a spatial bounded domain $Ω\\subset\\mathbb{R}^{n},$ $n\\geq 1$. The particular cases of such problems arise in the linear viscoelasticity and the heat conduction in materials with memory. To prove the global well-posedness of this problem, we propose a unified approach (for both types of equations) based on the explicit formula linking $γ$ with a unique local classical solution ''in average'' of the corresponding direct problems. The existence of more regular solutions and stability estimates are also addressed in the work. Moreover, the proposed method gives rise to a constructive regularized numerical algorithm to reconstruct a singular part of memory kernels, which is effective in the practically important case of discrete noisy measurements. Finally, the performance of this algorithm demonstrated by series numerical tests for one-, two- and three-dimensional domain $Ω$.",
-      "title": "On an Analytical and Numerical Approach to the Identification of Memory Kernels in Thermomechanics",
-      "url": "https://arxiv.org/abs/2612.18713",
+      "published": "2026-12-14T15:06:16Z",
+      "summary": "We obtain the representing measures for the Cherednik-Opdam kernel as the (unique) fixed point of a certain contraction mapping derived from the differential system the kernel satisfies. This provides an alternative proof of the existence of the measures recently obtained by McSwiggen and Sahi without invoking the $q$-degenerations of the theory. Studying this contraction in detail allows us to determine the support of the measures, which is the full convex hull of the Weyl orbit of the spatial parameter, and even to show that these measures are absolutely continuous with respect to the corresponding Lebesgue measure on the supports. In particular, this gives a new proof of Kostant's convexity theorem for spherical functions on Riemannian symmetric spaces of the non-compact type $G/K$ using only reasoning on the maximal abelian subspace $\\mathfrak a$ without invoking further ambient geometry and structure theory.",
+      "title": "Kostant convexity and Harish-Chandra integral formula for the Cherednik-Opdam kernel",
+      "url": "https://arxiv.org/abs/2612.22427",
       "version": 1
     },
     {
-      "arxiv_id": "2612.18614",
+      "arxiv_id": "2612.22415",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-11T14:50:06Z",
-      "summary": "In this thesis we construct a monoidal fibred double category (also known as a proarrow equipment or framed bicategory) of cocommutative Hopf al- gebras, algebra morphisms, and bimodules in an arbitrary closed symmetric monoidal category $\\mathcal{V}$ with sufficient coequalisers. That is, we construct a double category of cocommutative Hopf algebras and bimodules where the data of the strict 1-cells can be recovered from the loose 1-cells. We provide some background on enriched categories, bicategories, and double categories. We will also provide background about Hopf algebras and modules taken in an enriched category $\\mathcal{\\underline{V}}$ and prove several results about Hopf algebras and modules using intuitive string diagrammatic proofs in the general setting of an enriched category. We introduce the idea of a monoidal bifibration using the example of a functor from a category of representations to the category of groups and then show how this can be used to construct a monoidal fibred double category. We generalise this construction to modules and cocommutative Hopf algebras in a closed symmetric monoidal category $\\mathcal{V}$ and explicitly construct a monoidal fibred double category of Hopf algebras and modules. We show this is equivalent to a double category of Hopf algebras and bimod- ules to explicitly describe the data of the constructed double category.",
-      "title": "Constructing Monoidal Double Categories of Bimodules",
-      "url": "https://arxiv.org/abs/2612.18614",
+      "published": "2026-12-14T15:00:53Z",
+      "summary": "Admissible pushouts of directed graphs can contravariantly induce pullbacks of graph algebras. Here we consider the corresponding question for equalizers and coequalizers. We prove that equalizers exist in the admissible categories of graphs and relative graphs. We establish contravariant functoriality for relative Cohn path algebras and relative graph C*-algebras and show that the resulting functors turn equalizers into graded and gauge-equivariant coequalizers, respectively. The same conclusion holds for Leavitt path algebras and graph C*-algebras. As an application, we realize the canonical quotients imposing additional Cuntz-Krieger relations as coequalizers induced by inclusions of graphs. In particular, the coequalizer of the two coordinate projections in the Toeplitz pullback presentation of the generic Podleś sphere is the circle algebra together with the Toeplitz symbol map.",
+      "title": "Coequalizers of graph algebras",
+      "url": "https://arxiv.org/abs/2612.22415",
       "version": 1
     },
     {
-      "arxiv_id": "2612.18556",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-11T14:16:19Z",
-      "summary": "A closed set $F\\subseteq \\mathbb{R}^n$ is said to be $c$-removable if any continuous function $f\\colon \\mathbb{R}^n\\to \\mathbb{R}$ that is locally convex on the complement of $F$ is necessarily convex everywhere. The three main results of this paper are about this notion: first, we study two classes of sets - graphs of Lipschitz functions and Cartesian products - and provide a characterization of $c$-removability in those two special cases. The first one, in particular, provides an example of nontrivial $c$-removable continuum in the plane. Second, we give an example of non-$c$-removable discontinuum that is minimal from the point of view of measure (it is contained in a curve of finite length).",
-      "title": "On Removable Sets for Convex Functions II",
-      "url": "https://arxiv.org/abs/2612.18556",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.18533",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-11T14:03:16Z",
-      "summary": "The Hausdorff operator $H_φ$ and its adjoint $H^{\\ast}_φ$ associated with the multidimensional Dunkl transform are studied on the weighted Lebesgue spaces $L^p(\\mathbb{R}^d,μ_k)$, $1\\leq p<\\infty$, by means of their symbol, which is a Mellin transform of $φ$. It is shown that on $L^2(\\mathbb{R}^d,μ_k)$ the operator $H_φ$ is unitarily equivalent to a Fourier multiplier in the logarithmic radial variable, and the Dunkl wavelet transforms of $H_φf$ and of $H^{\\ast}_φf$ are expressed by means of the Dunkl wavelet transform of $f$. Next, an invertibility criterion of Wiener type is proved, namely the operator $I+H_ψ$ is invertible on $L^p(\\mathbb{R}^d,μ_k)$ if and only if its symbol does not vanish, and its inverse is then again of the form $I+H_χ$. As a consequence, the spectrum of $H_φ$ is determined, and it is a circle for the Dunkl--Hardy operator. Finally, it is shown that $H_φ$ never sends a frame of $L^2(\\mathbb{R}^d,μ_k)$ to a frame, while $I+H_ψ$ does so exactly when its symbol does not vanish, the canonical dual frame being then given by a Hausdorff operator, and a continuous version of this result for the Dunkl wavelet transform is obtained.",
-      "title": "Wiener's lemma, spectrum and frames for Dunkl--Hausdorff operators and the Dunkl wavelet transform",
-      "url": "https://arxiv.org/abs/2612.18533",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.18512",
+      "arxiv_id": "2612.22401",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-11T13:44:45Z",
-      "summary": "Of the 4,717 five-element semirings with zero, 4,583 are finitely based and 134 are nonfinitely based, in the binary signature and with zero named. Earlier classifications leave 2,719 types with nonidempotent addition and no multiplicative identity. Exactly 25 of these are nonfinitely based. Among all 134 negative cases, precisely three have a finitely based subsemiring of additive idempotents. For two opposite examples, the directed \\(n\\)-cycle identity follows from identities in at most \\(k\\) variables exactly when \\(k\\ge n\\), for every \\(n\\ge5\\).",
-      "title": "Identity bases for five-element semirings with zero",
-      "url": "https://arxiv.org/abs/2612.18512",
+      "published": "2026-12-14T14:54:36Z",
+      "summary": "We characterize pre-perm bialgebras in terms of matched pairs of perm algebras and Manin triples of pre-perm algebras. We show that solutions of the pre-perm Yang--Baxter equation (PP-YBE) with invariant symmetric parts give rise to quasi-triangular pre-perm bialgebras.Using Rota--Baxter operators of weight $-1$, we associate to each Manin triple of pre-perm algebras a canonical solution of the PP-YBE whose symmetric part is invariant and non-degenerate.We then construct completed Leibniz-dendriform bialgebras by tensoring pre-perm bialgebras with quadratic $\\mathbb Z$-graded Lie algebras. For the loop algebra of $\\mathfrak{sl}_2(\\mathbb C)$, the resulting infinite-dimensional affinization also characterizes pre-perm bialgebras. Moreover, solutions of the PP-YBE with invariant symmetric parts induce completed solutions of the Leibniz-dendriform Yang--Baxter equation (LD-YBE) with the same property. Finally, we prove that the quasi-triangular Leibniz-dendriform bialgebra associated with the induced solution coincides with the affinization of the quasi-triangular pre-perm bialgebra associated with the original solution.",
+      "title": "Pre-perm bialgebras and their affinization to infinite-dimensional Leibniz-dendriform bialgebras",
+      "url": "https://arxiv.org/abs/2612.22401",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.22393",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-14T14:52:17Z",
+      "summary": "We show that there is a universal constant $ε>0$ (one may take $ε=10^{-4}$) such that a II$_1$ factor $M$ has property Gamma if and only if, for every three contractions $x_1,x_2,x_3\\in M$, there is a projection $p\\in M$ of trace $1/2$ with $\\max_{i=1,2,3}\\|[x_i,p]\\|_2<ε$. In other words, in Dixmier's characterization of property Gamma, it suffices to test three elements at a single fixed tolerance. Consequently, the class of full II$_1$ factors is axiomatizable in continuous logic, indeed by a single sentence relative to the theory of II$_1$ factors, answering a question of Farah, Hart and Sherman; equivalently, every ultraproduct of full II$_1$ factors is full, settling a problem of Kunnawalkam Elayavalli. The proof combines Connes' spectral gap characterization of fullness with quantum expanders and a probabilistic argument, using random permutations and random signs, that packs an arbitrarily large spectral gap family into a single contraction with constants independent of its size.",
+      "title": "Fullness of II$_1$ factors is preserved under ultraproducts",
+      "url": "https://arxiv.org/abs/2612.22393",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.22374",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-14T14:43:10Z",
+      "summary": "We construct a scattered linear order of Hausdorff rank $2$ which has no computable presentation and which has a presentation of every nonzero Turing degree. A single Turing functional computes, from every noncomputable oracle $X$, a presentation of the order of degree exactly $°_T(X)$. The diagonalization against a computable linear order uses, for one point of an interval of that order, both the number of its predecessors and the number of its successors in the interval. We also construct a computable scattered linear order of Hausdorff rank $2$ that is not isomorphic to the order of the isolated paths of any computable binary tree without dead ends all of whose paths are computable.",
+      "title": "A scattered linear order with the Slaman-Wehner spectrum",
+      "url": "https://arxiv.org/abs/2612.22374",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.22101",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-14T12:14:44Z",
+      "summary": "Complete Heyting algebra semantics for intuitionistic second-order propositional logic is not weakly complete. There are no faithful logical functors from the free elementary topos to the free elementary topos with a natural numbers object. The propositionally quantified modal logic of complete S4-algebras and complete Boolean algebra expansions is not recursively enumerable. It is undecidable whether a finite system of functional equations possesses a continuous solution on the closed unit interval. The proofs come from a single equational encoding of Minsky machines in a finite extension of the language of Heyting algebras, by reducing non-halting to equational consequence over models that admit all countable infima.",
+      "title": "Countable infima and the halting problem",
+      "url": "https://arxiv.org/abs/2612.22101",
       "version": 1
     }
   ],

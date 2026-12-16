@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-11 | [Algebraic bivariant $K$-theory for groups acting on trees](https://arxiv.org/abs/2612.18972) | math.RA |
-| 2026-12-11 | [Lindelöf Spaces of Baire-One Functions: Luzin Sets and Independence](https://arxiv.org/abs/2612.18942) | math.LO |
-| 2026-12-11 | [Inf-sup Stability of Extended Cut Taylor-Hood Elements](https://arxiv.org/abs/2612.18939) | math.NA |
-| 2026-12-11 | [Simple connectedness and the first Hochschild cohomology of tame algebras: two counterexamples](https://arxiv.org/abs/2612.18923) | math.RA |
-| 2026-12-11 | [Path logics and the 0-1 law I](https://arxiv.org/abs/2612.18901) | math.LO |
-| 2026-12-11 | [Some sequent calculi for the logic of demodalised analytic implication](https://arxiv.org/abs/2612.18887) | math.LO |
-| 2026-12-11 | [Decreasing Second Logarithmic Derivatives and Complete Monotonicity for Legendre Functions](https://arxiv.org/abs/2612.18875) | math.CA |
-| 2026-12-11 | [Record partitions determine rooted forests: a Hopf-algebraic approach](https://arxiv.org/abs/2612.18870) | math.RA |
-| 2026-12-11 | [A counterexample to the ultrapower bicommutant conjecture](https://arxiv.org/abs/2612.18868) | math.LO |
-| 2026-12-11 | [On Some Pseudofinite Abelian Groups](https://arxiv.org/abs/2612.18823) | math.LO |
+| 2026-12-14 | [A sharp nilpotency bound for flat symplectic Lie algebras](https://arxiv.org/abs/2612.22919) | math.RA |
+| 2026-12-14 | [Rigorous Hausdorff dimension estimates for continued fractions in $\\mathbb{R}^d$ and applications to dimension spectra](https://arxiv.org/abs/2612.22903) | math.NA |
+| 2026-12-14 | [Convergence of explicit finite volume schemes for stochastic scalar conservation laws with superlinear flux and linearly growing multiplicative noise](https://arxiv.org/abs/2612.22866) | math.NA |
+| 2026-12-14 | [The bilinear Hilbert transform in the full range of exponents](https://arxiv.org/abs/2612.22828) | math.CA |
+| 2026-12-14 | [Operator Language Model: a world model of PDEs with the precision of numerical solvers](https://arxiv.org/abs/2612.22806) | math.NA |
+| 2026-12-14 | [The Aggregated Grid Finite Element Method for the Poisson Equation](https://arxiv.org/abs/2612.22785) | math.NA |
+| 2026-12-14 | [Zygmund's differentiation conjecture for planar Lipschitz vector fields](https://arxiv.org/abs/2612.22769) | math.CA |
+| 2026-12-14 | [Path-conservative Riemann solvers for a unified artificial-compressibility method for incompressible flows based on the generalized pseudo-compressibility model](https://arxiv.org/abs/2612.22734) | math.NA |
+| 2026-12-14 | [Are Manin white products of quadratic operads quadratic?](https://arxiv.org/abs/2612.22694) | math.RA |
+| 2026-12-14 | [Goldman brackets revisited: a local-to-global construction via double brackets](https://arxiv.org/abs/2612.22692) | math.RA |
 
 ## Methodology
 
