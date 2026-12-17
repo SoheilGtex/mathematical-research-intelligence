@@ -4,8 +4,8 @@ Automated research snapshot based on arXiv metadata.
 
 ## Research Coverage
 
-- Unique papers: **20**
-- Cross-category papers: **0**
+- Unique papers: **19**
+- Cross-category papers: **1**
 - Research categories: **4**
 
 ## Category Distribution
@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-15 | [The Hilbert transform along the parabola fails to be of weak type (1,1)](https://arxiv.org/abs/2612.25115) | math.CA |
-| 2026-12-15 | [An absolute construction of $\\mathbb{N}$-graded algebras](https://arxiv.org/abs/2612.24995) | math.RA |
-| 2026-12-15 | [The Bergman projection via averages of dyadic sparse operators](https://arxiv.org/abs/2612.24981) | math.CA |
-| 2026-12-15 | [Commutative post-Lie algebra structures on solvable Lie algebras with naturally graded filiform nilradical](https://arxiv.org/abs/2612.24972) | math.RA |
-| 2026-12-15 | [Dissipation metrics for Onsager variational discretizations of $L^2$-gradient geometric flows](https://arxiv.org/abs/2612.24929) | math.NA |
-| 2026-12-15 | [Universal linear images of entropy and rank cones](https://arxiv.org/abs/2612.24922) | math.LO |
-| 2026-12-15 | [k-th Power Residues in Algebras over Commutative CNC Rings](https://arxiv.org/abs/2612.24903) | math.RA |
-| 2026-12-15 | [Fourier series on the fundamental domain of the $\\mathcal{A}_d$ lattice](https://arxiv.org/abs/2612.24838) | math.CA |
-| 2026-12-15 | [Expanding Universes à la Tarski](https://arxiv.org/abs/2612.24828) | math.LO |
-| 2026-12-15 | [Rigidity of noncommutative projective 3-spaces](https://arxiv.org/abs/2612.24782) | math.RA |
+| 2026-12-16 | [Maximizing the shadow of a sheared box](https://arxiv.org/abs/2612.27182) | math.CA |
+| 2026-12-16 | [kdsplines: Stable Computation of Interpolating Splines in Knot-Derivative Representation](https://arxiv.org/abs/2612.27176) | math.NA |
+| 2026-12-16 | [Maximizing the shadow of a deformed cube](https://arxiv.org/abs/2612.27117) | math.CA |
+| 2026-12-16 | [$Σ^0_1-$Completeness of the Truncated $\\mathbb{Z}^d-$Moment Problem](https://arxiv.org/abs/2612.27057) | math.LO |
+| 2026-12-16 | [A note on additive energy for squares in arithmetic progressions](https://arxiv.org/abs/2612.27034) | math.CA |
+| 2026-12-16 | [A solution to the Haar measure problem](https://arxiv.org/abs/2612.27021) | math.LO |
+| 2026-12-16 | [A Proof of the Flexible Atom Conjecture](https://arxiv.org/abs/2612.27020) | math.LO, math.RA |
+| 2026-12-16 | [The Determinant of a Class of Finite Semigroups with Central Idempotents](https://arxiv.org/abs/2612.27017) | math.RA |
+| 2026-12-16 | [Higher-order isogeometric phase-field modeling of brittle fatigue fracture: a spatial acceleration complementary to cycle jumping](https://arxiv.org/abs/2612.27003) | math.NA |
+| 2026-12-16 | [Prescription of Hausdorff dimension of level sets for H{ö}lder continuous functions](https://arxiv.org/abs/2612.26981) | math.CA |
 
 ## Methodology
 
