@@ -4,8 +4,8 @@ Automated research snapshot based on arXiv metadata.
 
 ## Research Coverage
 
-- Unique papers: **19**
-- Cross-category papers: **1**
+- Unique papers: **20**
+- Cross-category papers: **0**
 - Research categories: **4**
 
 ## Category Distribution
@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-16 | [Maximizing the shadow of a sheared box](https://arxiv.org/abs/2612.27182) | math.CA |
-| 2026-12-16 | [kdsplines: Stable Computation of Interpolating Splines in Knot-Derivative Representation](https://arxiv.org/abs/2612.27176) | math.NA |
-| 2026-12-16 | [Maximizing the shadow of a deformed cube](https://arxiv.org/abs/2612.27117) | math.CA |
-| 2026-12-16 | [$Σ^0_1-$Completeness of the Truncated $\\mathbb{Z}^d-$Moment Problem](https://arxiv.org/abs/2612.27057) | math.LO |
-| 2026-12-16 | [A note on additive energy for squares in arithmetic progressions](https://arxiv.org/abs/2612.27034) | math.CA |
-| 2026-12-16 | [A solution to the Haar measure problem](https://arxiv.org/abs/2612.27021) | math.LO |
-| 2026-12-16 | [A Proof of the Flexible Atom Conjecture](https://arxiv.org/abs/2612.27020) | math.LO, math.RA |
-| 2026-12-16 | [The Determinant of a Class of Finite Semigroups with Central Idempotents](https://arxiv.org/abs/2612.27017) | math.RA |
-| 2026-12-16 | [Higher-order isogeometric phase-field modeling of brittle fatigue fracture: a spatial acceleration complementary to cycle jumping](https://arxiv.org/abs/2612.27003) | math.NA |
-| 2026-12-16 | [Prescription of Hausdorff dimension of level sets for H{ö}lder continuous functions](https://arxiv.org/abs/2612.26981) | math.CA |
+| 2026-12-17 | [The large cardinal strength of co-well-poweredness in accessible categories](https://arxiv.org/abs/2612.29340) | math.LO |
+| 2026-12-17 | [A simple and full proof of termination of Buchholz hydras](https://arxiv.org/abs/2612.29269) | math.LO |
+| 2026-12-17 | [The Chebyshev method for stochastic volatility models](https://arxiv.org/abs/2612.29167) | math.NA |
+| 2026-12-17 | [Characterizations and Completion of Infomorphisms of Lattice-Theoretic Contexts](https://arxiv.org/abs/2612.29165) | math.RA |
+| 2026-12-17 | [Irreducible representations of $\\mathcal{O}(SL_q(2,k))$](https://arxiv.org/abs/2612.29164) | math.RA |
+| 2026-12-17 | [Energy- and volume-preserving integrators for Hamiltonian systems](https://arxiv.org/abs/2612.29137) | math.NA |
+| 2026-12-17 | [Endpoint pointwise convergence for the Schrödinger equation on standard tori](https://arxiv.org/abs/2612.29103) | math.CA |
+| 2026-12-17 | [Trefftz discontinuous Galerkin methods using evanescent plane waves](https://arxiv.org/abs/2612.29087) | math.NA |
+| 2026-12-17 | [Higher-Order Bochner Problems on the Unit Circle: Hessenberg--CMV Equivalence and Third-Order Families](https://arxiv.org/abs/2612.29077) | math.CA |
+| 2026-12-17 | [NePO: Matrix-Free Multilevel Preconditioning and Learned Optimization for Injective Surface Parameterization](https://arxiv.org/abs/2612.29053) | math.NA |
 
 ## Methodology
 

@@ -1,213 +1,223 @@
 {
   "papers": [
     {
-      "arxiv_id": "2612.27182",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-16T18:49:24Z",
-      "summary": "We shift the top face of a $2\\times2\\times2λ$ box horizontally and prove that every orthogonal shadow maximizing $4πA/L^2$, where $A$ is its area and $L$ is its perimeter, is a hexagon. We determine when this hexagon is regular, show how to count the maximizing planes by comparing finitely many possibilities, and classify the cases near the cube in which distinct planes give the same maximum. For each fixed $λ>0$, every sufficiently small nonzero shear decreases the maximum if the original box is a cube and increases it otherwise.",
-      "title": "Maximizing the shadow of a sheared box",
-      "url": "https://arxiv.org/abs/2612.27182",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.27176",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-16T18:46:59Z",
-      "summary": "Interpolating splines are used in many domains, from industrial robotics to boundary value problems. While higher degree splines are smoother and have more degrees of freedom, they are well known to be numerically unstable. We show, that the de facto standard for computing interpolating splines, B-spline collocation, can become inaccurate already at low spline degrees. Instead, we set up the linear system in knot-derivative (KD) coordinates, with the even-order derivatives at the knots as unknowns. This generalizes the classic formulation of cubic splines to arbitrary degree, arbitrary knots, and derivative boundary conditions (BC), and yields a banded system with bandwidth at most $3\\lfloor d/2\\rfloor + 1$. We further improve both formulations with iterative refinement (IR). On a large set of random problems, KD+IR is the most accurate method on most problems, ahead of SciPy, MatLab, and Maple. Our implementation is open source, available at github.com/Felix-St/kdsplines and via pip install kdsplines.",
-      "title": "kdsplines: Stable Computation of Interpolating Splines in Knot-Derivative Representation",
-      "url": "https://arxiv.org/abs/2612.27176",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.27117",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-16T18:21:58Z",
-      "summary": "We consider the deformed cube $[-1,1]^2\\times[-λ,λ]$, where $λ>0$, and determine the projection directions that maximize the isoperimetric quotient of its orthogonal shadows. The maximizing unit normals are precisely the eight signed versions of $(1,1,t_λ)/\\sqrt{2+t_λ^2}$, where $t_λ>0$ is unique. We also find the limiting maximum roundness for very flat and very long boxes and give numerical bounds relating the loss in roundness to the squared distance from the nearest maximizing direction.",
-      "title": "Maximizing the shadow of a deformed cube",
-      "url": "https://arxiv.org/abs/2612.27117",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.27057",
+      "arxiv_id": "2612.29340",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-16T17:51:28Z",
-      "summary": "For every $k\\geq1$, we construct an explicit reduction from the solvability of Diophantine equations in $k$ integer unknowns to the truncated $\\mathbb{Z}^{k+2}-$moment problem with rational data. More precisely, given a nonzero polynomial $p$ with integer coefficients and $k$ variables, we effectively construct a rational vector with unit zeroth moment belonging to the boundary of the $n-$truncated $\\mathbb{Z}^{k+2}-$moment cone for any truncation order $n\\geq4\\operatorname{deg}(p)+4$. Such a vector is $\\mathbb{Z}^{k+2}-$representable if and only if $p$ admits an integer zero. In particular, we prove that for every $d\\geq13$ and every sufficiently large fixed truncation order $n$, the $n-$truncated $\\mathbb{Z}^d-$moment problem with rational data is complete for the recursively enumerable sets under computable many-one reductions, even with the outputs restricted to such boundary data. In every dimension $d$ and at every positive truncation order $n$, we give an algorithm in the exact real arithmetic model that decides $\\mathbb{Z}^d$-representability for arbitrary real data except at the non-representable boundary points of the closed $n-$truncated $\\mathbb{Z}^d-$moment cone, where it does not terminate.",
-      "title": "$Σ^0_1-$Completeness of the Truncated $\\mathbb{Z}^d-$Moment Problem",
-      "url": "https://arxiv.org/abs/2612.27057",
+      "published": "2026-12-17T18:34:07Z",
+      "summary": "We prove that every accessible category is co-well-powered if and only if there is a proper class of almost strongly compact cardinals. The implication from the large-cardinal hypothesis was established in earlier work. For the converse, when the almost strongly compact cardinals are bounded, we use stationary partitions to construct an accessible category with an initial object admitting epimorphisms to structures of arbitrarily large cardinality.",
+      "title": "The large cardinal strength of co-well-poweredness in accessible categories",
+      "url": "https://arxiv.org/abs/2612.29340",
       "version": 1
     },
     {
-      "arxiv_id": "2612.27034",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-16T17:40:28Z",
-      "summary": "We establish an additive energy estimate for squares in arithmetic progressions. As an immediate consequence, every arithmetic progression of length $N$ contains at most $O_ε(N^{\\frac{1}{2}+ε})$ squares. This gives a direct proof (without any $abc$ input) of Rudin's conjecture up to $N^ε$-losses.",
-      "title": "A note on additive energy for squares in arithmetic progressions",
-      "url": "https://arxiv.org/abs/2612.27034",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.27021",
+      "arxiv_id": "2612.29269",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-16T17:34:02Z",
-      "summary": "We prove, in ZFC, that every infinite compact group has a subgroup which is not Haar measurable, thereby solving the Haar measure problem. By a theorem of Hernández, Hofmann and Morris, it suffices to prove this for infinite metrizable profinite groups, and for these we establish considerably more: every such group has $2^{2^{\\aleph_0}}$ subgroups of index $2^{\\aleph_0}$ which are dense, have Haar outer measure one and Haar inner measure zero, and fail to have the Baire property.",
-      "title": "A solution to the Haar measure problem",
-      "url": "https://arxiv.org/abs/2612.27021",
+      "published": "2026-12-17T17:57:58Z",
+      "summary": "Buchholz introduced in 1987 a generalization of the Kirby-Paris hydra mathematical game. He proved that in his hydra game, the battle will always terminate if Hercules always chops off the rightmost head. In 1988, Okada gave a short alternative proof of termination, which relies on the well-ordering of Takeuti's ordinal diagrams. Okada's argument applies to any sequence of head choices by Hercules, but it assumes a more restrictive replication rule than the one given by Buchholz. In this paper we present a simple, self-contained, ordinal-free proof of termination of the Buchholz hydra battle, for Buchholz's original rule and with no rightmost-head restriction. We also show that termination under Okada's rule implies termination under the Buchholz rule, so Okada's ordinal-diagram-based proof can be easily completed.",
+      "title": "A simple and full proof of termination of Buchholz hydras",
+      "url": "https://arxiv.org/abs/2612.29269",
       "version": 1
     },
     {
-      "arxiv_id": "2612.27020",
-      "categories": [
-        "math.LO",
-        "math.RA"
-      ],
-      "published": "2026-12-16T17:33:15Z",
-      "summary": "We prove Maddux's conjecture (1994) that every finite integral relation algebra with a flexible atom has a representation on a finite set. If the algebra has $n$ diversity atoms, we explicitly construct a square representation on a set of size $\\mathcal O(n^{14})$. The proof is elementary and self-contained apart from standard facts about groups and relation algebras. We adapt a construction of finite $k$-existentially complete triangle-free graphs found by GPT-6.2 Sol and simplified by Carter (arXiv:2611.38718). ChatGPT 6.3 Astra found an initial proof, which the author subsequently revised. ChatGPT formalised the revised version of the proof in Lean 4; the code is available as an ancillary file on arXiv.",
-      "title": "A Proof of the Flexible Atom Conjecture",
-      "url": "https://arxiv.org/abs/2612.27020",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.27017",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-16T17:31:20Z",
-      "summary": "Steinberg developed a method for computing the determinants of finite commutative semigroups, based on a decomposition of the semigroup algebra into contracted monoid algebras. In this paper, we extend Steinberg's method for computing the determinants of the individual components to a class of noncommutative finite semigroups with central idempotents. Under three structural conditions on the monoids arising from the decomposition, we construct a character basis that enables us to realize each contracted monoid algebra as a twisted contracted semigroup algebra. By investigating the structure of the socle and computing the determinant of the change-of-basis matrix, we obtain an explicit factorization of the semigroup determinant into powers of linear polynomials whenever the determinant is not identically zero. We also investigate whether these three conditions are necessary for the corresponding contracted monoid algebras to be Frobenius. We show that the first two conditions are not necessary, while the necessity of the third remains an open question, for which we obtain partial answers.",
-      "title": "The Determinant of a Class of Finite Semigroups with Central Idempotents",
-      "url": "https://arxiv.org/abs/2612.27017",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.27003",
+      "arxiv_id": "2612.29167",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-16T17:22:55Z",
-      "summary": "Phase-field simulations of fatigue crack propagation must resolve many loading cycles, and their cost is the product of two factors: the number of solved cycles and the cost of solving each. Established acceleration strategies, such as cycle-jump schemes, act on the temporal factor. This work follows a spatial route: the higher-order isogeometric phase-field model of brittle fracture is extended to fatigue to reduce the computational effort through the mesh coarsening allowed by the higher regularity of the functional and by the wider support of the fourth-order models. On a single-edge-notched specimen, the second- and fourth-order models predict the same fatigue life. On a standard compact-tension specimen, whose pin holes are embedded in a single $C^1$-spline patch by the finite cell method, the model returns a Basquin response and a Paris law. There, the lives of the two orders are comparable. On both specimens, the per-cycle cost of the fourth-order AT1 model is more than an order of magnitude lower than that of the second-order one on uniform meshes. Such a spatial efficiency makes the cycle-by-cycle solution affordable up to a few $10^4$ load cycles on a single workstation. Combined with an adaptive cycle-jump scheme, which reproduces the cycle-by-cycle lives, the spatial and the temporal savings multiply.",
-      "title": "Higher-order isogeometric phase-field modeling of brittle fatigue fracture: a spatial acceleration complementary to cycle jumping",
-      "url": "https://arxiv.org/abs/2612.27003",
+      "published": "2026-12-17T17:11:40Z",
+      "summary": "We develop the Chebyshev method, a new option pricing technique for the Heston stochastic volatility model, and any other stochastic volatility model with exponentially decaying characteristic function. Its key property is that it guarantees uniformly bounded pricing errors across all strikes, including extremely in-the-money and out-of-the-money options. The method also delivers high accuracy with few evaluations of the Heston characteristic function. Additionally, we derive an alternative formula for the Heston characteristic function that is stable as the vol-vol parameter $σ\\to 0$, and which enables a more straightforward computation of the Black--Scholes control volatility. These results improve pricing performance of the Heston model, regardless of the numerical method used for evaluation.",
+      "title": "The Chebyshev method for stochastic volatility models",
+      "url": "https://arxiv.org/abs/2612.29167",
       "version": 1
     },
     {
-      "arxiv_id": "2612.26981",
+      "arxiv_id": "2612.29165",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-17T17:10:26Z",
+      "summary": "An arbitrary object map between lattice-theoretic contexts extends to an infomorphism exactly when the inverse image of each target column is a principal ideal with a closed source generator. Closure continuity, a residual inequality on closed target extents, and monotonicity after target closure are independent and jointly characterize this property. Taking the intent of each generator gives the unique normalized attribute companion. All companions arise by replacing each value independently by a source attribute with the same column. We give the dual criterion for a prescribed attribute map. For finite contexts, an algorithm constructs the normalized companion or exhibits a column that fails the test. On a five-element lattice, a nonmonotone map passes the test but violates the residual inequality at a nonclosed element. In another example the identity on objects has exactly four companions, none of which preserves binary joins. Each infomorphism induces an adjunction between concept lattices. Identifying parallel infomorphisms with the same induced map on closed extents gives a quotient category equivalent to the full subcategory of concept contexts. In the original category, the inclusion has neither adjoint. The subcategory is reflective among contexts with distinct columns and coreflective among those with distinct rows.",
+      "title": "Characterizations and Completion of Infomorphisms of Lattice-Theoretic Contexts",
+      "url": "https://arxiv.org/abs/2612.29165",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.29164",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-17T17:08:33Z",
+      "summary": "We classify the algebraically irreducible representations of the quantized coordinate algebra $\\mathcal{O}(SL_q(2,k))$ for an algebraically closed field $k$ and a deformation parameter $q\\in k^\\times$ that is not a root of unity. By identifying the quotients by non-maximal primitive ideals with generalized Weyl algebras over $k[z]$ of the type studied by Bavula and Bavula--van Oystaeyen, we classify their faithful simple modules, distinguishing between weight modules, on which $z$ acts diagonally, and torsion-free modules, on which $z$ has no eigenvectors. Over $\\mathbb{C}$, for $|q|\\neq 1$, we also classify the topologically irreducible representations by bounded operators on Banach spaces, up to bounded equivalence. Every such representation with a non-maximal primitive kernel arises as a Banach space completion of one of two canonical simple weight modules associated with that kernel. Representations with non-primitive prime kernels are described in terms of counterexamples to the bi-invariant subspace problem. To illustrate the relationship between the two notions of irreducibility, we exhibit two torsion-free simple modules with the same annihilator: one admits a topologically irreducible Hilbert space completion, whereas the other admits no Banach space completion on which the algebra acts by bounded operators.",
+      "title": "Irreducible representations of $\\mathcal{O}(SL_q(2,k))$",
+      "url": "https://arxiv.org/abs/2612.29164",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.29137",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-17T17:00:07Z",
+      "summary": "We construct the energy--volume split, a family of one-step methods for Hamiltonian systems with two or more degrees of freedom in which two momenta enter only through an additive term $\\tfrac12(p_1^2 + p_2^2)$. This class contains every Hamiltonian of the form $\\tfrac12\\lvert\\mathbf{p}\\rvert^2 + V(\\mathbf{q})$, in addition to certain non-separable systems. Writing this pair of momenta in polar form and replacing the radius by the energy gives a change of variables with unit Jacobian determinant in which the energy is a coordinate. The remaining dynamics split into parts that are each Hamiltonian in their own variables, and integrating each part with the symplectic Euler method preserves volume. Composition then gives consistent methods of arbitrarily high order that simultaneously conserve energy and preserve volume. The same methods may also be combined with rotations of the momenta, extending them to systems such as charged-particle motion in an electromagnetic field. We compare these methods with symplectic methods and discrete-gradient methods on the planar Kepler problem, the Hénon--Heiles system, and a problem from galactic dynamics with a logarithmic potential. Our methods are more accurate than the symplectic methods and comparable to or more accurate than the discrete-gradient methods. At second order, our method is the most accurate in every example, and the energy error of our methods stays at machine precision at every order, without drifting.",
+      "title": "Energy- and volume-preserving integrators for Hamiltonian systems",
+      "url": "https://arxiv.org/abs/2612.29137",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.29103",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-16T17:13:58Z",
-      "summary": "In this article, we study the Hausdorff dimensions of the level sets of continuous functions and the distribution of these dimensions. We show that for $α$-H{ö}lder continuous functions on $[0,1]^d$, restrictions on the Hausdorff dimension of the sets of levels whose corresponding level sets have a given dimension arise, which do not exist in the continuous setting. We prove the optimality of these bounds by constructing suitable self-affine-like functions. We then address two closely related prescription problems: the prescription of the levels et profile and that of the associated dimension spectrum. We show that the critical value $d-α$ separates two regimes. In the subcritical range, arbitrary continuous level-set profiles taking values in $[d -1, d-α]$ q can be prescribed, while in the supercritical range, we establish a prescription result compact sets $K$ of levels under some assumptions on the Assouad dimensions of sets involving $K$ and the dimensions to be prescribed. For continuous functions, arbitrary continuous profiles and spectra can be realized within the natural dimensional ranges. Finally, we point out consequences for the multifractal analysis of functions and stochastic processes.",
-      "title": "Prescription of Hausdorff dimension of level sets for H{ö}lder continuous functions",
-      "url": "https://arxiv.org/abs/2612.26981",
+      "published": "2026-12-17T16:40:57Z",
+      "summary": "We prove almost everywhere convergence for the Schrödinger equation on the standard torus $\\mathbb{T}^d$ at the critical Sobolev regularity $β=d/(d+2)$ in every dimension $d\\ge2$. For $2\\le q<2(d+2)/d$, we bound the $L^q_x$ norm of the time supremum of the sum of the absolute values of the dyadic evolutions by the $H^β$ norm of the initial datum. All frequency pieces are evaluated at a common time. The proof uses a discretized projection theorem to rule out clustering of large values at short scales. Multilinear Kakeya estimates locate the first possible scale of critical clustering. Near that scale we obtain a power saving for the deviation of the spatially averaged energy from its mean. A bilinear maximal estimate then allows us to sum the dyadic pieces and obtain a representative continuous in time at almost every spatial point.",
+      "title": "Endpoint pointwise convergence for the Schrödinger equation on standard tori",
+      "url": "https://arxiv.org/abs/2612.29103",
       "version": 1
     },
     {
-      "arxiv_id": "2612.26976",
+      "arxiv_id": "2612.29087",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-16T17:11:19Z",
-      "summary": "We first prove an analogue, for a broad class of vectorial schemes tackling the linear one-dimensional scalar transport equation, of the sufficiency direction of the Lax-Richtmyer theorem [Comm. Pure Appl. Math., 1956]: consistency and stability for a given $\\ell^p$ norm entail convergence. We cover both the case of smooth initial data and data of lower regularity. We give order conditions on the initialization that ensure the full convergence rate. These conditions account for the difference between the single initial datum of the Cauchy problem and the $q\\geq 2$ unknowns advanced by the numerical scheme. The analysis applies directly to the original vectorial iteration. Secondly, we focus on odd-order schemes as in Thom{é}e [J. Differ. Equ., 1965] and provide sufficient conditions for their stability for any $1\\leq p\\leq \\infty$. This is obtained by extending a result of Coulombel and Faye [C. R. Math., 2024] to vectorial schemes, providing, along the way, an accurate description of the long-time behavior of their Green functions. Numerous applications to lattice Boltzmann schemes and related numerical experiments are provided.",
-      "title": "A Lax convergence theorem and $\\ell^p$ stability for linear explicit vectorial schemes",
-      "url": "https://arxiv.org/abs/2612.26976",
+      "published": "2026-12-17T16:35:28Z",
+      "summary": "Solutions of the Helmholtz equation are well-approximated by superpositions of propagative plane waves. However, such approximations are notoriously numerically unstable. Previous works advocated instead the use of evanescent plane waves (defined using a complex-valued direction vector) to obtain numerically stable approximations, but the construction of effective discrete spaces is a difficult task. We design a new family of discrete spaces, spanned by propagative and evanescent plane waves, that are extremely simple to generate and use in numerical codes. When used in conjunction with standard Trefftz discontinuous Galerkin formulations and simple oversampling and elementwise regularization techniques, these spaces lead to approximations of general Helmholtz solutions that are very accurate, stable in computer arithmetic, and effective for large frequencies. We also show similar results for the conforming partition of unity method.",
+      "title": "Trefftz discontinuous Galerkin methods using evanescent plane waves",
+      "url": "https://arxiv.org/abs/2612.29087",
       "version": 1
     },
     {
-      "arxiv_id": "2612.26971",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-16T17:07:56Z",
-      "summary": "We give algorithms for computing global $\\operatorname{Ext}$ groups between bounded complexes of coherent sheaves on noncommutative projective schemes in the sense of Artin--Zhang. Under suitable finiteness assumptions, we establish explicit truncation bounds that reduce the computation of global $\\operatorname{Ext}$ groups to that of $\\operatorname{Ext}$ groups over the corresponding homogeneous coordinate rings. We apply the algorithms to compute sheaf cohomology and global $\\operatorname{Ext}$ groups over several noncommutative projective schemes.",
-      "title": "Computing global $\\operatorname{Ext}$ groups over noncommutative projective schemes",
-      "url": "https://arxiv.org/abs/2612.26971",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.26937",
+      "arxiv_id": "2612.29077",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-16T16:48:00Z",
-      "summary": "For every integer $d\\ge5$, we prove that the discrete spherical maximal operator on $\\Z^d$, with the supremum taken over all positive integral squared radii, is of weak type $(p_d,p_d)$ at $p_d=d/(d-2)$. This extends Ionescu's endpoint estimate for characteristic functions to all $f\\in\\ell^{p_d}(\\Z^d)$ and completes the classification of diagonal $\\ell^u$ bounds begun by Magyar, Stein and Wainger.",
-      "title": "Endpoint weak-type bounds for the discrete spherical maximal function",
-      "url": "https://arxiv.org/abs/2612.26937",
+      "published": "2026-12-17T16:28:23Z",
+      "summary": "We establish the equivalence of the Hessenberg and CMV formulations of Bochner's problem on the unit circle for normalized quasi-definite Hermitian Laurent functionals at arbitrary finite order. For degree-dependent coefficients, we obtain an explicit order-preserving bijection between the corresponding admissible differential operators. In the fixed-coefficient case, both formulations characterize the Lebesgue functional, and the common differential eigenoperators are precisely the nonconstant polynomials in the Euler operator, thereby recovering and extending the nonexistence theorem of Gr{ü}nbaum and Vel{á}zquez. We further construct three third-order families with common leading coefficient $z(1-z)(z-c)$, $|c|=1$. The first two arise from point-mass modifications of the circular hypergeometric and Lebesgue measures and admit terminating ${}_3F_2$ representations. The third, corresponding to $c=-1$, is obtained through a quadratic pullback of the circular hypergeometric measure. By equivalence, these families admit corresponding CMV realizations with the same leading coefficient. The degree-dependent Bochner problem on the unit circle thus admits non trivial families of odd minimal order in the degree-preserving class, whereas a common differential eigenoperator for a quasi-definite orthogonal polynomial system on the real line must have even order.",
+      "title": "Higher-Order Bochner Problems on the Unit Circle: Hessenberg--CMV Equivalence and Third-Order Families",
+      "url": "https://arxiv.org/abs/2612.29077",
       "version": 1
     },
     {
-      "arxiv_id": "2612.26932",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-16T16:45:15Z",
-      "summary": "We develop polynomial optimization formulations, in Plücker coordinates, of some problems related to locally positive semidefinite (psd) matrices and the conjecture by Goreinov, Tyrtyshnikov, and Zamarashkin (GTZ) in matrix approximation \\cite{goreinov1997theory}. Our formulations are suitable for certified computational methods. We partially resolve two conjectures posed in \\cite{acevedo2026nonconvexity} and settle the GTZ conjecture for all $n\\leq 7$. We describe interesting connections between spectra of locally psd matrices and real equiangular tight frames and inertia of graphs in spectral graph theory. We also disprove a conjecture of \\cite{blekherman2022hyperbolic} on realizability of spectra of locally psd matrices via diagonal rescalings.",
-      "title": "Eigenvalues of locally positive semidefinite matrices: Frames, Grassmannians, Graphs, and the GTZ Conjecture",
-      "url": "https://arxiv.org/abs/2612.26932",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.26860",
+      "arxiv_id": "2612.29053",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-16T16:02:56Z",
-      "summary": "We study the approximation of functions on the $d$-dimensional unit sphere $\\mathbb S^d$ by neural networks of fixed depth and hidden width at most $N$, with all parameters bounded in magnitude by $T\\ge 1$. For $0<β\\le1$, the unit geodesic $β$-Hölder class consists of functions bounded in absolute value by one whose values differ by at most $r^β$ over geodesic distance $r$. For a family of perturbed dyadic--triangular activations, we prove that, at a suitable fixed depth and for any width $N$, the optimal worst-case uniform error on this class is of order $B^{-β/d}$, where $B=N^2\\ln(eNT)$. For each target and each such pair $(N,T)$, a single choice of parameters yields the same approximant throughout the activation family. This approximant also achieves the optimal error order for geodesic increments at every scale. For functions constant on each latitude about a prescribed axis, the sharp order improves to $B^{-β}$. The axial width and depth thresholds are absolute, and both comparison constants are independent of $d$ at fixed depth. If the oscillation on every latitude is at most $2η$, $0\\leη\\le1$, the sharp order for unrestricted outputs is $\\max\\{B^{-β},\\min\\{η,B^{-β/d}\\}\\}$ whenever both constructions are available.",
-      "title": "Sharp Neural Network Approximation on Spheres: Axial Symmetry, Width, and Parameter Bounds",
-      "url": "https://arxiv.org/abs/2612.26860",
+      "published": "2026-12-17T16:17:15Z",
+      "summary": "Standard low-distortion surface parameterization solvers such as SLIM and Composite Majorization rely on CPU sparse direct factorizations, whose fill-in scales superlinearly with mesh resolution (O(N^1.5-N^2)). Matrix-free GPU alternatives---including diagonal Newton steps, L-BFGS, and 1-hop graph neural optimizers---execute in O(N) time per iteration, but converge slowly on curved surfaces because Tutte-collapsed triangles create severe local stiffness jumps (~10^16) while 1-hop stencils diffuse low-frequency error slowly across large mesh diameters. We study a matrix-free multilevel framework built around two complementary components: (1) a seam-triangle diagonal Galerkin BPX preconditioner, and (2) NePO (Neural Parameterization Optimizer), an unsupervised learned multigrid optimizer trained solely on small synthetic grids (14x14 to 38x38, <= 2.7K faces). Under piecewise-constant cluster prolongation, translation invariance of finite-element gradients cancels every interior triangle, so the exact 2x2 block diagonal of P^T H_FEM P across all hierarchy levels reduces to O(F) scatter additions over seam triangles alone, reusing fine-level SVDs with zero sparse matrices and zero interior cluster shear. Paired with median-scale H^{-1/2} whitening, radial asinh compression, SO(2)-equivariant V-cycle blocks, per-vertex inversion truncation (Local-LIT), and directional boundary truncation (Planar-DAT), a 113.7K-parameter model trained in 823 s generalizes zero-shot across unseen real meshes, ARAP distortion, and foldover untangling. Project page and interactive demo: https://zlyfunction.github.io/nepo/ . Code: https://github.com/zlyfunction/nepo . Developed in collaboration with Google Gemini.",
+      "title": "NePO: Matrix-Free Multilevel Preconditioning and Learned Optimization for Injective Surface Parameterization",
+      "url": "https://arxiv.org/abs/2612.29053",
       "version": 1
     },
     {
-      "arxiv_id": "2612.26832",
+      "arxiv_id": "2612.29016",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-16T15:48:55Z",
-      "summary": "We give a short proof of the fact that monadically dependent graph classes have almost linear neighborhood complexity, reproving the result of Dreier, Mählmann, McCarty, Pilipczuk, and Toruńczyk (SODA 2027). Our proof uses the property of uniform definability of types over finite sets (UDTFS) from model theory.",
-      "title": "Almost linear neighborhood complexity in monadically dependent classes, via UDTFS",
-      "url": "https://arxiv.org/abs/2612.26832",
+      "published": "2026-12-17T16:01:44Z",
+      "summary": "This paper adapts Ghilardi's (2000) method of projective formulas to study unification and admissibility in the modal logics $\\mathsf{K}_n:=\\mathsf{K}+\\square^n\\bot$ (the logics of irreflexive trees of height at most $n$). Central to our approach is a semantic characterization of $\\mathsf{K}_n$-projective formulas, which provides a uniform framework for studying unification and admissibility in these generally non-transitive logics. We give a simpler and conceptually more transparent proof that $\\mathsf{K}_n$ has finitary unification type for every $n\\geq 2$, a result previously established by Balbiani et al. (2023), and show that finite projective approximations can be effectively constructed. Building on these results, we adapt Jeřábek's (2005) approach to obtain explicit bases of generalized $\\mathsf{K}_n$-admissible rules and show that $\\mathsf{K}_n$ is the only quasi-normal modal logic admitting all such rules. We also determine the exact computational complexity of the problems under consideration. For every fixed $n\\geq 2$, satisfiability and unification in $\\mathsf{K}_n$ are $\\mathrm{NP}$-complete, while deciding $\\mathsf{K}_n$-projectivity is $Π^p_2$-complete. Ordinary and generalized $\\mathsf{K}_n$-admissibility are both $\\mathrm{coNEXP}$-complete for $n\\geq 3$ and belong to $\\mathrm{coNE}$, whereas for $n=2$ both problems are $Π^p_3$-complete by earlier results of Jeřábek (2007). Finally, we establish the $\\mathrm{NP}$-completeness of elementary unification for any consistent normal modal logic having only finitely many ground formulas up to provable equivalence, thereby answering a question of Balbiani et al. (2023) concerning the complexity of elementary unification in locally tabular modal logics.",
+      "title": "Unification and Admissible Rules in Modal Logics $\\mathsf{K}+\\square^n\\bot$",
+      "url": "https://arxiv.org/abs/2612.29016",
       "version": 1
     },
     {
-      "arxiv_id": "2612.26758",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-16T15:15:28Z",
-      "summary": "Independence relations, such as linear independence in vector spaces, orthogonality in Hilbert spaces, and algebraic independence in fields, have recently been studied categorically from different perspectives: one coming from model theory and one using the language of dagger categories. We establish a correspondence between the two in terms of a 2-equivalence. Given a category with a weakly stable independence relation, we construct a dagger category of co-relations, which are encoded by Galois types. The key ingredients, Galois types and weak stability, come from model theory. Conversely, given a dagger category, its wide subcategory of isometries carries a natural independence relation, which we call dagger independence. These constructions are 2-functorial. We establish a relative 2-adjunction between these 2-functors, which restricts to a 2-adjoint 2-equivalence between categories with a weakly stable independence relation in which every independent square is a pullback and dagger categories with joint codilations. This generalises (after dualising) the known equivalence between epi-regular independence categories and dilatory dagger categories.",
-      "title": "Connecting independence in model theory and dagger category theory",
-      "url": "https://arxiv.org/abs/2612.26758",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.26714",
+      "arxiv_id": "2612.29010",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-16T14:56:19Z",
-      "summary": "Hybrid virtual elements combine a displacement on the element boundary with divergence-free polynomial stresses. The work of such stresses on a strain linear in the deformation gradient reduces to edge integrals, so that linear elements need neither an interior displacement nor stabilisation. The Green-Lagrange strain is quadratic in the gradient, and the work of its quadratic part depends on the element interior. Virtual elements for large displacements have so far been corotational or have used projected gradients with a stabilisation or interior quadrature. This paper proposes a Green-Lagrange strain measure computed from the boundary of a polygonal element. The deformation gradient is split into its mean, affine part and remainder. The first two are computed from the edges through the enhanced virtual element spaces. Only the products of the remainder with itself and with the affine part are discarded. Therefore, the work of the measure on stress modes of any degree reduces exactly to edge integrals, without stabilisation. The measure is objective, exact for homogeneous deformations and third-order accurate. The generalised strains are quadratic in the nodal positions and the mixed energy is cubic, unlike in corotational formulations. On four- and five-vertex elements the measure gives the same element as the full Green-Lagrange strain of the projected gradient. Patch tests, an order test and benchmarks on quadrilateral, polygonal and cut-grid meshes are analysed, with a corotational Biot measure and classical finite elements for comparison. The measure is presented for plane stress and can be extended to three-dimensional and solid-shell elements.",
-      "title": "A boundary-based Green-Lagrange strain measure for geometrically nonlinear hybrid virtual elements on polygonal meshes",
-      "url": "https://arxiv.org/abs/2612.26714",
+      "published": "2026-12-17T16:00:08Z",
+      "summary": "We investigate the asymptotic behavior of strongly monotone polygonal (tamed) Euler schemes (pEuler), a class of explicit numerical methods for stochastic differential equations (SDEs) whose drift coefficients satisfy strong monotonicity and local Lipschitz conditions with polynomial growth. Unlike standard taming techniques, the pEuler scheme preserves the monotonicity structure of the drift while controlling its superlinear growth. We establish temporal-uniform moment bounds and prove strong convergence of the pEuler scheme to the solution of the underlying ergodic SDE uniformly over an infinite time horizon. The estimates yield order 1/2 under a sufficient initial-moment condition. Under additional regularity and moment assumptions, an improved rate is obtained. As a consequence, the numerical laws approximate the invariant measure of the SDE in the 2-Wasserstein distance. We then develop a multilevel Monte Carlo (MLMC) estimator, based on the pEuler scheme, for computing expectations with respect to the invariant measure. The construction employs level-dependent terminal times and a shifted fine-coarse coupling tailored to the infinite-horizon setting. We explain an obstruction to direct coupling and establish variance and complexity bounds for locally Lipschitz test functions with polynomial growth. Numerical experiments compare pEuler-based and tamed-adaptive Euler-based estimators for globally Lipschitz and polynomial-growth test functions.",
+      "title": "Strongly Monotone Polygonal Euler Schemes: Asymptotic and MLMC Analysis",
+      "url": "https://arxiv.org/abs/2612.29010",
       "version": 1
     },
     {
-      "arxiv_id": "2612.26622",
+      "arxiv_id": "2612.29007",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-17T15:59:10Z",
+      "summary": "Let $σ$ and $ω$ be finite positive Borel measures on the unit disc $\\mathbb{D}$. We prove that the Bergman integral operator $P_σ: L^2(σ) \\to L^2(ω)$ is bounded if and only if \\[ \\|P_σ\\mathbf{1}_S\\|_{L^2(ω)}^2 \\lesssim σ(S), \\qquad \\|P_ω\\mathbf{1}_S\\|_{L^2(σ)}^2 \\lesssim ω(S) \\] hold for all narrow Carleson boxes $S \\subset \\mathbb{D}$ with a uniform constant. Equivalently, $P_σ: L^2(σ) \\to L^2(ω)$ is bounded if and only if the two local testing inequalities hold on ordinary Carleson boxes together with the Berezin product condition, or with two punctured Berezin $B_2$-conditions.",
+      "title": "The Two-Weight Inequality for the Bergman Projection",
+      "url": "https://arxiv.org/abs/2612.29007",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.28953",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-16T14:13:40Z",
-      "summary": "We construct, in each characteristic, an algebraically closed division ring $D$ in which the centralizer of an element is not algebraically closed. This answers a question of Aryapoor. In each case we exhibit a maximal left ideal of $D[x,y]$ whose intersection with $D[x]$ is not maximal. These examples also give a negative answer to the open question of whether every algebraically closed division ring is an \\AS{} ring. In positive characteristic we also give examples in which the weak central Nullstellensatz holds in $n$ variables if and only if $n\\leq r$, for any prescribed positive integer $r$. In the characteristic zero example every maximal commutative subfield of $D$ is algebraically closed.",
-      "title": "Algebraically closed division rings and the central Nullstellensatz",
-      "url": "https://arxiv.org/abs/2612.26622",
+      "published": "2026-12-17T15:42:22Z",
+      "summary": "Over an algebraically closed field of characteristic zero, we study the $26$ families of double extension regular algebras of type $(14641)$ of Zhang and Zhang. Degree-zero derivations recover the two generating planes, except at two members where an additive group of automorphisms moves one of them. From this we get explicit generators for every graded automorphism group, including the members with an automorphism that exchanges the planes. We then classify the quasi-reflections of finite order. Twelve families have, apart from one parameter value, a cyclic group of order four whose fixed ring is Artin--Schelter regular; in the other fourteen no nontrivial finite group of graded automorphisms has this property. This answers question (b) of Zhang and Zhang. On the PI locus we compute the ozone group of every family. When the mixed relations interchange basis lines, the division ring of fractions is a crossed product of a quantum torus by a finite group, and the computation reduces to Galois descent. As applications we obtain the PI degree of $\\mathbb C$, decide which subgroups of the ozone group of $\\mathbb S$ have regular fixed rings, and show that no member of the list is a skew polynomial ring. We also give the Nakayama automorphisms and the Calabi--Yau members.",
+      "title": "Graded automorphisms, reflections and Nakayama automorphisms of double extension regular algebras of type $(14641)$",
+      "url": "https://arxiv.org/abs/2612.28953",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.28802",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-17T14:35:19Z",
+      "summary": "General point potentials supported at a given finite point are defined in terms of self-adjoint matching conditions on the solutions of the underlying operator across that point. In the Schrödinger setting, point interactions described formally in terms of $δ$ and $δ'$ distributions correspond to specific self-adjoint extensions of the second derivative operator. The purpose of this work is to relate these two descriptions and to discuss the interpretation of the classic $δ$ and $δ'$ interactions within the framework of Sturm-Liouville theory. We extend Kurasov's distributional approach to $δ$ and $δ'$ point interactions from Schrödinger to general Sturm-Liouville operators. In this setting, we establish the conditions under which distributional perturbations admit a self-adjoint realization and formulate an operator-theoretic definition of point interactions beyond the applicability of the distributional approach.",
+      "title": "On perturbing a Sturm-Liouville operator with a $δ$ and $δ'$ interaction",
+      "url": "https://arxiv.org/abs/2612.28802",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.28758",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-17T14:17:49Z",
+      "summary": "Let $\\mathscr H^2$ denote the Hilbert space of ordinary Dirichlet series with square-summable coefficients. We show that for a symbol $\\varphi$ in the Gordon-Hedenmalm class of characteristic zero, the square of the essential norm of its associated composition operator on $\\mathscr H^2$ is $$\\lVert\\mathscr C_\\varphi\\rVert_{\\mathrm e}^2=\\limsup_{\\operatorname{Re} w\\,\\downarrow\\,\\frac{1}{2}}\\frac{\\mathscr M(\\varphi,w)}{\\operatorname{Re} w-1/2},$$ where $\\mathscr M(\\varphi,\\,\\cdot\\,)$ denotes the mean counting function of $\\varphi$. As a corollary, we obtain also a sharp upper bound on the essential norm in terms of the value $\\operatorname{Re}\\varphi(+\\infty)$.",
+      "title": "A note on the essential norms of composition operators on the Hardy space of Dirichlet series",
+      "url": "https://arxiv.org/abs/2612.28758",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.28407",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-17T11:06:21Z",
+      "summary": "Skew differential Goppa codes extend classical Goppa codes to rings of Ore polynomials, and their positions are given by \\(P\\)--independent points, that is, by linear polynomials. We introduce a wider family of codes whose positional polynomials may have arbitrary degree, replacing \\(P\\)--independence by left \\(P\\)--independence, a condition on the degree of their least common left multiple. We characterize this notion, determine the maximal length that can be reached with irreducible quadratic positional polynomials over finite fields, and count the monic irreducible quadratic skew polynomials. The codes are decoded by solving a non-commutative key equation with the left extended Euclidean algorithm. We give a criterion that detects whether its output is the error locator, and a procedure that recovers the locator otherwise. Finally, we use quadratic skew Goppa codes to design a Niederreiter-type key encapsulation mechanism, we describe the choice of parameters and the key generation, and we propose parameters for the NIST security categories 1, 3 and 5 according to the cost of information set decoding. We report experiments with these parameters on the search of positional polynomials and on the frequency of decoding failures.",
+      "title": "A McEliece cryptosystem supported by non-linear skew polynomials",
+      "url": "https://arxiv.org/abs/2612.28407",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.28374",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-17T10:46:38Z",
+      "summary": "Let $R$ be a ring and $n$ a positive integer. Let $G$ be a subgroup of the general linear group $\\mathrm{GL}_n(R)$ of degree $n$ over $R.$ We investigate the structure of $G$ under the condition that its co-central rank is finite. Among results, we show that in case $R$ is a semiprimary ring, if $G$ is locally solvable of finite co-central, then $G$ is solvable. Also, if $G$ is locally generalized radical with finite co-central rank, then $G$ is solvable-by-finite. As an application, it is proved that $G$ is locally generalized radical of finite special rank if and only if $G$ is (poly-(locally cyclic))-by-finite. Besides, it is shown that every linear group over a $\\mathrm{PI}$-algebra of finite co-central rank is (locally solvable)-by-finite.",
+      "title": "Linear groups over rings with rank conditions",
+      "url": "https://arxiv.org/abs/2612.28374",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.28308",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-17T10:04:35Z",
+      "summary": "We give an elementary proof of Woodin's relative truth-table version of the Posner-Robinson theorem for the Turing jump. The same method yields one-sided analogues for the hyperjump and, under projective determinacy, for the Q_{2n+1}-jumps with n\\ge1.",
+      "title": "A recursion-theoretic proof of Woodin's relative truth-table jump theorem",
+      "url": "https://arxiv.org/abs/2612.28308",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.28259",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-17T09:32:35Z",
+      "summary": "We prove the Miller conjecture on first-order expansions of the real field. Let $\\mathcal{R}$ be an expansion of the real field that does not define $\\mathbb{Z}$ (equivalently: does not define every projective subset of every $\\mathbb{R}^n$). We show that the open core of $\\mathcal{R}$ satisfies the maximal generalization of o-minimality: every definable set is the union of an open set and a nowhere dense set. The proof goes through an infinitary cell decomposition for definable sets in the open core. It follows that topological and Assouad dimensions coincide on such sets, answering a question of Hieronymi and Miller.",
+      "title": "A proof of Miller's conjecture",
+      "url": "https://arxiv.org/abs/2612.28259",
       "version": 1
     }
   ],
