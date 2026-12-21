@@ -4,8 +4,8 @@ Automated research snapshot based on arXiv metadata.
 
 ## Research Coverage
 
-- Unique papers: **20**
-- Cross-category papers: **0**
+- Unique papers: **19**
+- Cross-category papers: **1**
 - Research categories: **4**
 
 ## Category Distribution
@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-17 | [The large cardinal strength of co-well-poweredness in accessible categories](https://arxiv.org/abs/2612.29340) | math.LO |
-| 2026-12-17 | [A simple and full proof of termination of Buchholz hydras](https://arxiv.org/abs/2612.29269) | math.LO |
-| 2026-12-17 | [The Chebyshev method for stochastic volatility models](https://arxiv.org/abs/2612.29167) | math.NA |
-| 2026-12-17 | [Characterizations and Completion of Infomorphisms of Lattice-Theoretic Contexts](https://arxiv.org/abs/2612.29165) | math.RA |
-| 2026-12-17 | [Irreducible representations of $\\mathcal{O}(SL_q(2,k))$](https://arxiv.org/abs/2612.29164) | math.RA |
-| 2026-12-17 | [Energy- and volume-preserving integrators for Hamiltonian systems](https://arxiv.org/abs/2612.29137) | math.NA |
-| 2026-12-17 | [Endpoint pointwise convergence for the Schrödinger equation on standard tori](https://arxiv.org/abs/2612.29103) | math.CA |
-| 2026-12-17 | [Trefftz discontinuous Galerkin methods using evanescent plane waves](https://arxiv.org/abs/2612.29087) | math.NA |
-| 2026-12-17 | [Higher-Order Bochner Problems on the Unit Circle: Hessenberg--CMV Equivalence and Third-Order Families](https://arxiv.org/abs/2612.29077) | math.CA |
-| 2026-12-17 | [NePO: Matrix-Free Multilevel Preconditioning and Learned Optimization for Injective Surface Parameterization](https://arxiv.org/abs/2612.29053) | math.NA |
+| 2026-12-18 | [Sharp Higher Dimensional Radial and Bourgain-type Projection Estimates](https://arxiv.org/abs/2612.31315) | math.CA |
+| 2026-12-18 | [Zone-wise Free-Form Deformation and Orthogonal Autoencoders for Local Reduced-Order Modelling of Multi-Zone Parametrised Geometries: A Kernel Ridge Regression Comparison](https://arxiv.org/abs/2612.31296) | math.NA |
+| 2026-12-18 | [Dimension one is exceptional for the periodic Schrödinger maximal function](https://arxiv.org/abs/2612.31254) | math.CA |
+| 2026-12-18 | [A characterization of quantum logics admitting simultaneous extensions of states](https://arxiv.org/abs/2612.31200) | math.LO |
+| 2026-12-18 | [Parabolic reverse median inequalities, Muckenhoupt classes and BMO](https://arxiv.org/abs/2612.31194) | math.CA |
+| 2026-12-18 | [Superpolynomially many nonisotopic semifields of odd characteristic](https://arxiv.org/abs/2612.31060) | math.RA |
+| 2026-12-18 | [The descriptive set theory of C*-algebraic functors and the Kasparov product](https://arxiv.org/abs/2612.31007) | math.LO |
+| 2026-12-18 | [Reduced order models for hydroelasticity problems on very large floating structures](https://arxiv.org/abs/2612.30977) | math.NA |
+| 2026-12-18 | [The linear sampling method for random sources in elasticity](https://arxiv.org/abs/2612.30960) | math.NA |
+| 2026-12-18 | [Computing the Action of Matrix Functions](https://arxiv.org/abs/2612.30958) | math.NA |
 
 ## Methodology
 
