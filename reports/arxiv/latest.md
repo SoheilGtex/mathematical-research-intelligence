@@ -4,8 +4,8 @@ Automated research snapshot based on arXiv metadata.
 
 ## Research Coverage
 
-- Unique papers: **19**
-- Cross-category papers: **1**
+- Unique papers: **20**
+- Cross-category papers: **0**
 - Research categories: **4**
 
 ## Category Distribution
@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-18 | [Sharp Higher Dimensional Radial and Bourgain-type Projection Estimates](https://arxiv.org/abs/2612.31315) | math.CA |
-| 2026-12-18 | [Zone-wise Free-Form Deformation and Orthogonal Autoencoders for Local Reduced-Order Modelling of Multi-Zone Parametrised Geometries: A Kernel Ridge Regression Comparison](https://arxiv.org/abs/2612.31296) | math.NA |
-| 2026-12-18 | [Dimension one is exceptional for the periodic Schrödinger maximal function](https://arxiv.org/abs/2612.31254) | math.CA |
-| 2026-12-18 | [A characterization of quantum logics admitting simultaneous extensions of states](https://arxiv.org/abs/2612.31200) | math.LO |
-| 2026-12-18 | [Parabolic reverse median inequalities, Muckenhoupt classes and BMO](https://arxiv.org/abs/2612.31194) | math.CA |
-| 2026-12-18 | [Superpolynomially many nonisotopic semifields of odd characteristic](https://arxiv.org/abs/2612.31060) | math.RA |
-| 2026-12-18 | [The descriptive set theory of C*-algebraic functors and the Kasparov product](https://arxiv.org/abs/2612.31007) | math.LO |
-| 2026-12-18 | [Reduced order models for hydroelasticity problems on very large floating structures](https://arxiv.org/abs/2612.30977) | math.NA |
-| 2026-12-18 | [The linear sampling method for random sources in elasticity](https://arxiv.org/abs/2612.30960) | math.NA |
-| 2026-12-18 | [Computing the Action of Matrix Functions](https://arxiv.org/abs/2612.30958) | math.NA |
+| 2026-12-21 | [Compressed coupled-cluster representation for antisymmetric functions](https://arxiv.org/abs/2612.35506) | math.NA |
+| 2026-12-21 | [Finite-domain constraint satisfaction in linear Datalog](https://arxiv.org/abs/2612.35452) | math.RA |
+| 2026-12-21 | [The Bellman function of the Beurling-Ahlfors transform](https://arxiv.org/abs/2612.35448) | math.CA |
+| 2026-12-21 | [On the norm of the vector Riesz transform](https://arxiv.org/abs/2612.35445) | math.CA |
+| 2026-12-21 | [A simple proof of the fractal uncertainty principle over $\\mathbb{R}^d$](https://arxiv.org/abs/2612.35433) | math.CA |
+| 2026-12-21 | [Lyndon interpolation and amalgamation properties](https://arxiv.org/abs/2612.35424) | math.LO |
+| 2026-12-21 | [The existence of Michael spaces is independent of ZFC](https://arxiv.org/abs/2612.35402) | math.LO |
+| 2026-12-21 | [Sampling and Counting Equilibria of Nonlinear Dynamical Systems with a Jacobian-Corrected Residual Ensemble](https://arxiv.org/abs/2612.35382) | math.NA |
+| 2026-12-21 | [Total action integral, Landen isogeny and the Widom corner for a family of elliptic Painlevé VI solutions](https://arxiv.org/abs/2612.35359) | math.CA |
+| 2026-12-21 | [The Facet Decomposition: Exponentially Many Terms, Containing CP at Equal Factor Storage](https://arxiv.org/abs/2612.35357) | math.NA |
 
 ## Methodology
 

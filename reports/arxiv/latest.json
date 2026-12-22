@@ -1,213 +1,223 @@
 {
   "papers": [
     {
-      "arxiv_id": "2612.31315",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-18T18:41:35Z",
-      "summary": "In 2022, Orponen, Shmerkin, and Wang utilized an $ε$-improvement on Furstenberg set estimates to obtain radial projection estimates in $\\mathbb{R}^n$. With the resolution of the Furstenberg set problem in $\\mathbb{R}^2$ due to Orponen--Shmerkin and Ren--Wang, we obtain the following. Given $X,Y\\subset \\mathbb{R}^n$ are Borel sets such that $X$ is not contained in an $m$-plane with $\\dim X>m-1$, \\[ \\sup_{x\\in X} \\dim (π_x(Y)) \\geq \\min\\left\\{\\dim Y, \\frac{ \\dim X + \\dim Y}{2}, m\\right\\}. \\] Moreover, given $K\\subset \\mathbb{R}^n$ Borel and $Λ\\subset \\mathbb{S}^{n-1}$ Borel such that $Λ$ is contained in an $(m+1)$-dimensional subspace and supports Frostman measures which are quantitatively nonconcentrated near $m$-dimensional subspaces, we prove \\[ \\sup_{θ\\in Λ} \\dim P_θ(K) \\geq \\min\\left\\{\\dim K, \\min_{0\\leq k \\leq m} \\frac{(m-k)\\dim K + \\max\\{\\dim Λ,k\\}}{m+1-k}, m\\right\\} \\] where $P_θ$ is orthogonal projection onto the $(n-1)$-dimensional subspace $θ^\\perp.$ Such estimates were considered by Bourgain for projections onto lines, and by He for projections onto higher codimensional subspaces; our results are a sharp version of He's result for projections onto codimension 1 subspaces. Iterating this estimate, we also obtain lower bounds for projections onto subspaces of higher codimension spanned by directions in $Λ$, with an explicit exponent; the key additional input is a radial projection estimate on the sphere.",
-      "title": "Sharp Higher Dimensional Radial and Bourgain-type Projection Estimates",
-      "url": "https://arxiv.org/abs/2612.31315",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.31296",
+      "arxiv_id": "2612.35506",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-18T18:32:35Z",
-      "summary": "Reduced order models (ROMs) for parametrised PDEs typically employ a single global map from a low-dimensional latent space to the high-fidelity solution. For systems with multiple well-separated geometric subdomains, a global basis may not capture zone-specific variability, which can force larger latent dimensions to represent weakly coupled regions. We propose a zone-decomposed generative reduction framework for meshes which are split into zones. Each zone is deformed independently using its own FFD map and an exact volume-preserving correction. We then compress the zone geometries using a dedicated symmetric orthogonal autoencoder (with a slightly modified Eckart-Young-Schmidt initialisation) to yield local, low-dimensional latent variables per zone. We run full-order simulations on sampled zone-wise geometries to obtain the quantities of interest (QoIs), then use Kernel Ridge Regression (KRR) to learn the map from the local coordinates to the QoI. Although the individual elements are largely established, the real innovation lies in how they're combined. Compared with a global baseline that uses a single regressor on concatenated zone coordinates, our local representation yields a KRR QoI surrogate with lower leave-one-out error. This demonstrates that zone-level deformation and reduction can indeed improve the non-intrusive ROMs for multi-component parametrised geometries.",
-      "title": "Zone-wise Free-Form Deformation and Orthogonal Autoencoders for Local Reduced-Order Modelling of Multi-Zone Parametrised Geometries: A Kernel Ridge Regression Comparison",
-      "url": "https://arxiv.org/abs/2612.31296",
+      "published": "2026-12-21T18:58:01Z",
+      "summary": "Constructing compact representations of high-dimensional functions is a central problem in applied mathematics. We study the approximation of antisymmetric functions arising in quantum many-body problems using the coupled-cluster exponential ansatz. Truncating this parametrization defines a nonlinear approximation class, within which cluster analysis selects parameters by interpolating low-order coefficients. We instead formulate parameter selection as a weighted nonlinear least-squares problem that incorporates higher-order coefficient information. Randomized sampling and low-rank tensor factorization reduce the number of residuals and the dimension of the parameter space for large systems, respectively. Numerical experiments demonstrate reductions in the weighted coefficient error relative to interpolation and quantify the dependence of the approximation accuracy on the sampling ratio and tensor rank. We further illustrate the method through repeated projection onto the compressed approximation class during imaginary-time evolution.",
+      "title": "Compressed coupled-cluster representation for antisymmetric functions",
+      "url": "https://arxiv.org/abs/2612.35506",
       "version": 1
     },
     {
-      "arxiv_id": "2612.31254",
+      "arxiv_id": "2612.35452",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-21T18:44:54Z",
+      "summary": "We show that a finite relational structure of finite signature has bounded pathwidth duality if its core has a Kearnes-Kiss chain of polymorphisms. This proves the algebraic conjecture on linear Datalog suggested by Larose and Tesson. Equivalently, a linear Datalog program solves the constraint satisfaction problem of the structure precisely when the structure pp-constructs neither Horn-3SAT nor a structure for ternary linear equations over a prime field. In the conservative case we give a criterion on two-element subsets and a direct proof of its sufficiency.",
+      "title": "Finite-domain constraint satisfaction in linear Datalog",
+      "url": "https://arxiv.org/abs/2612.35452",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.35448",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-18T18:12:40Z",
-      "summary": "We identify a striking phenomenon in the hierarchy of periodic Schrödinger operators. It has been recently proved that for $d\\ge2$ the exponent $d/(d+2)$ in the periodic Schrödinger maximal estimate is sharp throughout the range $1\\le p\\le 2(d+2)/d$. We prove that in dimension one the corresponding exponent $1/3$ can be improved as soon as $p<6$. The argument refines our earlier method that relies on graph theory and elementary number theory. In particular, we flesh out the suggestion we made there to pass from pairs to triples of vertices when counting joint neighbors. We have obtained a few further improvements on the $L^4$ exponent $5/16$ along the same lines. For the sake of clarity we give here a simple argument that breaks the $1/3$ barrier.",
-      "title": "Dimension one is exceptional for the periodic Schrödinger maximal function",
-      "url": "https://arxiv.org/abs/2612.31254",
+      "published": "2026-12-21T18:44:08Z",
+      "summary": "We determine the sharp integral inequality obtained by adding independent complex constants to a function and its Beurling-Ahlfors transform on the torus. Remarkably, for every $1<p<\\infty$, the resulting Bellman function coincides with the one obtained by Burkholder for differentially subordinate martingales with the same initial values. The main step is to show, using a recent theorem of Agazzi and collaborators, that the least rank-one concave majorant of the Beurling integrand is quasiconcave.",
+      "title": "The Bellman function of the Beurling-Ahlfors transform",
+      "url": "https://arxiv.org/abs/2612.35448",
       "version": 1
     },
     {
-      "arxiv_id": "2612.31200",
+      "arxiv_id": "2612.35445",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-21T18:43:22Z",
+      "summary": "For every $n\\ge2$ and $1<p<\\infty$, $p\\ne2$, we show that the $L^p$ norm of the vector Riesz transform on $\\mathbb{R}^n$ strictly exceeds $\\cot(π/(2p^\\ast))$, where $p^\\ast=\\max\\{p,p/(p-1)\\}$.",
+      "title": "On the norm of the vector Riesz transform",
+      "url": "https://arxiv.org/abs/2612.35445",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.35433",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-21T18:34:16Z",
+      "summary": "We give an elementary proof of Cohen's fractal uncertainty principle in higher dimensions.",
+      "title": "A simple proof of the fractal uncertainty principle over $\\mathbb{R}^d$",
+      "url": "https://arxiv.org/abs/2612.35433",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.35424",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-18T17:35:12Z",
-      "summary": "Let $L$ be a quantum logic (an orthomodular poset), let $A$ and $B$ be Boolean subalgebras of $L$, and let $s_1$ and $s_2$ be states on $A$ and $B$, respectively. A state $s$ on $L$ extending both $s_1$ and $s_2$ can only exist if the pair $s_1,s_2$ is \\emph{well conditioned}, i.e.\\ $s_1(a)\\le s_2(b)$ whenever $a\\in A$, $b\\in B$ and $a\\le b$. We prove that every well-conditioned pair of states admits a simultaneous extension over $L$ if and only if $L$ is \\emph{$0$--$1$ distinguishing}, that is, for any $u,v\\in L$ with $u\\not\\le v$ there is a state $s$ on $L$ with $s(u)=1$ and $s(v)=0$. This settles a conjecture from our earlier work, where the sufficiency was established only for logics with a rich supply of two-valued states (equivalently, for set-representable logics). The proof reduces the finite case to Gale's supply--demand theorem for bipartite graphs, in which Hall's condition turns out to be exactly the well-conditioning, and passes to the general case by compactness of the state space. As a by-product we obtain a new proof of the classical Boolean result on simultaneous extensions of finitely additive measures.",
-      "title": "A characterization of quantum logics admitting simultaneous extensions of states",
-      "url": "https://arxiv.org/abs/2612.31200",
+      "published": "2026-12-21T18:30:43Z",
+      "summary": "It is well known that a normal modal logic has the Craig interpolation property iff the variety of its algebras has the superamalgamation property. Maksimova asked whether the Lyndon interpolation property (LIP) admits a similar characterization. We solve this problem by characterizing LIP for normal modal logics in algebraic and frame-theoretic terms. We also show that the same conditions are sufficient for LIP in the class of all monotone logics. On the frame-theoretic side, our construction generalizes bisimulation products. In particular, we show that variable-free formulas and formulas of the form $α(p) \\to \\Diamond p$, where $α$ is positive, are preserved under minimal bisimulation products; consequently, every extension of the least monotone logic EM by such formulas has LIP.",
+      "title": "Lyndon interpolation and amalgamation properties",
+      "url": "https://arxiv.org/abs/2612.35424",
       "version": 1
     },
     {
-      "arxiv_id": "2612.31194",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-18T17:27:43Z",
-      "summary": "Given fixed $1\\leq q\\leq\\infty$, we find the precise condition such that a weight $w$ belongs in the parabolic Muckenhoupt $A_q$ class with time-lag in terms of a parabolic reverse median inequality of $w$. Moreover, we iterate the parabolic reverse median inequality to obtain a general reverse median -type estimate. These results are also new in the elliptic setting. As a corollary, the estimate is used to characterize the parabolic BMO and BLO function classes with time-lag via the parabolic reverse median inequality. We apply parabolic dyadic analysis, stopping time arguments and parabolic forward-in-time chaining in our proofs.",
-      "title": "Parabolic reverse median inequalities, Muckenhoupt classes and BMO",
-      "url": "https://arxiv.org/abs/2612.31194",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.31060",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-18T16:08:33Z",
-      "summary": "For a prime power $N$, let $s(N)$ be the number of isotopy classes of finite semifields of order $N$ or, equivalently, the number of isomorphism classes of semifield planes of order $N$. Kantor conjectured that $s(N)$ is not bounded above by any polynomial in $N$. For even $N$ this follows from a construction of Kantor and Williams. We prove the conjecture in every odd characteristic. For every odd prime power $q$ and every integer $r\\geq5$, we show that $s(N)>N^{r-4}$ for $N=q^{2^{r+1}}$. Using a tower of quadratic extensions, we construct $N^r$ distinct spread sets associated with semifields of order $N$ that are two-dimensional over their right nucleus. We show that fewer than $N^4$ of these spread sets belong to any given isotopy class.",
-      "title": "Superpolynomially many nonisotopic semifields of odd characteristic",
-      "url": "https://arxiv.org/abs/2612.31060",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.31007",
+      "arxiv_id": "2612.35402",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-18T15:47:56Z",
-      "summary": "We introduce a notion of a standard Borel parametrization of a category. We construct a standard Borel parametrization of the category of separable C*-algebras through the use of quotients of a universal C*-algebra. We prove that certain functors on the category of separable C*-algebras are Borel, including the maximal tensor product and the functor q introduced by Cuntz. Lastly, we construct a standard Borel parametrization of the Kasparov category, and in particular, prove that the Kasparov product is Borel in the quasihomomorphism picture. This provides a new proof that the class of separable C*-algebras satisfying the UCT is analytic.",
-      "title": "The descriptive set theory of C*-algebraic functors and the Kasparov product",
-      "url": "https://arxiv.org/abs/2612.31007",
+      "published": "2026-12-21T18:19:08Z",
+      "summary": "We prove that the existence of a Michael space is independent of $\\mathsf{ZFC}$, settling Michael's problem. Starting from $\\mathsf{CH}$, we construct a cardinal-preserving forcing extension in which $\\mathfrak{b}=\\mathfrak{d}=\\mathfrak{c}=\\aleph_2$ and the product of any Lindelöf space with the irrationals is Lindelöf. In particular, the irrationals are productively Lindelöf but not Menger. We use a countable support iteration of two proper forcings with the Laver property. From a putative counterexample we extract a sequence of reals and consider an initial segment in an intermediate model. The choice of forcing depends on whether one real in that model bounds each term of this initial segment on infinitely many prescribed finite intervals.",
+      "title": "The existence of Michael spaces is independent of ZFC",
+      "url": "https://arxiv.org/abs/2612.35402",
       "version": 1
     },
     {
-      "arxiv_id": "2612.30977",
+      "arxiv_id": "2612.35382",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-18T15:32:13Z",
-      "summary": "In this paper, we develop projection-based reduced-order models for the solution of parameterised hydroelasticity problems involving very large floating structures. These problems are modelled using a mixed-dimensional, monolithic formulation coupling a linear potential flow model for the fluid with a linear Poisson-Kirchhoff equation for the structure under the thin-plate assumption. Starting from a finite element discretisation, we construct a reduced basis approximation via proper orthogonal decomposition of a dictionary of solution snapshots. To keep online evaluations fast, we hyper-reduce the weak form using empirical interpolation, lowering the cost of assembling the reduced operators. The resulting approach is highly general, as it applies to both frequency- and time-domain problems and accommodates arbitrary geometries for both the fluid and the structure. Most importantly, the proposed methodology achieves the two principal objectives of reduced-order modelling: computational efficiency and solution accuracy. These claims are supported by numerical experiments on three benchmark problems, each considered in both the time and frequency domains: a beam with an elastic joint in a 2D fluid domain, a beam in a 2D fluid domain characterised by an irregular seabed, and a plate in a 3D fluid domain. In each case, the parameterisation affects both the fluid and the structure, through the frequency of the incoming waves and the structural material properties, respectively.",
-      "title": "Reduced order models for hydroelasticity problems on very large floating structures",
-      "url": "https://arxiv.org/abs/2612.30977",
+      "published": "2026-12-21T18:11:42Z",
+      "summary": "Nonlinear dynamical systems can have many stationary solutions, including unstable states that are difficult to recover by forward simulation or multistart root finding. We sample the integrand of a Kac--Rice counting identity for a fixed residual map under Gaussian displacement. The Jacobian determinant correction gives equal limiting mass to isolated regular equilibria, and the normalizing constant is a finite-noise expected root count up to a known factor. The sampler combines parallel tempering with Metropolis-adjusted kinetic Langevin updates that use a smooth surrogate force and the exact corrected energy at proposal endpoints. We obtain two-dimensional counts within 0.652\\% of quadrature and, in 20 dimensions, a 95\\% interval spanning 96.69--103.38\\% of the 3.49 billion certified roots. With 20 ensembles, the 40-dimensional intervals covered the certified count at every tested budget. In 80 dimensions the estimate approached the count slowly, and the intervals covered it from 300,000 sweeps. At matched CPU time in 10 dimensions, the surrogate gave lower count error than exact-force tempering and no larger error than post-reweighted tempering. Kuramoto networks illustrate estimates of topology-dependent multiplicity. Rare-class estimates stabilize more slowly than totals. The longest 20-dimensional periodic validation recorded no stable states, and the 12-species ecological estimate of the turnover-sensitive class was about 45\\% below the census point estimates at its original budget.",
+      "title": "Sampling and Counting Equilibria of Nonlinear Dynamical Systems with a Jacobian-Corrected Residual Ensemble",
+      "url": "https://arxiv.org/abs/2612.35382",
       "version": 1
     },
     {
-      "arxiv_id": "2612.30960",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-18T15:20:10Z",
-      "summary": "We present an extension of the linear sampling method for solving the inverse elastic scattering problem by a rigid obstacle from data generated by randomly distributed point forces. The forces are uncontrolled: their positions and polarizations are unknown, and only the displacement fields recorded at the receivers are available. We introduce a correlation tensor that can be computed from the recorded data alone, and prove a Helmholtz--Kirchhoff identity for cross-correlations with an explicit bias for an arbitrary distribution of source polarizations. The bias vanishes when compressional and shear waves are equipartitioned; systematic deviations from equipartition produce a bias of first order, while random polarization errors with zero mean produce a bias of second order only. We then justify the linear sampling method with the imaginary near-field operator, and demonstrate the robustness and accuracy of our approach with numerical experiments in two dimensions.",
-      "title": "The linear sampling method for random sources in elasticity",
-      "url": "https://arxiv.org/abs/2612.30960",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.30958",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-18T15:18:51Z",
-      "summary": "We provide a comprehensive survey of methods for computing the action of a matrix function times a vector, $f(A)\\mathbf{b}$. The survey spans decades of research and hundreds of publications. We provide an overview of key applications of $f(A)\\mathbf{b}$ and catalog the zoo of algorithms in terms of whether approximations are computed a priori or through Krylov subspace methods. We make a distinction between polynomial and rational Krylov methods and collect the various enhancements, pole choices, and error estimates available to both approaches. In particular, rational methods are clustered by optimization technique instead of function class. We treat bilinear forms $\\mathbf{c}^H\\!f(A)\\mathbf{b}$ and their deep connection to Gauss quadrature. We further informally expand the University of Manchester software catalog [N.~J. Higham and E.~Hopkins, \\textit{MIMS EPrint}, 2020.7 (2020), pp. 1--24] for matrix function methods and lay out future directions for the field.",
-      "title": "Computing the Action of Matrix Functions",
-      "url": "https://arxiv.org/abs/2612.30958",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.30925",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-18T15:04:50Z",
-      "summary": "For a complex symmetric tensor $S\\in Sym^3(C^n)$, the symmetric rank is the least number of cubes $a\\otimes a\\otimes a$ whose sum is $S$. The partially symmetric rank is the corresponding minimum for summands of the form $a\\otimes a\\otimes b$. For every $n\\ge1$, we prove that the two ranks coincide on a nonempty Zariski open subset of $Sym^3(C^n)$.",
-      "title": "Generic Equality of Symmetric and Partially Symmetric Ranks for Third-Order Complex Symmetric Tensors",
-      "url": "https://arxiv.org/abs/2612.30925",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.30878",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-18T14:42:11Z",
-      "summary": "Physics-Informed Neural Networks (PINNs) offer a mesh-free framework for solving partial differential equations but often face significant training difficulties when applied to high-frequency time-harmonic wave problems such as the Helmholtz equation. Domain-decomposition approaches, including Finite Basis PINNs (FBPINNs) and their multilevel extension (ML-FBPINNs), have recently been proposed to improve scalability by combining local neural approximations across overlapping subdomains. In this work, we introduce a new training strategy for ML-FBPINNs, referred to as RC-FBPINNs, in which the levels of the multilevel architecture are trained sequentially rather than simultaneously. Each level is interpreted as a residual correction that approximates the remaining PDE residual left by the previous levels. This formulation leads to a sequence of better-scaled optimization problems and improves training stability for oscillatory solutions. The approach is applied to the Helmholtz equation with perfectly matched layers (PMLs) to model wave propagation in unbounded domains. Combined with feature-enriched neural representations and natural gradient optimization, the proposed method enables accurate neural approximations of high-frequency wavefields. Numerical experiments on five Helmholtz test cases, including parametric problems with one and two moving sources and a heterogeneous medium, demonstrate improved convergence and robustness compared with standard ML-FBPINN training. In the parametric cases, the trained network also becomes cheaper than a finite difference solver of matched accuracy after a certain number of parametric simulations.",
-      "title": "Residual-Correction Training for Finite Basis Physics-Informed Neural Networks (RC-FBPINNs): Parametric Helmholtz Problems with Perfectly Matched Layers",
-      "url": "https://arxiv.org/abs/2612.30878",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.30875",
+      "arxiv_id": "2612.35359",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-18T14:40:25Z",
-      "summary": "For $Ω\\in H^1(S^{n-1})$ and for $Ω\\in L(logL)^{1/2}(S^{n-1})$, it is a question of interest whether the Marcinkiewicz integral operator $μ_Ω$ is weakly bounded on $L^1(R^n)$. In this paper, we give affirmative answers to both questions in the two-dimensional case $R^2$.",
-      "title": "Endpoint Estimates for Two-Dimensional Marcinkiewicz Integral Operators",
-      "url": "https://arxiv.org/abs/2612.30875",
+      "published": "2026-12-21T17:59:26Z",
+      "summary": "Fredholm determinants of truncated Wiener--Hopf operators with hyperbolic symbols form a two-parameter family of tau functions of Painlevé~VI. We show that their large-length connection data determine the finite part of the classical action along the entire Painlevé trajectory. The parameter variations of the action localize at the endpoints, up to a single potential integral, which we evaluate in closed form as a product of Gamma functions. On the full line, two members of the family are linked by a quadratic identity: the squared Fourier transform of one kernel is the dilate of the other. Truncation breaks this identity for operators but preserves it for determinants, provided the length is changed according to the degree-two Landen isogeny $τ(\\log\\cosh\\frac L2)=\\frac12τ(L)$; the remaining compression factor is the integral of an explicit, modular-covariant elliptic action density. As the symbol acquires a double zero, the trajectory collides with a half-period. In this double scaling limit, which we call the Widom corner, the dynamics becomes autonomous, yet the connection constants persist and fix the origin of the autonomous quadrature. The determinants converge to the gap probabilities of a renewal process.",
+      "title": "Total action integral, Landen isogeny and the Widom corner for a family of elliptic Painlevé VI solutions",
+      "url": "https://arxiv.org/abs/2612.35359",
       "version": 1
     },
     {
-      "arxiv_id": "2612.30855",
+      "arxiv_id": "2612.35357",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-21T17:58:50Z",
+      "summary": "The canonical polyadic (CP) decomposition grows its rank linearly with storage, since each rank-one term costs one column in every factor matrix. The Facet decomposition builds each factor matrix as the face-splitting product of $p$ smaller matrices, its facets, and weights every term independently with a $p$-way core. With $s$ stored columns per mode and facets of width $r$, the general form gives $R=r^{s/r}$ terms, an upper bound on the rank, that is largest at $r=3$. The ones-fixed form includes an implicit column of ones in every facet, increasing the count to $R=(r+1)^{s/r}$, now largest at $r=1$. Binary Facet (BF) is this form with $r=1$, which gives $R=2^s$ terms. Every Facet decomposition is a Hadamard polynomial in $s$ rank-one tensors. BF is storage-optimal, independently weights composition over every subset of stored terms, and contains every other width at the same factor storage. Truncating by degree gives a ladder of model families that each contain CP of rank $s$ at equivalent factor storage while controlling core storage. Experiments on ten real data tensors compare BF with CP, Tucker, tensor train, and the Hadamard-Hitchcock decomposition. Results show that BF sets part of the storage-quality frontier on nine of them (tensor train and Tucker lead on the tenth), with test losses up to 48% below the next best family. Further, the free core beats a rank-one core alternative at 170 of 212 matched points.",
+      "title": "The Facet Decomposition: Exponentially Many Terms, Containing CP at Equal Factor Storage",
+      "url": "https://arxiv.org/abs/2612.35357",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.35344",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-18T14:30:11Z",
-      "summary": "We investigate how the known characterisation of graphs of tree-width $\\leq \\aleph_0$ extends to larger infinite cardinals $τ$ that are regular. For these cases, we introduce explicit $τ$-obstructions and show, assuming GCH, that a graph has tree-width $\\leq τ$ exactly when it is $τ$-unobstructed, that is, when it contains none of these obstructions as minors. One implication, that every $τ$-unobstructed graph has tree-width $\\leq τ$, holds in ZFC, and the converse holds if and only if $τ^{\\aleph_0} = τ$.",
-      "title": "A duality theorem for infinite tree-width",
-      "url": "https://arxiv.org/abs/2612.30855",
+      "published": "2026-12-21T17:54:37Z",
+      "summary": "Choose $α$ uniformly among the ordinals below $β$ whose Gödel number is at most $x$. We prove pointwise limit laws for first-order and full monadic second-order sentences about $(α,<)$ as $x\\to\\infty$. The laws hold on every nonempty initial segment for the classical Gödel code up to $\\varepsilon_0$ and for a class of paired Veblen codes up to $Γ_0$. For $β\\geω^ω$ the limit depends only on the sentence, with error $O((\\log x)^{-1+ε})$ uniformly in $β$ for every $ε>0$. First-order sentences have limit zero or one in this range, settling the conjecture formulated by Weiermann and Woods for the classical code. At each infinite endpoint the monadic second-order limits are computable and fill $\\mathbb Q\\cap[0,1]$. For the sample size $H_β(x)$ we prove $H_β(x\\log x)\\sim H_β(x)$ uniformly in $β$. For the classical and canonical paired codes we determine the scale of a constant-factor change in $H_β$ for $β\\geω^ω$. The joint law of any fixed finite set of Cantor coefficients at powers $ω^i$, $i<ω$, is then asymptotic in total variation to a product of geometric laws. For the classical code we obtain asymptotic equivalents at every fixed finite tower. At $\\varepsilon_0$ and $Γ_0$ we derive asymptotic equivalents for the classical and canonical paired counts, respectively, from derivatives of functions that commute with exponentiation.",
+      "title": "Slow variation, logarithmic shells and logical limit laws for Gödel counting functions",
+      "url": "https://arxiv.org/abs/2612.35344",
       "version": 1
     },
     {
-      "arxiv_id": "2612.30836",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-18T14:17:42Z",
-      "summary": "I define uniform liftings of the functions and relations of a structure of any (finitary) signature to the set of filters and, respectively, the set of ultrafilters over its universe. Thus, general constructions of \\emph{filter} and \\emph{ultrafilter extensions} of structures are introduced. Substructures, morphisms, congruences and products are shown to be smoothly uplifted from the structures to their filter and ultrafilter extensions and the basic universal~algebraic results about them are proved. Then, the power structure of $\\mathcal{A}$ and the filter extension of $\\mathcal{A}$ are proved to satisfy the same identities and, as a consequence, the identities valid in the filter extension of $\\mathcal{A}$ are described in terms of those valid in $\\mathcal{A}$. Lastly, some logical aspects of the filter and ultrafilter extensions, in particular related to monadic second-order (MSO) sets interpretations of structures, are briefly discussed.",
-      "title": "Filter and Ultrafilter Extensions of Structures: Universal Algebraic and Logical Aspects",
-      "url": "https://arxiv.org/abs/2612.30836",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.30782",
+      "arxiv_id": "2612.35318",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-18T13:45:06Z",
-      "summary": "We present a short function-theoretic proof that there is an absolute constant $A$ such that \\[\\sup_{τ\\in \\mathbb{R}} \\int_τ^{τ+1} \\lvert f(1/2+it)\\rvert^p \\,dt \\leq A \\lim_{T\\to\\infty} \\frac{1}{2T} \\int_{-T}^T \\lvert f(it) \\rvert^p \\,dt\\] for every $2 \\leq p < \\infty$ and every Dirichlet polynomial $f(s) = \\sum_{n=1}^N a_n n^{-s}$. The proof uses standard techniques such as Cole--Gamelin-type pointwise estimates, a Hilbert-type inequality, and Poisson integrals on polydiscs. The new idea at the crux of the proof is a chain rule based on the identity $\\log n = \\sum_{k \\mid n} Λ(k)$ for the von Mangoldt function.",
-      "title": "On the local embedding problem for $\\mathscr{H}^p$",
-      "url": "https://arxiv.org/abs/2612.30782",
+      "published": "2026-12-21T17:42:43Z",
+      "summary": "We study the boundedness of the product fractional integral $I_{α,β}^{n,m}$ between mixed Lebesgue spaces on $\\mathbb R^n\\times\\mathbb R^m$. We treat both orders of integration and, in the plane, characterize boundedness for every orientation of the coordinate axes and determine the size of the operator norm as a function of the angle. A rotation through $π/4$ transforms the kernel $|t^2-u^2|^{α-1}$ into a constant multiple of a product kernel, yielding mixed-norm estimates for the (extended) hyperbolic Riesz potential $\\mathcal H_α$ on the whole plane. In higher dimensions, we consider the hyperbolic Riesz potential $\\widetilde I_α$, whose kernel is supported on the forward light cone in $\\mathbb R^n\\times\\mathbb R$, with $n\\geq2$. We characterize boundedness from $L_x^{p_1}L_y^{p_2}$ to $L_x^{q_1}L_y^{q_2}$, with the norm in the time variable $y$ taken before the norm in the spatial variable $x$, for $\\frac{n-1}2<α<\\frac{n+1}2$ when $n\\ge3$ and for $\\frac34\\leα<\\frac32$ when $n=2$. For the analytic continuation of the normalized kernel to $\\frac12\\leα<\\frac{n+1}2$ we prove bounds when $p_2\\le2\\le q_2$; these include estimates for the inhomogeneous wave equation in every dimension $n\\ge2$. The proof combines a partial Fourier transform in time with estimates for oscillatory convolutions in space and an interpolation argument.",
+      "title": "Mixed-Norm Estimates for Product Fractional Integrals and Hyperbolic Riesz Potentials",
+      "url": "https://arxiv.org/abs/2612.35318",
       "version": 1
     },
     {
-      "arxiv_id": "2612.30679",
+      "arxiv_id": "2612.35313",
       "categories": [
-        "math.LO",
-        "math.RA"
+        "math.NA"
       ],
-      "published": "2026-12-18T13:06:56Z",
-      "summary": "We extend Prestel and Schwartz's notion of a convexity relation on a totally ordered Abelian group and define convexity relations on a lattice-ordered Abelian group ($ \\ell $-group for short) $ G $ as binary predicates $ \\preccurlyeq $ on $ G^+ $ satisfying a finite set of axioms. Each convexity relation $ \\preccurlyeq $ on $ G $ yields a set of $ \\preccurlyeq $-ideals. The resulting $ \\preccurlyeq $-ideals are used to prove that convexity relations on $ G $ are in bijective correspondence with inductive nuclei on the frame of $ \\ell $-ideals of $ G $, as well as with spectral subspaces containing $ G $ of the spectral root system $ \\ell\\text{-Spec}(G) $. We introduce the patching condition on a convexity relation $ \\preccurlyeq $ as a first-order condition on $ \\preccurlyeq $ which provides an abstraction of Shen and Weispfenning's notion of an $ \\ell $-group of functions being closed under patching. The patching condition admits 18 equivalent characterizations which we relate with various parts of the literature, such as Rump's $ d $-projectability condition on $ \\ell $-groups and Tressl's diamond construction of $ z $-ideals in rings of continuous functions. We also prove that the category of $ \\ell $-groups with convexity relations and $ \\ell $-group morphisms preserving the convexity relations is complete and cocomplete by showing that a certain forgetful functor is topological.",
-      "title": "Convexity relations and the patching condition in lattice-ordered Abelian groups",
-      "url": "https://arxiv.org/abs/2612.30679",
+      "published": "2026-12-21T17:38:20Z",
+      "summary": "The generalized minimal residual method (GMRES) introduced in 1986 by Saad and Schultz is arguably the most popular iterative solver for linear systems with non-singular but otherwise generic matrices. Most implementations and analyses of the method understand the minimization of the residual norm in terms of the norm induced by the standard $\\ell_2$-inner product. In addition, the distinction of left-, right- and split-preconditioning has led to an unfortunate and confusing variety of GMRES implementations. This requires the mindful user to delve deep into documentations and source code to understand precisely which variant and stopping criterion is being applied. In this paper, we re-derive GMRES from first principles laid out by Saad and Schultz. We emphasize that the choice of preconditioner, and the choice of inner product-induced norm for residual minimization are two distinct ideas; a fact that is not reflected by the majority of available GMRES implementations. We refer to the method ensuing from these first principles as \"canonical\" GMRES. Our derivation provides a unified view and analysis of residual norm minimizing Krylov subspace methods and it untangles the variety of GMRES variants in the literature. It is guided by a separation of primal (solution-type) and dual (residual-type) vectors, a distinction necessary in infinite dimensions but undoubtedly helpful also for discretized, finite-dimensional linear systems. We provide a reference implementation of canonical GMRES in MATLAB/Octave and Python.",
+      "title": "A Unified View of Residual Norm Minimizing Krylov Subspace Methods",
+      "url": "https://arxiv.org/abs/2612.35313",
       "version": 1
     },
     {
-      "arxiv_id": "2612.30672",
+      "arxiv_id": "2612.35305",
       "categories": [
-        "math.RA"
+        "math.NA"
       ],
-      "published": "2026-12-18T13:02:55Z",
-      "summary": "We construct a family of unital associative algebras on spaces of cubical hypermatrices of arbitrary order, based on a new binary multiplication defined for hypermatrices of compatible dimensions. This multiplication extends ordinary matrix multiplication in order two and recovers the Segre outer product as a special case. We establish the associativity of the product and prove that reversal of the indices is the unique permutation compatible with multiplication, thereby obtaining a natural transpose operation. We then investigate the algebraic structure of the resulting cubical hypermatrix algebras. In particular, we prove that they are not simple whenever the order is at least three and the dimension is at least two. We also show that the diagonal, upper triangular, and lower triangular hypermatrices form unital subalgebras, and construct injective algebra homomorphisms relating algebras of different dimensions and consecutive orders. As an application of this framework, we introduce associative incidence algebras of arbitrary order associated with locally finite partially ordered sets. For finite partially ordered sets, we prove that these incidence algebras are isomorphic to subalgebras of the corresponding upper triangular hypermatrix algebras. These constructions provide an algebraic setting for extending familiar structures from matrix theory to higher-order arrays.",
-      "title": "The associative algebra of hypermatrices",
-      "url": "https://arxiv.org/abs/2612.30672",
+      "published": "2026-12-21T17:34:58Z",
+      "summary": "Domain decomposition methods are widely used for the efficient solution of large-scale systems of partial differential equations with additive Schwarz methods being among the established approaches for constructing scalable preconditioners. In this work, neural surrogate models are investigated as replacements for local subdomain solvers in one- and two-level additive Schwarz preconditioners. Instead of explicitly applying the local inverse operators, their action on the local residual is approximated using neural networks. Three architectures are considered: U-Net, Fourier Neural Operator (FNO), and Deep Operator Network (DeepONet). A central focus is placed on the generalization capabilities of locally trained surrogate models. Training is restricted to a single, fixed subdomain size and a limited set of right-hand sides. Generalization is assessed across substantially different settings, including varying subdomain sizes, alternative METIS-based domain decompositions, and different finite element discretizations. The surrogate models are incorporated into flexible Krylov methods to account for the nonlinear and potentially variable nature of the resulting preconditioners. Consequently, the accuracy of the global solution continues to be controlled by the convergence of the outer iterative solver, independently of the local approximation errors. Numerical experiments demonstrate that all three architectures can successfully replace the local solvers, with only moderate increases in iteration counts, particularly for two-level methods. The best overall performance is obtained with U-Net. For all surrogates, an additional Jacobi-based correction is found to improve the approximation quality. Overall, the results demonstrate the potential of locally trained neural surrogates as transferable components of scalable domain decomposition preconditioners.",
+      "title": "Neural Subdomain Solvers for Schwarz Methods: A Study of Generalization and Convergence",
+      "url": "https://arxiv.org/abs/2612.35305",
       "version": 1
     },
     {
-      "arxiv_id": "2612.30543",
+      "arxiv_id": "2612.35291",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-18T11:33:55Z",
-      "summary": "We study anti-derivations, local anti-derivations, and 2-local anti-derivations of $n$-dimensional totally graded complex filiform Lie algebras of maximum length and their solvable extensions. Using Bernik's classification, we describe anti-derivations for the six infinite series and five one-parameter families, including low-dimensional and exceptional parameter cases. The dimensions of the anti-derivation spaces are $6$ for $\\mathfrak{m}_0(3)$, $2n-1$ for $\\mathfrak{m}_0(n)$ ($n\\geq4$), $8$ for $\\mathfrak{m}_2(5)$ and $\\mathfrak{m}_2(6)$, $n+1$ for $\\mathfrak{m}_2(n)$ ($n\\geq7$), $8$ for $W^+(n)$ ($n\\geq12$), $4k$ for $\\mathfrak{m}_{0,1}(2k+1)$, and $2k+3$ for $\\mathfrak{m}_{0,2}(2k+2)$ and $\\mathfrak{m}_{0,3}(2k+3)$. For $\\mathfrak{g}_{k,α}$ the dimension is generically $8$ and increases at exceptional parameters. We also describe anti-derivations of the solvable extensions; for rank-one extensions the corresponding spaces are generically three-dimensional. We investigate local anti-derivations through explicit matrix representations and establish the existence of proper local anti-derivations on the nilpotent algebras and generic codimension-one solvable extensions, whereas every local anti-derivation of $\\mathfrak{s}_{n,2}$ is an anti-derivation. We examine the Lie algebra structure of the spaces of local anti-derivations under the commutator bracket and related graded structures. Finally, we construct homogeneous non-additive 2-local anti-derivations on every nilpotent algebra in the classification and show that every 2-local anti-derivation of the solvable extensions under consideration is an anti-derivation outside the identified exceptional parameter values.",
-      "title": "Local and 2-local anti-derivations of totally graded filiform Lie algebras",
-      "url": "https://arxiv.org/abs/2612.30543",
+      "published": "2026-12-21T17:29:16Z",
+      "summary": "We prove that an $n\\times n$ matrix over a field admits an LU factorization if and only if, for each $1\\le k\\le n$, the union of the first $k$ rows and the first $k$ columns of its rank profile matrix contains at most $k$ ones. We recover the Johnson-Okunev rank criterion as a corollary.",
+      "title": "LU Factorization Criterion via Rank Profile Matrices",
+      "url": "https://arxiv.org/abs/2612.35291",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.35268",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-21T17:21:02Z",
+      "summary": "We introduce a crossed product ring construction for ample groupoids, generalizing twisted groupoid algebras, skew groupoid rings and classical group crossed products. Uniqueness theorems and simplicity theorems are proved for crossed product rings, with the strongest results established in the Hausdorff case.",
+      "title": "Crossed product rings of ample groupoids",
+      "url": "https://arxiv.org/abs/2612.35268",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.35228",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-21T17:04:40Z",
+      "summary": "We prove a clique-sum transfer principle for sofic measured equivalence relations: If a minor-closed class of finite graphs with bounded clique number has the soficity property for its countable graphings, then so does its clique-sum closure. Then by this, we verify that for any locally countable Borel graph $\\mathcal{G}$ on a standard Borel space $X$ with a connectedness relation $\\mathcal{R}_{\\mathcal{G}}$, and any $σ$-finite invariant measure $μ$ for $\\mathcal{R}_{\\mathcal{G}}$, $(X,μ,\\mathcal{R}_{\\mathcal{G}})$ is sofic when each component of $\\mathcal{G}$ excludes a fixed finite graph $H$ as a minor. Finally, as an application, we obtain that any unimodular random rooted graph $(G,o)$ excluding almost surely a fixed finite minor $H$ is strongly sofic: For any Polish space of vertex and edge labels, every unimodular rooted network on $(G,o)$ is a Benjamini-Schramm (local weak) limit of finite networks. This, by taking constant labels, confirms Conjecture~1.6 in O. Solé-Pi [(2025), Minor-excluded graphs and soficity, arXiv:2508.06731v2] that $(G,o)$ is sofic.",
+      "title": "Soficity of Minor-Excluded Unimodular Random Graphs",
+      "url": "https://arxiv.org/abs/2612.35228",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.34944",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-21T14:52:37Z",
+      "summary": "We answer in the negative a question posed by Ali Enayat concerning a simultaneous generalisation of Gödel's incompleteness theorems, Kripke's theorem on flexible formulae, and Woodin's theorem on the universal algorithm, while identifying a natural condition under which a positive answer is possible. Theorem A establishes such a partial positive answer by strengthening Woodin's theorem to allow arbitrary ${Σ_1}$ formulae as targets, provided that the flexible formula defines a finite set in the initial model. Theorem B shows that this qualification is essential: without it, the proposed generalisation is impossible.",
+      "title": "Solution of a problem of Ali Enayat: Probing the limits of flexibility",
+      "url": "https://arxiv.org/abs/2612.34944",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.34890",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-21T14:28:54Z",
+      "summary": "We prove that C(n)=D(n)=0 and C(i)-D(i)-AC(i+1)+D(i+1)A-A_{i+1}+_{i+1}A=0 for the left and right matrix coefficients of the general Cayley-Hamilton identity for an nxn matrix A.",
+      "title": "The coefficients of the general invariant Cayley-Hamilton identities for an nxn matrix over an arbitrary ring",
+      "url": "https://arxiv.org/abs/2612.34890",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.34887",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-21T14:27:54Z",
+      "summary": "In this paper, representations of matrices with zeon entries are used to define the minimal polynomial of a zeon matrix. A formulation of Putzer's algorithm is established for computing zeon matrix exponentials as finite sums of matrix products, and corresponding zeon matrix elementary functions are discussed. Zeon matrix inverse functions are then expressed in terms of zeon matrix logarithms and square roots. Finally, graph-theoretic interpretations and applications of zeon matrix functions are discussed.",
+      "title": "Zeon Matrix Functions and the Zeon Matrix Minimal Polynomial",
+      "url": "https://arxiv.org/abs/2612.34887",
       "version": 1
     }
   ],
