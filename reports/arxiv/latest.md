@@ -4,8 +4,8 @@ Automated research snapshot based on arXiv metadata.
 
 ## Research Coverage
 
-- Unique papers: **20**
-- Cross-category papers: **0**
+- Unique papers: **19**
+- Cross-category papers: **1**
 - Research categories: **4**
 
 ## Category Distribution
@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-21 | [Compressed coupled-cluster representation for antisymmetric functions](https://arxiv.org/abs/2612.35506) | math.NA |
-| 2026-12-21 | [Finite-domain constraint satisfaction in linear Datalog](https://arxiv.org/abs/2612.35452) | math.RA |
-| 2026-12-21 | [The Bellman function of the Beurling-Ahlfors transform](https://arxiv.org/abs/2612.35448) | math.CA |
-| 2026-12-21 | [On the norm of the vector Riesz transform](https://arxiv.org/abs/2612.35445) | math.CA |
-| 2026-12-21 | [A simple proof of the fractal uncertainty principle over $\\mathbb{R}^d$](https://arxiv.org/abs/2612.35433) | math.CA |
-| 2026-12-21 | [Lyndon interpolation and amalgamation properties](https://arxiv.org/abs/2612.35424) | math.LO |
-| 2026-12-21 | [The existence of Michael spaces is independent of ZFC](https://arxiv.org/abs/2612.35402) | math.LO |
-| 2026-12-21 | [Sampling and Counting Equilibria of Nonlinear Dynamical Systems with a Jacobian-Corrected Residual Ensemble](https://arxiv.org/abs/2612.35382) | math.NA |
-| 2026-12-21 | [Total action integral, Landen isogeny and the Widom corner for a family of elliptic Painlevé VI solutions](https://arxiv.org/abs/2612.35359) | math.CA |
-| 2026-12-21 | [The Facet Decomposition: Exponentially Many Terms, Containing CP at Equal Factor Storage](https://arxiv.org/abs/2612.35357) | math.NA |
+| 2026-12-22 | [Optimal Error Estimates for a Second-Order RKDG Method with Stage-Dependent Polynomial Spaces: Variable-Coefficient Linear Advection and Nonlinear Scalar Conservation Laws](https://arxiv.org/abs/2612.37686) | math.NA |
+| 2026-12-22 | [Sharp spectral multiplier thresholds on two-step stratified Lie groups](https://arxiv.org/abs/2612.37612) | math.CA |
+| 2026-12-22 | [A Virtually Unknown Finite Element Closely Related to Tessler-Hughes's 9 DOF Reissner-Mindlin Triangle](https://arxiv.org/abs/2612.37524) | math.NA |
+| 2026-12-22 | [Minimal and definable failure of CH](https://arxiv.org/abs/2612.37457) | math.LO |
+| 2026-12-22 | [On well-quasi-ordering, self-minors and the number of minor types of countable graphs](https://arxiv.org/abs/2612.37394) | math.LO |
+| 2026-12-22 | [Nodal sets of Laplace eigenfunctions: sharp exponents in polynomial upper bounds for the Hausdorff measure](https://arxiv.org/abs/2612.37358) | math.CA |
+| 2026-12-22 | [Network Satisfaction for Normal Symmetric Relation Algebras: a Complexity Trichotomy](https://arxiv.org/abs/2612.37305) | math.LO, math.RA |
+| 2026-12-22 | [Error analysis of PINNs for HJB equations via forward-backward splitting](https://arxiv.org/abs/2612.37292) | math.NA |
+| 2026-12-22 | [Discrete functional analysis over star-shaped elements with application to the $hp$-a posteriori error control of polytopal methods](https://arxiv.org/abs/2612.37280) | math.NA |
+| 2026-12-22 | [Solving gradient flow equations by adaptive space-time finite elements and bilevel variable-metric optimization](https://arxiv.org/abs/2612.37212) | math.NA |
 
 ## Methodology
 
