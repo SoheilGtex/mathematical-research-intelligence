@@ -1,223 +1,223 @@
 {
   "papers": [
     {
-      "arxiv_id": "2612.41414",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-24T18:47:35Z",
-      "summary": "It is shown that classical 2N-storage Runge-Kutta methods of Williamson's type retain the same order of accuracy when used as Celledoni-Marthinsen-Owren commutator-free Lie group integrators. The result holds for any order.",
-      "title": "2N-storage Runge-Kutta methods: Relation to commutator-free Lie group methods at any order",
-      "url": "https://arxiv.org/abs/2612.41414",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.41398",
+      "arxiv_id": "2612.45374",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-24T18:37:34Z",
-      "summary": "Humberstone's classic paper, \"From Worlds to Possibilities,\" proposes a possibility semantics for classical modal logic that allows models in which every possibility can be further refined, so there are no possible worlds. In this paper, we consider an argument due to Fine for what has been called the Fundamental Theorem of World Theory: if $\\Diamond p$ is true, then there is a possible world at which $p$ is true, contrary to Humberstone's worldless picture. Fine's argument makes use of an actuality operator and propositional quantification. From $\\Diamond p$ it derives the existence of a world proposition $w$ entailing $p$. In this paper, we introduce possibility semantics for modal logic with actuality and propositional quantification, which facilitates discussion of the ways in which Fine's argument for worlds may be rejected.",
-      "title": "Possibilities and Actuality",
-      "url": "https://arxiv.org/abs/2612.41398",
+      "published": "2026-12-28T18:56:23Z",
+      "summary": "Relative to an extendible cardinal, it is consistent with ZFC + GCH that the infinite Jónsson cardinals are exactly the singular cardinals. In the same model, both $\\aleph_ω$ and the least fixed point of the aleph function are Rowbottom.",
+      "title": "Singular Jónsson cardinals from an extendible cardinal",
+      "url": "https://arxiv.org/abs/2612.45374",
       "version": 1
     },
     {
-      "arxiv_id": "2612.41390",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-24T18:33:00Z",
-      "summary": "Let $Φ_n$ be the monic orthogonal polynomials of a nontrivial probability measure on the unit circle $\\mathbb{T}$, and let $(α_n)_{n\\ge0}$ be its Verblunsky coefficients. All the zeros of $Φ_n$ lie in the unit disc. We prove the following criterion: the zeros concentrate at $\\mathbb{T}$ (that is, for every $r<1$ the proportion of zeros in the disc $\\{|z|\\le r\\}$ tends to zero) if and only if there is a sequence of indices $l_n\\sim n$ such that $\\log(1/|α_{l_n}|)=o(n)$. An explicit bound for the number of zeros in the disc $\\{|z|\\le r\\}$, valid for every $n$, is also given. As an application, we show that for independent random Verblunsky coefficients such that $\\inf_n\\mathbb{P}[|α_n|>δ]>0$ for some $δ>0$ (in particular, for independent identically distributed coefficients that are not almost surely zero), the number of zeros in the disc $\\{|z|\\le r\\}$ is almost surely $O(\\log n)$ for every $r<1$. The criterion also implies Simon's conjecture: for every stationary ergodic sequence of Verblunsky coefficients that are not almost surely zero, the density of zeros exists almost surely as a non-random measure on $\\mathbb{T}$.",
-      "title": "A criterion for the concentration of zeros of orthogonal polynomials on the unit circle, and random Verblunsky coefficients",
-      "url": "https://arxiv.org/abs/2612.41390",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.41381",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-24T18:29:45Z",
-      "summary": "Let $S$ generate the full matrix algebra $M_n(F)$ over an arbitrary field. Its length $\\ell(S)$ is the least $k$ such that products of at most $k$ elements of $S$, including the empty product, span $M_n(F)$. We prove that $\\ell(S)\\le (3/\\sqrt{2})n-2$. We also prove the sharp bound $\\ell(S)\\le 2n-2$ for $n\\le 33$ and for odd $n\\le 43$. The linear coefficient comes from comparing two estimates for the growth of the word spaces. A repeated minimum for right multiplication induces a cyclic action of the generators on a quotient. Counting extensions of normal words in its simple factors gives a lower bound for growth over an entire interval. Two constructions of generating pairs then convert the asymptotic bound into finite estimates involving the maximal degree of a minimal polynomial in the first word space. The three upper bounds have been verified in Lean 4.",
-      "title": "A Linear Upper Bound in Paz's Length Conjecture",
-      "url": "https://arxiv.org/abs/2612.41381",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.41378",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-24T18:27:54Z",
-      "summary": "We prove the conjecture of Treil and Wick on the sharp constants in the Green potential embedding on the disk. The constants are $e$ for analytic functions and $4$ for real harmonic functions.",
-      "title": "Sharpness of Uchiyama's lemma and its harmonic analogue",
-      "url": "https://arxiv.org/abs/2612.41378",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.41339",
+      "arxiv_id": "2612.45338",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-24T17:59:16Z",
-      "summary": "We present a stabilized empirical interpolation method (S-EIM) and randomized S-EIM (RS-EIM) for approximating parametrized functions. Compared to classical EIM, S-EIM updates interpolation points through exchanges to guarantee linear Lebesgue constant growth and unconditional convergence under mild decay of dictionary entropy. For analytically parametrized dictionaries, we establish exponential convergence of S-EIM. Meanwhile, RS-EIM achieves the same rate with high probability even when each step uses only one parameter vector drawn uniformly at random. We apply both methods to construct rational neural network trial spaces for solving partial differential equations. Numerical experiments are included to demonstrate the stability, accuracy, and efficiency of the proposed methods.",
-      "title": "A stabilized empirical interpolation method",
-      "url": "https://arxiv.org/abs/2612.41339",
+      "published": "2026-12-28T18:38:03Z",
+      "summary": "We consider the problem of recovering, in the uniform norm with weight $e^{-t/2}$, the derivative $f^{(r)}$ of a function $f(t),\\, 0<t<\\infty,$ from the unit ball $F_μ$ of the Sobolev--Laguerre class $W_{2}^μ$ (with Laguerre parameter $α=0$) from the values of $f$ at no more than $n$ points of the half-line, given with absolute error at most $δ$. For integers $μ\\ge1$ and $0\\le r\\leμ-1$ (for $r=0$ the function itself is recovered) we prove that the minimal worst-case error $E_{n,μ,r}(δ)$ on this ball satisfies, for all $n\\ge1$ and $δ\\ge0$, $c\\min\\{1,n^{-μ}+δ^{(μ-r-1/2)/(μ-1/2)}\\}\\le E_{n,μ,r}(δ)\\le C\\min\\{1,n^{-μ}+δ^{(μ-r-1/2)/(μ-1/2)}\\}$ with constants $c,C>0$ depending only on $μ$ and $r$. The upper bound is attained by a linear nonadaptive algorithm based on local interpolation on a nonuniform grid that depends on $n$ and $δ$. The lower bound holds for all deterministic adaptive algorithms and remains valid for observations of arbitrary linear functionals $λ$ with $|λ(f)|\\le\\sup_{t>0}|f(t)|$. This establishes that function values are order-optimal among all such functionals, which include the Fourier--Laguerre coefficients. We find the information complexity and the algorithmic complexity of the problem, that is, the smallest amount of input information and the smallest number of operations, in the standard model of computation of information-based complexity with precomputation allowed, for which the error does not exceed $Kδ^{(μ-r-1/2)/(μ-1/2)}$ with a fixed sufficiently large constant $K$. Moreover, for small $δ$ both complexities are of order $δ^{-(μ-r-1/2)/(μ(μ-1/2))}$.",
+      "title": "Order-optimal recovery of derivatives on the half-line from noisy function values in Sobolev-Laguerre classes",
+      "url": "https://arxiv.org/abs/2612.45338",
       "version": 1
     },
     {
-      "arxiv_id": "2612.41328",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-24T17:52:27Z",
-      "summary": "We prove sharp square function estimates for the parabola, and other $C^3$ curves, under an Assouad covering condition on the directions of the canonical wave packets. For $1/2\\le s\\le 1$, suppose that in every arc of length $ρ$, the directions occupy $O((ρ/r)^s)$ arcs of length $r$ whenever $R^{-1/2}\\le r\\leρ\\le 1$. The sharp exponent range is $2\\le p\\le 2+2/s$, up to $C_εR^ε$ losses.",
-      "title": "Sharp $L^{2+2/s}$ square function estimates for the parabola with $s$-dimensional fractal directions",
-      "url": "https://arxiv.org/abs/2612.41328",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.41186",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-24T16:04:34Z",
-      "summary": "We propose the Epistemic Representation Principle (ERP), according to which strategic solutions admit epistemic representations. We formulate this general principle of strategic--epistemic equivalence in the framework of interactive epistemics. Formally, for every pair $\\mathrm{E}$ of relations between strategies and beliefs on underlying Polish spaces, a strategy belongs to a mutually $\\mathrm{E}$-justified rectangle if and only if it can be played at a state where $\\mathrm{E}$ holds and is common belief. We show that ERP is equivalent over ZF + DC to the Measurable Uniformization Principle (MUP) and to the Measure Extension Axiom (MEA), both consequences of the Axiom of Determinacy (AD). We show that $\\mathsf{ERP}$ for coanalytic relations implies the Lebesgue measurable of ${\\bfΔ}^1_2$ sets and so fails in $\\mathsf{L}$. We also show that the Continuum Hypothesis (CH) implies that ERP fails for universally measurable relations. We discuss two paradigmatic applications to game theory, showing how correlated equilibrium, Aumann's classic generalization of Nash equilibrium, and rationalizability, admit epistemic representations in terms of rationality and common belief in rationality under ERP.",
-      "title": "The Epistemic Representation Principle",
-      "url": "https://arxiv.org/abs/2612.41186",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.41135",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-24T15:35:30Z",
-      "summary": "We show that every abelian group is elementarily equivalent to a non-principal ultraproduct of minimax abelian groups; the factors can be taken to be finite direct sums of groups of the forms $\\mathbb{Z}(p^n)$, $\\mathbb{Z}(p^{\\infty})$ and $\\mathbb{Z}[1/N]$. Consequently, a first-order sentence holds in all abelian groups if and only if it holds in all minimax abelian groups. Among the classes of abelian groups closed under isomorphism and under subgroups, the class of minimax groups is the least one with this property. Finitely generated groups do not suffice: we prove that an abelian group $A$ is elementarily equivalent to an ultraproduct of finitely generated abelian groups if and only if there is $k\\inω\\cup\\{\\infty\\}$ such that $Tf(p;A)=Dd(p;A)+k$ for all primes $p$, where $Tf$ and $Dd$ are the Szmielew invariants; equivalently, $A\\equiv \\mathbb{Z}^{(κ)}\\oplus B$ for some $κ\\leω$ and some pseudofinite abelian group $B$. This gives an explicit axiomatization of the elementary theory of the class of finitely generated abelian groups. Analogous criteria are obtained for Artinian groups, for groups with finite torsion subgroup, and for direct sums of finitely generated and Artinian groups; the first two classes are shown to have the same theories as the classes of torsion and of profinite abelian groups.",
-      "title": "Pseudo-minimax and pseudo-finitely generated abelian groups",
-      "url": "https://arxiv.org/abs/2612.41135",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.41107",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-24T15:18:56Z",
-      "summary": "We show that for a pair $\\mathrm{E}$ of relations between strategies and beliefs, under determinacy hypotheses which depend on the complexity of $\\mathrm{E}$, a strategy belongs to a mutually $\\mathrm{E}$-justified rectangle if and only if it can be played at a state where $\\mathrm{E}$ holds and is common belief. As an application, we extend the fundamental theorem of epistemic game theory to games definable over $\\mathrm{HC}$ under projective determinacy. We show that a strategy in such a game is rationalizable if and only if it is consistent with rationality and common belief in rationality, and is iteratively belief undominated if and only if it is consistent with undominatedness and common belief in undominatedness. Without determinacy hypotheses, we establish the first equivalence for games with Baire class one payoffs, and the second for games with continuous payoffs. We give examples illustrating a jump in complexity at the level of Baire class two and semicontinuous payoffs, respectively. Our analysis provides a descriptive set-theoretic explanation of the fundamental theorem in terms of normed induction and measurable uniformization.",
-      "title": "Determinacy and Epistemic Game Theory",
-      "url": "https://arxiv.org/abs/2612.41107",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.41104",
+      "arxiv_id": "2612.45336",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-24T15:14:46Z",
-      "summary": "A trial space can satisfy a differential constraint and the prescribed boundary conditions exactly and still fail to approximate some admissible fields. Consider nested finite-dimensional admissible spaces $u_L+L_N$ with a common lift. Suppose the relative exact range $B$ is closed and the harmonic space $H$ is finite-dimensional. We prove that $\\bigcup_N(u_L+L_N)$ is dense in the admissible class if and only if $\\bigcup_N(L_N\\cap B)$ is dense in $B$ and $P_HL_N=H$ for all sufficiently large $N$, where $P_H$ denotes the orthogonal projection onto $H$. Even with a surjective harmonic projection, exact--harmonic coupling may obstruct approximation. When $P_HL_N=H\\ne\\{0\\}$, the worst-case error in approximating unit harmonic fields by $L_N$ is $\\|Q_N\\|/\\sqrt{1+\\|Q_N\\|^2}$, where $Q_Ns$ is the exact component of least norm compatible with $s$. We develop a cohomology-aware framework that eliminates this coupling through independent construction of the exact and harmonic spaces. The best-approximation bound separates the lifting error, the exact-component approximation error, and the harmonic-space gap. Under suitable stability, domain and trace assumptions, residuals over the computed span control this gap when the dimensions agree. On multiply connected planar domains, continuous boundary projection with random exterior logarithmic sources approximates a harmonic basis almost surely under suitable sampling assumptions. Exact representations of the harmonic measures with finite variance yield an $O(N^{-1})$ bound on the expected squared gap for $N$ sources. Numerical experiments with randomized neural networks illustrate the role of harmonic components in two- and three-dimensional problems and examine the approximation of the exact component in Stokes flow.",
-      "title": "Cohomology-Aware Randomized Trial Spaces for Structure-Preserving PDE Approximation",
-      "url": "https://arxiv.org/abs/2612.41104",
+      "published": "2026-12-28T18:36:19Z",
+      "summary": "Mean-field control defines a control law for large populations by considering the continuum model. In practice, however, only the agents are observed, whereas the law designed on this model uses their density. We study how to implement the control law for noisy interacting agents on a periodic domain whose mean-field limit is a Wasserstein gradient flow, using a finite-rank feedback control that locally stabilizes a chosen stationary state of the McKean-Vlasov equation at any prescribed rate $δ> 0$. The feedback is evaluated through finitely many empirical moments of the agents' positions, so no density is estimated. We prove that, for initial configurations near the target, the expected squared Wasserstein distance between the empirical measure and the target decays at any rate below the designed closed-loop spectral gap until it reaches the sampling error, and stays at this level on time horizons exponentially long in the number of agents. The guarantee persists, with an additional term quadratic in the perturbation size, under bounded errors in the empirical moments, bounded disturbances and bounded model mismatch. Simulations of an unstable ring formation and of bounded-confidence opinion dynamics illustrate the result, including comparisons with a feedback based on kernel density estimation and with an open-loop optimal control.",
+      "title": "Mean-field feedback control on N-agent swarms: long-time local stabilization guarantees",
+      "url": "https://arxiv.org/abs/2612.45336",
       "version": 1
     },
     {
-      "arxiv_id": "2612.41098",
+      "arxiv_id": "2612.45282",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-24T15:09:33Z",
-      "summary": "Let $F=k((t_1))\\cdots((t_r))$, where $k$ is algebraically closed of characteristic zero, and let $p$ be a prime. For $2\\le d\\le r$ and $e\\ge1$, we compute the smallest degree of an extension that kills all of $H^d(F,\\mathbb Z/p^e)$: it is $p^{e+(r-d)\\lceil e/d\\rceil}$. We describe every extension attaining this degree through its elementary divisors and give an enumeration formula. In degree two the exponent is $r\\lfloor e/2\\rfloor+(r-1)(e\\bmod2)$. For $r\\ge3$, the optimal extension is unique when $e$ is even, whereas there are $(p^r-1)/(p-1)$ optimal extensions when $e$ is odd. We characterize finite families having exactly the same finite splitting extensions as the full cohomology group by a condition on decomposable exterior vectors modulo $p$. In the Brauer group, exactly $r$ classes are necessary and sufficient for this property when $r\\ge3$. The construction uses the finite-field alternating forms of Gow and Quinlan. We also construct detecting families in every degree by Moore determinants and give explicit four-class Brauer examples for all primes.",
-      "title": "Fixed-period simultaneous splitting over iterated Laurent series fields",
-      "url": "https://arxiv.org/abs/2612.41098",
+      "published": "2026-12-28T18:06:13Z",
+      "summary": "We construct the category of lattice-theoretic formal contexts with bonds as morphisms and give an explicit image factorization for every bond. In each context the objects and the attributes form complete lattices, and incidence is a Galois ideal. A bond is a Galois ideal relating source objects to target attributes. Its row generators are closed target intents and its column generators are closed source extents. We define composition using the Galois connection of the intermediate context and show that the incidence relations are identities. Each bond is represented by a unique closure-normalized infomorphism on the original carriers. Either component determines the bond. Normalized pairs compose as ordinary functions, with the context closures as identities. The image of the closed source extents under the normalized object map is a complete lattice in the target order. Restricting the target to this image while retaining all its attributes gives an orthogonal epi-mono factorization. A bond factors through a given monomorphism into the same target if and only if its image is contained in that of the monomorphism. The subobjects correspond, in order, to the subsets of the closed-extent lattice closed under arbitrary joins, including the empty join.",
+      "title": "Lattice-Theoretic Bonds: Functional Normalization and Image Factorization",
+      "url": "https://arxiv.org/abs/2612.45282",
       "version": 1
     },
     {
-      "arxiv_id": "2612.41076",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-24T14:48:21Z",
-      "summary": "Many real materials such as porous rocks, polymers, biological tissues, and layered composites do not conduct heat instantly as classical Fourier theory predicts. Instead, their temperature evolution depends on past history and is modeled by partial di erential equations (PDEs) with Caputo, mobile/immobile, tempered, or general convolution-type time derivatives. In experimental science and engineering, we frequently face the inverse problem: we know the form of the heat equation and record temperature or ux at a sensor, and we want to recover an unknown time-dependent reaction rate q(t) or an internal heat source f(t). While the mathematical theory of these inverse problems is rich and active, researchers have lacked a lightweight, general-purpose software library to solve them without writing custom code for every kernel and boundary condition. In this paper, we present invheat (v0.1.2), a pure-Python (NumPy/SciPy) package for direct and inverse 1D classical and nonlocal-in-time heat equations focused on time dependent coe cients and sources. The package handles ve memory-kernel families, arbi trary linear boundary conditions (Dirichlet, Neumann, Robin), and seven time-series sensor observation types (interior point, weighted spatial integral, boundary temperatures, bound ary uxes, and custom linear functionals). Exact gradients of the Tikhonov-regularized mis t functional are computed in just two O(Nx) tridiagonal PDE sweeps one forward in time and one backward discrete adjoint sweep avoiding slow nite-di erence sensitiv ity loops. We verify invheat against exact analytical benchmarks across multiple kernels, noisy measurements, and simultaneous two-sensor recovery of (q(t),f(t)). Source code, tu torials, and interactive notebooks are freely available at https://github.com/durdiev15/ inverse_pde_solver.",
-      "title": "invheat: An Open-Source Python Package for Direct and Inverse Problems in Classical and Fractional Heat Equations",
-      "url": "https://arxiv.org/abs/2612.41076",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.41044",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-24T14:21:53Z",
-      "summary": "We derive a parallel-in-time solver for parabolic PDEs based on an orthogonal decomposition of the underlying function spaces. The resulting scheme incorporates independent local fine-scale corrections into a global space-time formulation on a coarse temporal grid. Algebraically, this reduction amounts to static condensation in time. The variational derivation identifies the proper norm of the condensed problem, which is then used to construct a preconditioner resulting in a optimally preconditioned MINRES scheme.",
-      "title": "A parallel-in-time solver via orthogonal decompositions",
-      "url": "https://arxiv.org/abs/2612.41044",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.40999",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-24T13:51:00Z",
-      "summary": "Let $p$ and $q$ be distinct primes. We prove that every Hopf algebra of dimension $p$ over an algebraically closed field of characteristic $q$ is isomorphic to the group algebra of the cyclic group of order $p$. Our argument also recovers Zhu's theorem in characteristic zero by specialization. Together with the classification of Ng and Wang in characteristic $p$, these results imply that every Hopf algebra of prime dimension over any field is commutative and cocommutative. The proof uses a trace formula for Hopf algebras $H$ of dimension $N$ over $\\overline{\\mathbb F}_q$ with $q\\nmid N$. Let $e\\in H$ be the normalized regular character of $H^*$. For every finite-dimensional $H$-module $X$ and every positive integer $n$ prime to $q$, the Brauer trace of the $n$-th power of the canonical tensor acting on $X\\otimes H^*$ equals $N$ times the Brauer trace of the left cyclic shift on $e(X^{\\otimes n})$. The formula requires no semisimplicity assumption on $H$.",
-      "title": "A cyclic trace formula and the classification of Hopf algebras of prime dimension",
-      "url": "https://arxiv.org/abs/2612.40999",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.40960",
+      "arxiv_id": "2612.45272",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-24T13:18:59Z",
-      "summary": "In 1972, Meyer showed that the set of minimal indices $\\mathrm{MIN}_\\varphi$ of any acceptable numbering $\\varphi$ is Turing equivalent to $K'$, and asked whether the same holds for truth-table equivalence. We answer this question negatively by providing an acceptable numbering such that $K'\\equiv_\\mathrm{wtt}\\mathrm{MIN}_\\varphi$, but $K\\nleq_{\\mathrm{tt}}\\mathrm{MIN}_\\varphi$.",
-      "title": "On Meyer's Minimal Indices Question",
-      "url": "https://arxiv.org/abs/2612.40960",
+      "published": "2026-12-28T18:03:26Z",
+      "summary": "We study Lie rings with a chain condition on centralisers. In particular, we establish the existence of definable envelopes for nilpotent and soluble Lie subrings. These two results are fundamental in proving that the definability and nilpotency of the Fitting ideal. Moreover, we establish that the radical ideal of a finite-dimensional Lie ring is definable and soluble.",
+      "title": "Almost Lie ring theory",
+      "url": "https://arxiv.org/abs/2612.45272",
       "version": 1
     },
     {
-      "arxiv_id": "2612.40888",
+      "arxiv_id": "2612.45207",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-24T12:23:45Z",
-      "summary": "In this expository note we describe the Ziegler spectrum of a discrete valuation ring, culminating with its quasi-compactness. We emphasize the interconnection between model theory and representation theory.",
-      "title": "The Ziegler spectrum of a discrete valuation ring",
-      "url": "https://arxiv.org/abs/2612.40888",
+      "published": "2026-12-28T17:34:41Z",
+      "summary": "The Okubo algebra is usually introduced through $3\\times3$ matrices or through octonions twisted by an automorphism of order three. We show that on the $E_8$ lattice it can be defined with much less: nine points and the area of their triangles. If the points are those of the affine plane over the field with three elements, then the coefficient of the product at a triple of points is $1$, $-1$ or $0$ according to whether the oriented area of the triangle is $0$, $1$ or $2$. The integrality of the product becomes a one-line argument modulo three, its $216$ automorphisms are the affine maps that preserve the areas, and its twelve idempotents are the lines. Up to sign and order of the factors, it is the only composition product with this symmetry. We then show that the plane is not a choice. For every integral symmetric composition on $E_8$ the cubic form $\\ip{x}{x*x}$ is linear modulo three; in the para-octonionic case it is represented by one shortest vector, the paraunit, while in the Okubo case by nine shortest vectors, which are the nine points.",
+      "title": "Nine points, the area of triangles and the Okubo product on $E_8$",
+      "url": "https://arxiv.org/abs/2612.45207",
       "version": 1
     },
     {
-      "arxiv_id": "2612.40723",
+      "arxiv_id": "2612.45170",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-28T17:15:05Z",
+      "summary": "We consider regularized tensor methods for minimizing a smooth function bounded below. We assume that the variation of the derivative of order $p$ along a segment is controlled by a coefficient that depends on the gradient norm at its starting point. The Tensor-Adaptive Regime Method (TARA) uses this coefficient to regularize the Taylor model, recovering a gradient step at $p=1$ and cubic Newton at $p=2$. When the gradient-dependent term dominates, we obtain an $O(\\varepsilon^{-(p+1-α)/p})$ stationarity bound, where $α$ is the exponent of the gradient norm. For affine dependence this gives $O(\\varepsilon^{-1})$ at every order. When the constant term dominates, we recover the classical $O(\\varepsilon^{-(p+1)/p})$ bound. We bound the number of returns to the first regime and the total number of iterates above any positive gradient tolerance. In particular, the gradient norms converge to zero. For convex objectives with bounded initial level sets we prove an $O(N^{-p})$ objective gap after $N$ steps. For strongly convex objectives, exact steps with $p\\ge2$ eventually satisfy a model stability condition and attain local order at least $p$ in gradient norm. We extend the regime analysis to Hoelder continuous derivatives of order $p$. Explicit families of smooth functions attain the affine far and classical near exponents for exact steps. Numerical experiments illustrate both regimes and the effect of adaptive regularization.",
+      "title": "Regime-Adaptive Tensor Methods under Gradient-Dependent Higher-Order Smoothness",
+      "url": "https://arxiv.org/abs/2612.45170",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.45168",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-28T17:15:04Z",
+      "summary": "We present an a posteriori algorithm for certifying solution paths of homotopies and its implementation in the Julia package \\texttt{CertifiedHomotopyTracking.jl}. From the approximate roots generated by a numerical tracker, we construct a chain of tubes and prove that it contains a unique regular solution path. To improve certification efficiency, we adaptively merge consecutive numerical steps into longer intervals and combine polynomial preconditioning with a multivariate Rouché test. In our experiments, this approach certifies longer intervals and uses fewer tubes than existing interval-based certified homotopy tracking. We prove that the number of certification attempts grows at most linearly with the final tube count, regardless of how many steps the tracker takes. Because its certificates can be verified without the original tracking data, the package could serve as an independent certifier in computer-assisted proofs.",
+      "title": "A posteriori certification of homotopy paths",
+      "url": "https://arxiv.org/abs/2612.45168",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.45083",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-24T10:19:00Z",
-      "summary": "Let $\\mathrm H_{\\infty}^δ$ be the modified dyadic Hausdorff content of order $0<δ\\leq n$ on $\\mathbb{R}^n$. A function $g$ is a pointwise multiplier of $\\mathrm{BMO}(\\mathrm H_{\\infty}^δ)$ if and only if it is $\\mathrm H_{\\infty}^δ$-quasicontinuous, belongs to $L^\\infty(\\mathrm H_{\\infty}^δ)$, and satisfies $$\\sup_{a\\in\\mathbb{R}^n,\\ r>0}(|\\ln r|+\\ln(2+|a|)) \\inf_{c\\in\\mathbb{R}}\\frac{1}{\\mathrm H_{\\infty}^δ(Q(a,r))} \\int_{Q(a,r)}|g-c|d\\mathrm H_{\\infty}^δ<\\infty,$$ where $Q(a,r)$ denotes the cube centered at $a$ with side length $r$. For $δ=n$, this recovers the classical pointwise multiplier condition for $\\mathrm{BMO}(\\mathbb{R}^n)$.",
-      "title": "Pointwise Multipliers for BMO Spaces Defined by Hausdorff Content",
-      "url": "https://arxiv.org/abs/2612.40723",
+      "published": "2026-12-28T16:12:05Z",
+      "summary": "Each Riesz transform on $\\mathbb{R}^d$ has the same $L^p$ norm as the Hilbert transform on the line. What about the Euclidean length of the vector of all $d$ transforms? We review several proofs of Stein's dimension-free inequality and study its best constant $S_d(p)$ for real-valued functions. We prove that $S_d(p)$ strictly exceeds the Pichorides constant $C_p$ for every $d\\ge2$ and $1<p<\\infty$, $p\\ne2$. This inequality was also proved independently by Y. Huang and by K. Domelevo and S. Petermichl. For $1<p<2$, even the planar norm $S_2(p)$ exceeds $\\sup_d S_d(p')$, where $p'=p/(p-1)$. The sharp constant in Davis's Brownian stopping-time inequality lies strictly between these two quantities. For $p>2$ and $d\\ge2$, $S_d(p)$ exceeds $C_p$ by less than $1.38\\%$, and the difference tends to zero uniformly in $d$ as $p\\to\\infty$. When $p$ is a power of two, we obtain sharper bounds by adapting the classical argument based on Cotlar's identity. For $1<p<2$ we apply Burkholder's function directly to a harmonic gradient. With $p^*=\\max\\{p,p'\\}$, we prove that $\\sup_d S_d(p)<p^*-1$ for $4/3\\le p<\\infty$, $p\\ne2$. In dimensions two and three we have $S_d(p)<p^*-1$ for all $1<p<\\infty$, $p\\ne2$. The exact norm for $p\\ne2$ remains unknown even in the plane. For rational $p\\ge3$ we express $S_2(p)$ in terms of a single value of the discrete Hilbert transform. The input sequence comes from the Fourier series of the angular function of the least Bellman majorant. For $p=4$ we also give a limit formula for $S_2(4)^4$ in terms of the probabilistic discrete Hilbert transform. This exposition updates the discussion of Stein's inequality in R. Bañuelos' lecture notes \"Cotlar martingale transforms and related singular integrals\" (arXiv:2604.09365). We have tried to make the presentation of both the classical material and the new results as self-contained as possible.",
+      "title": "An Exposition on Stein's $L^p$ Inequality for the Vector of Riesz Transforms",
+      "url": "https://arxiv.org/abs/2612.45083",
       "version": 1
     },
     {
-      "arxiv_id": "2612.40630",
+      "arxiv_id": "2612.45064",
       "categories": [
         "math.CA"
       ],
-      "published": "2026-12-24T09:05:42Z",
-      "summary": "Let $μ_4$ be the middle-fourth Cantor measure. For each odd integer $K\\geq3$ we construct a set $\\GG$ of nonnegative integers containing $0$ such that a real dilate $t\\GG$ is maximal orthogonal for $μ_4$ exactly when $t$ is an odd integer, and is a spectrum exactly when $t$ is an odd multiple of $K$. For each odd integer $r$ not divisible by $K$, the closed span of the exponentials with frequencies in $r\\GG$ has infinite codimension. The squared norms of the projections of $e_{-4^\\ell}$ onto these spans can be made to decay at any prescribed rate, uniformly over prescribed growing finite ranges of $r$. In particular, for $K=3$ we obtain a spectrum $\\LL$ for which $\\LL/3$ is maximal orthogonal and incomplete. This supplements a result of Dai [Math. Ann. \\textbf{366} (2016), 1621--1647] and answers a question of Dai, Fu and He [Sci. Sin. Math. \\textbf{56} (2026), 1577--1602].",
-      "title": "On dilations of maximal orthogonal sets for the middle-fourth Cantor measure",
-      "url": "https://arxiv.org/abs/2612.40630",
+      "published": "2026-12-28T15:59:37Z",
+      "summary": "We prove Ramanujan's assertion of nontermination for the logarithmic asymptotic expansion of series (C) in his last letter to Hardy at $q\\to1^-$. More precisely, every positive even-degree coefficient $a_{2r}$ satisfies $v_5(a_{2r})=-2r-v_5((2r)!)$. The proof combines the classical asymptotics of the two Rogers--Ramanujan functions with a parameter recurrence and polynomial dependence of the asymptotic coefficients. Apart from classical analytic input, it uses only elementary congruences, binomial interpolation and formal series recurrences. The method also applies to a family of rational parameters.",
+      "title": "Ramanujan's Unclosed Asymptotic Expansion and Exact $5$-adic Valuations",
+      "url": "https://arxiv.org/abs/2612.45064",
       "version": 1
     },
     {
-      "arxiv_id": "2612.40374",
+      "arxiv_id": "2612.45042",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-28T15:48:33Z",
+      "summary": "We introduce proof-theoretic characterizations of the positive (also called monotone) classes $\\textbf{posP}$ and $\\textbf{mPSPACE}$. The first contains the sets that can be decided in polynomial time without the use of ``negative operations''. The second, the monotone sets that can be decided in polynomial space. Unlike their non-monotone counterparts, it is known that $\\textbf{posP}\\subsetneq\\textbf{mPSPACE}$, a separation which we wish to study in the context of logic and proof theory",
+      "title": "Positive applicative theories",
+      "url": "https://arxiv.org/abs/2612.45042",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.45028",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-28T15:38:43Z",
+      "summary": "For each integer $r \\geq 2$, let $T_r$ be the Takagi--van der Waerden function defined by $$ T_r(x) := \\sum_{k=0}^{\\infty} \\frac{1}{r^k} φ(r^k x), \\qquad x \\in [0,1], $$ where $φ(x)$ denotes the distance from $x$ to the nearest integer. We prove that the graph of $T_r$ has Fourier dimension zero. Moreover, its natural measure $μ_r$ has sharp Fourier decay of order $(\\log|\\cdot|)^{-1/2}$.",
+      "title": "Fourier dimension and decay of graphs of Takagi--van der Waerden functions",
+      "url": "https://arxiv.org/abs/2612.45028",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.45017",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-28T15:32:03Z",
+      "summary": "We prove that the bilinear multipliers with symbols singular along a line in the class of Muscalu, Tao and Thiele, including the bilinear Hilbert transforms, map $L^{p_1}(\\mathbb R)\\times L^{p_2}(\\mathbb R)$ into $L^p(\\mathbb R)$ with bounds independent of the line, in the full open range \\[1<p_1,p_2<\\infty, \\qquad \\frac1p=\\frac1{p_1}+\\frac1{p_2}<\\frac32,\\] provided that the line degenerates in the coordinate of one of the two inputs. In particular, this recovers the specific case of the bilinear Hilbert transforms due to Uraltsev and Warchalski. The proof combines the phase plane analysis of Muscalu, Tao and Thiele with a multi-frequency Calderón--Zygmund decomposition of the input below $L^2$, by Gabor projections onto the frequency bands of the trees. Its errors are controlled by a spatial separation, which grows as the sizes of the trees decrease, and by a Cotlar estimate for the truncations of a single tree sum.",
+      "title": "Uniform bounds for bilinear multipliers singular along a line",
+      "url": "https://arxiv.org/abs/2612.45017",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.45016",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-28T15:31:51Z",
+      "summary": "It is known that QS4 is a modal companion of QInt, while the question of whether QGrz is a modal companion of QInt remains open. Recently, G. Bezhanishvili and M. Khan showed that the monadic modal logic MGrz axiomatizes the one-variable fragment of QGrz, and that the Gödel translation embeds the one-variable fragment of QInt into MGrz faithfully; thus, the one-variable fragment of QGrz is a modal companion of the one-variable fragment of QInt. They also noted that completeness of QInt with respect to Noetherian Kripke bundles would allow progress on the question of whether QGrz is a modal companion of QInt, but the question of such completeness remains open. The main result of this paper is a proof that QInt is not complete with respect to the class of Noetherian Kripke bundles, already in the $\\{\\vee,\\bot\\}$-free language with two individual variables, three unary predicate letters, and one binary predicate letter; the proof gives explicit examples of formulas of quantifier depth two. Some related questions are discussed along the way.",
+      "title": "Incompleteness of intuitionistic predicate logic with respect to Kripke bundles over Noetherian frames",
+      "url": "https://arxiv.org/abs/2612.45016",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.45007",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-28T15:25:58Z",
+      "summary": "We consider an abstract parabolic problem with time-independent coefficients formulated in a Gelfand triple of finite-dimensional spaces. We propose a fully discrete algorithm for the fast and efficient numerical approximation of this problem, relying on two main tools: (i) a reduced-basis compression computed using the Laplace transform and (ii) an optimal-adaptive Radau IIA time-stepping scheme. Before performing the time discretization, we construct a tailored finite-dimensional approximation space from samples of the Laplace-domain counterpart of the time evolution problem, which are then compressed to obtain a suitable reduced space. Once this space has been computed, we discretize the resulting reduced system in time using the aforementioned Radau IIA scheme on a time mesh whose refinement is steered by a provably optimal adaptive algorithm. A first contribution of this work is to prove that reduced-basis compression of the solution manifold based on Laplace-domain samples yields discretization-independent exponential convergence rates, thereby improving existing results. Building on this result, we derive a fully discrete error estimate that accounts for the dimension of the reduced space, the number of Laplace-domain samples used to construct it, and the error contributions arising from the adaptively refined time discretization. Finally, we present numerical experiments supporting our theoretical findings and illustrating the advantages of the proposed method over standard discretization schemes in terms of accuracy and computational speed-up.",
+      "title": "A fully discrete method for the fast solution of parabolic problems using model order reduction and the Laplace transform",
+      "url": "https://arxiv.org/abs/2612.45007",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.44992",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-28T15:12:58Z",
+      "summary": "In this article, we determine the order of the best constant in the classical reverse Littlewood--Paley inequality for dyadic Fourier projections. Let $S^Δ$ be the square function corresponding to the intervals $[2^j,2^{j+1})$ and their reflections, $j\\in\\mathbb Z$. We prove that $$ \\sup_{0\\ne f\\in L^p(\\mathbb R)}\\frac{\\|f\\|_p}{\\|S^Δf\\|_p} \\simeq\\sqrt{p\\log\\log p},\\qquad p\\to\\infty . $$ This disproves the $O(\\sqrt p)$ conjecture of Pichorides (1990) and answers Problem~13 of Quanhua Xu. On the circle, we construct a single analytic function $F$ of mean zero with $\\|S^ΔF\\|_\\infty\\leq1$ and $\\|F\\|_p\\simeq\\sqrt{p\\log\\log p}$ as $p\\to\\infty$. For the upper bound we prove a sharp weighted $L^2$ inequality for finite sums $\\sum_j F_j$ of Schwartz functions with Fourier supports in $2^jE$ for a fixed annulus $E$ about zero. To replace the weight by its local averages, we impose zeros on the localized summands at points depending on the weight, keeping their Fourier supports away from the origin. For any $1<a<b<2$, the lower bound on $\\mathbb R$ holds even for Schwartz functions with Fourier support in $\\bigcup_{j\\in\\mathbb Z}(a2^j,b2^j)$. Thus we may smooth the cutoffs near the endpoints of the dyadic intervals. We construct a smooth multiplier whose dyadic dilates sum to one. For this same multiplier the best reverse constant has order $\\sqrt{p\\log\\log p}$ for dyadic dilations and $\\sqrt p$ for continuous dilations.",
+      "title": "Sharp reverse Littlewood--Paley inequalities for dyadic Fourier projections",
+      "url": "https://arxiv.org/abs/2612.44992",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.44843",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-24T05:51:07Z",
-      "summary": "Let $X$ be a finite-dimensional $\\mathbb Z\\times G$-graded vector space over a field of characteristic zero, where $G$ is an abelian group with a commutation factor. We prove that the Fourier transform identifies the polynomial polyvector algebras on $X$ and its shifted dual $X^\\vee[1]$ as color Batalin-Vilkovisky algebras. The Fourier transform also identifies the quantum BV complexes associated with corresponding solutions of the quantum master equation. This isomorphism preserves the $u$-adic filtrations and hence induces an isomorphism of the associated spectral sequences.",
-      "title": "Fourier transform of color Batalin-Vilkovisky algebras",
-      "url": "https://arxiv.org/abs/2612.40374",
+      "published": "2026-12-28T13:36:27Z",
+      "summary": "Let $Q$ be an acyclic valued quiver. We prove that the algebra generated by all quantum cluster characters is exactly the corresponding specialized quantum cluster algebra.",
+      "title": "A note on quantum cluster characters for acyclic valued quivers",
+      "url": "https://arxiv.org/abs/2612.44843",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.44842",
+      "categories": [
+        "math.LO"
+      ],
+      "published": "2026-12-28T13:34:07Z",
+      "summary": "Medvedev logic is structurally complete and has the disjunction property. Prucnal proved that every intermediate logic with these two properties is contained in Medvedev logic. We show that the inclusion can be strict. This settles the Friedman uniqueness problem for intermediate logics. Our Statement of AI Use describes how we worked with AI to find the proof and links to our research archive.",
+      "title": "Medvedev Logic Is Not the Unique Structurally Complete Intermediate Logic with the Disjunction Property",
+      "url": "https://arxiv.org/abs/2612.44842",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.44810",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-28T13:03:19Z",
+      "summary": "We investigate structural properties of hyper incidence algebras, an associative higher-dimensional generalization of the classical incidence algebra. We first describe their units and idempotents, obtaining analogues of classical results for incidence algebras. We then characterize derivations and automorphisms of hyper incidence algebras of order three. In the case where every interval of the poset is a chain, our descriptions yield explicit direct-sum and direct-product decompositions of the spaces of additive derivations and groups of multiplicative automorphisms, respectively.",
+      "title": "Hyper incidence algebras",
+      "url": "https://arxiv.org/abs/2612.44810",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.44406",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-28T07:32:57Z",
+      "summary": "Developing on a notion of quantum sets, called ortho-sets, a version of Gelfand spectra for $C^*$-algebras is introduced and studied in this article. Let $A$ be a unital (complex) $C^*$-algebra. Denote by $max(A)$ the set of all maximal left ideals of $A$. We consider a Zariski type ``semi-topology'' $J^A$ on $max(A)$, whose ``closed subsets'' are of the form $$\\{P\\in max(A): S\\subseteq P \\},$$ where $S\\subseteq A$. The $C^*$-algebra structure on $A$ induces a binary relation $\\not\\simeq$ on $max(A)$, turning $max(A)$ into an ortho-set. We call $$(max(A), J^A, \\not\\simeq)$$ the \\emph{Gelfand spectrum} of $A$. By considering ``quantum functions'' defined in a similar way as those in \\cite{Ng} that are continuous with respects to $J^A$, we introduce a Gelfand transform for $A$. When $n\\in \\mathbb{N}\\setminus \\{1,2\\}$ and $A$ either is $n$-homogeneous, or equals $\\mathbb{M}_{n}(B)$ for an arbitrary $C^*$-algebra $B$, we construct from the Gelfand spectrum of $A$, a unital real $C^*$-algebra, and show, via the Gelfand transform, that this algebra is real linear $^*$-isomorphic to $A$. The same is true for inductive limits of direct sums of algebras of the form as in (1) or (2) above. If $A$ and $B$ are unital $C^*$-algebras, and $α:max{A}\\to max{A}$ is a Gelfand spectrum preserving bijection such that either $A$ is prime and has no $2$-dimensional irreducible $^*$-representation, or both $A$ and $B$ are inductive limits of direct sums of $C^*$-algebras of the form as in (1) or (2), then there exists a real linear $^*$-isomorphism $Ψ:A\\to B$ compatible with $α$. As a consequence, the Gelfand spectra is a complete invariant, up to real linear $^*$-isomorphisms, for all simple unital $C^*$-algebras, all unital $C^*$-algebras of the form $\\mathbb{M}_{n}(B)$ for $n\\geq 3$ and most AH-algebras.",
+      "title": "Non-commutative spectral theory for $C^*$-algebras",
+      "url": "https://arxiv.org/abs/2612.44406",
       "version": 1
     }
   ],

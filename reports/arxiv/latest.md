@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-24 | [2N-storage Runge-Kutta methods: Relation to commutator-free Lie group methods at any order](https://arxiv.org/abs/2612.41414) | math.NA |
-| 2026-12-24 | [Possibilities and Actuality](https://arxiv.org/abs/2612.41398) | math.LO |
-| 2026-12-24 | [A criterion for the concentration of zeros of orthogonal polynomials on the unit circle, and random Verblunsky coefficients](https://arxiv.org/abs/2612.41390) | math.CA |
-| 2026-12-24 | [A Linear Upper Bound in Paz's Length Conjecture](https://arxiv.org/abs/2612.41381) | math.RA |
-| 2026-12-24 | [Sharpness of Uchiyama's lemma and its harmonic analogue](https://arxiv.org/abs/2612.41378) | math.CA |
-| 2026-12-24 | [A stabilized empirical interpolation method](https://arxiv.org/abs/2612.41339) | math.NA |
-| 2026-12-24 | [Sharp $L^{2+2/s}$ square function estimates for the parabola with $s$-dimensional fractal directions](https://arxiv.org/abs/2612.41328) | math.CA |
-| 2026-12-24 | [The Epistemic Representation Principle](https://arxiv.org/abs/2612.41186) | math.LO |
-| 2026-12-24 | [Pseudo-minimax and pseudo-finitely generated abelian groups](https://arxiv.org/abs/2612.41135) | math.LO |
-| 2026-12-24 | [Determinacy and Epistemic Game Theory](https://arxiv.org/abs/2612.41107) | math.LO |
+| 2026-12-28 | [Singular Jónsson cardinals from an extendible cardinal](https://arxiv.org/abs/2612.45374) | math.LO |
+| 2026-12-28 | [Order-optimal recovery of derivatives on the half-line from noisy function values in Sobolev-Laguerre classes](https://arxiv.org/abs/2612.45338) | math.NA |
+| 2026-12-28 | [Mean-field feedback control on N-agent swarms: long-time local stabilization guarantees](https://arxiv.org/abs/2612.45336) | math.NA |
+| 2026-12-28 | [Lattice-Theoretic Bonds: Functional Normalization and Image Factorization](https://arxiv.org/abs/2612.45282) | math.RA |
+| 2026-12-28 | [Almost Lie ring theory](https://arxiv.org/abs/2612.45272) | math.LO |
+| 2026-12-28 | [Nine points, the area of triangles and the Okubo product on $E_8$](https://arxiv.org/abs/2612.45207) | math.RA |
+| 2026-12-28 | [Regime-Adaptive Tensor Methods under Gradient-Dependent Higher-Order Smoothness](https://arxiv.org/abs/2612.45170) | math.NA |
+| 2026-12-28 | [A posteriori certification of homotopy paths](https://arxiv.org/abs/2612.45168) | math.NA |
+| 2026-12-28 | [An Exposition on Stein's $L^p$ Inequality for the Vector of Riesz Transforms](https://arxiv.org/abs/2612.45083) | math.CA |
+| 2026-12-28 | [Ramanujan's Unclosed Asymptotic Expansion and Exact $5$-adic Valuations](https://arxiv.org/abs/2612.45064) | math.CA |
 
 ## Methodology
 
