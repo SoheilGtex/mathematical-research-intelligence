@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-29 | [Stability at the free-space limit of FDTD schemes for the wave equation on arbitrary staircased domains](https://arxiv.org/abs/2612.47179) | math.NA |
-| 2026-12-29 | [Long-time weak convergence and invariant measure approximation for the stochastic Cahn--Hilliard equation in dimensions $d\\le 3$](https://arxiv.org/abs/2612.47165) | math.NA |
-| 2026-12-29 | [Scalar Orthogonal Polynomials for Adjacent Macdonald-Product Weights: Composition Orthogonality and Structural Properties](https://arxiv.org/abs/2612.47150) | math.CA |
-| 2026-12-29 | [Rota--Baxter operators and the Yang--Baxter equation on nilpotent groups](https://arxiv.org/abs/2612.47125) | math.RA |
-| 2026-12-29 | [$A_\\infty$ and sharp off-diagonal extrapolation for matrix weights](https://arxiv.org/abs/2612.47117) | math.CA |
-| 2026-12-29 | [PACL for compact single-step DG methods, II: Fully discrete multi-entropy stability for hyperbolic conservation laws](https://arxiv.org/abs/2612.47075) | math.NA |
-| 2026-12-29 | [Convergence of Multigrid Methods in $L^p$- and $W^{1,p}$-norms](https://arxiv.org/abs/2612.47065) | math.NA |
-| 2026-12-29 | [Pasch-closed triple systems: spectral rigidity and the Hsiang identity](https://arxiv.org/abs/2612.47001) | math.RA |
-| 2026-12-29 | [Sharp Fourier decay of fractal measures on space curves in $\\mathbb{R}^d$](https://arxiv.org/abs/2612.46961) | math.CA |
-| 2026-12-29 | [Regularization of backward parabolic equations in Banach spaces by a quasi-reversibility method](https://arxiv.org/abs/2612.46946) | math.NA |
+| 2026-12-30 | [The Borel monadic theory of the binary tree is undecidable](https://arxiv.org/abs/2612.49160) | math.LO |
+| 2026-12-30 | [The John-Nirenberg inequality is dimension-free](https://arxiv.org/abs/2612.49131) | math.CA |
+| 2026-12-30 | [How much set theory does a model of mathematics require?](https://arxiv.org/abs/2612.49117) | math.LO |
+| 2026-12-30 | [Provably stable open boundaries for shallow water flows over variable bathymetry](https://arxiv.org/abs/2612.49097) | math.NA |
+| 2026-12-30 | [Small-time local controllability of nonlinear ODEs](https://arxiv.org/abs/2612.49070) | math.RA |
+| 2026-12-30 | [Lie and weak identities of polynomial vector fields on the line](https://arxiv.org/abs/2612.49046) | math.RA |
+| 2026-12-30 | [Effective detection of stably permutation modules over finite groups](https://arxiv.org/abs/2612.49039) | math.RA |
+| 2026-12-30 | [Boolean compactness](https://arxiv.org/abs/2612.49004) | math.LO |
+| 2026-12-30 | [GLP, proof theoretically](https://arxiv.org/abs/2612.49001) | math.LO |
+| 2026-12-30 | [Shape optimization of waveguide junctions with Boundary Integral Neural Networks](https://arxiv.org/abs/2612.49000) | math.NA |
 
 ## Methodology
 
