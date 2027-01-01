@@ -1,223 +1,213 @@
 {
   "papers": [
     {
-      "arxiv_id": "2612.49160",
+      "arxiv_id": "2612.51187",
       "categories": [
-        "math.LO"
+        "math.LO",
+        "math.RA"
       ],
-      "published": "2026-12-30T18:59:57Z",
-      "summary": "The monadic theory of $2^{\\leω}$ with quantification restricted to Borel sets, or even to Boolean combinations of $F_σ$ sets, is undecidable. Using games to locally define unboundedness, we encode forcing names of natural numbers vertically. Additionally, although finite memory determinacy fails in general, we extend it to a broader class of prioritized Borel games.",
-      "title": "The Borel monadic theory of the binary tree is undecidable",
-      "url": "https://arxiv.org/abs/2612.49160",
+      "published": "2026-12-31T18:57:49Z",
+      "summary": "Let $A=k\\tilde A_{p,q}$ be the path algebra of an acyclic Euclidean quiver of type $\\tilde A_{p,q}$ with one source and one sink over an algebraically closed field $k$, where $p\\ge q\\ge1$. On indecomposable pure-injective right $A$-modules $E\\in\\Zg(A)$, compare two conditions. The Zimmermann--Huisgen condition $(\\mathrm{ZH})$ says that $E$ satisfies the DCC on one-variable pp-definable subgroups; by the Zimmermann--Huisgen theorem this is equivalent to $Σ$-pure-injectivity. The hammock descent condition $(\\mathrm{H})$ says that for every infinite path $C_0\\to C_1\\to\\cdots$ of irreducible morphisms between indecomposable finite dimensional modules, the chain $\\Hom_A(C_0,E)\\supseteq\\im(f_1^*)\\supseteq\\im((f_2f_1)^*)\\supseteq\\cdots$ stabilizes. The implication $(\\mathrm{ZH})\\Rightarrow(\\mathrm{H})$ holds over every finite dimensional algebra. We prove that its converse holds over $A$ iff $q=1$. If $q=1$, for each interior tube $T_λ$ ($λ\\in k^\\times$) an explicit infinite path of perturbed irreducibles in the preprojective component has cokernels sweeping out $T_λ$, while an analogous East/North-spine argument handles the boundary tubes $T_0,T_\\infty$; hence every adic module (boundary or interior) fails $(\\mathrm{H})$, so $(\\mathrm{H})\\Leftrightarrow(\\mathrm{ZH})$ on $\\Zg(A)$. If $p,q\\ge2$, every arrow $X\\to Y$ in the preprojective AR quiver satisfies $\\dim_k\\Hom_A(X,Y)=1$, and every cokernel of a preprojective path lies in $T_0\\cup T_\\infty$; hence every interior adic $A_\\infty^λ$ ($λ\\in k^\\times$) satisfies $(\\mathrm{H})$ but fails $(\\mathrm{ZH})$. The Kronecker algebra $k(1\\rightrightarrows2)$ is the boundary case $p=q=1$. Thus $(\\mathrm{H})$ detects $Σ$-pure-injectivity on $\\Zg(A)$ iff $q=1$.",
+      "title": "Hammock descent and the crown dichotomy for $Σ$-pure-injectivity over tame hereditary string algebras",
+      "url": "https://arxiv.org/abs/2612.51187",
       "version": 1
     },
     {
-      "arxiv_id": "2612.49131",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-30T18:54:51Z",
-      "summary": "In 1961, John and Nirenberg proved a remarkable fact about functions of bounded mean oscillation: deviations from the mean on any hypercube have exponentially decaying tails, with a constant depending only on the dimension. This celebrated inequality has since become a basic tool in harmonic analysis, with applications in partial differential equations, signal recovery, image processing, and machine learning. In this note, we show that the constant in the John-Nirenberg inequality can be taken as an absolute constant, independent of the dimension. Our proof is based on answering a geometric question on the hypercube posed by Cwikel, Sagher and Shvartsman in the affirmative.",
-      "title": "The John-Nirenberg inequality is dimension-free",
-      "url": "https://arxiv.org/abs/2612.49131",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.49117",
-      "categories": [
-        "math.LO"
-      ],
-      "published": "2026-12-30T18:51:36Z",
-      "summary": "Which axioms suffice for a set to interpret all parameter-free definitions whose values stabilize in the cumulative hierarchy? In ZFC let $u$ be the first height realizing all eventual sentences and $s$ their least common stabilization height. We sharpen Väänänen's comparison $\\ell_2<c_2$ to $\\ell_2<u<c_2<s$, where $c_2$ is the first $Σ_2$-correct height and $\\ell_2$ and $s$ are respectively the Löwenheim and Hanf numbers of full second-order logic. One formula eventually defines $c_2$ and has a smaller ordinal as its unique value in $V_u$. Over a weak ranked base, elementary agreement for every naturally presented structure is equivalent to separation of disjoint classes of integers defined by $\\exists x\\,\\forall y$ over a subset-bounded matrix. Recognition of eventual truth and stabilizing definitions is equivalent to comprehension for these classes. Some level contains all eventual values if and only if, for each such predicate, one ordinal bounds the rank of a witness for every true integer instance. Over the respective ranked bases the least sufficient ordinary schemes are $Σ_3$-Separation for an abstract realization and $Π_2$-Collection for a well-founded one. A countable transitive countermodel admits ordinary $Π_2$-Collection with parameters on exactly its internally countable domains. We also determine the Collection and Replacement bounds for obtaining higher levels that recognize the eventual codes, and compare the consistency strengths of requiring finitely many, a sequence, or unboundedly many such levels.",
-      "title": "How much set theory does a model of mathematics require?",
-      "url": "https://arxiv.org/abs/2612.49117",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.49097",
+      "arxiv_id": "2612.51109",
       "categories": [
         "math.NA"
       ],
-      "published": "2026-12-30T18:44:57Z",
-      "summary": "We construct numerical boundary flux functions for the two-dimensional shallow water equations with a variable bottom topography that provably bound the boundary contribution to the total energy, which is the mathematical entropy, by external data in every flow regime. In the spirit of Roe, the fluxes are built from characteristic variables and the signs of the flux Jacobian eigenvalues. Here, however, the characteristic variables are nonlinear and derived from an energy analysis of the full nonlinear equations. This analysis yields a one-parameter family of boundary matrices, and the free parameter is fixed by requiring congruence to the diagonal matrix of eigenvalues. The bottom topography then enters the characteristic variables through the total water height and a solution dependent scaling. We derive explicit fluxes for subcritical and supercritical inflow and outflow that are consistent, reduce to known versions in the absence of a bottom topography, and can be used in any discretization that weakly imposes boundary conditions through a numerical flux. In numerical experiments with a high-order discontinuous Galerkin spectral element method, the fluxes remain stable on curved boundaries and in long-time simulations for which standard boundary treatments can crash, as well as when a moving shoreline crosses an open boundary. We also show that the bound restricts the reference level of the bottom topography, e.g., when heights are measured from the mean sea level, and give a simple remedy.",
-      "title": "Provably stable open boundaries for shallow water flows over variable bathymetry",
-      "url": "https://arxiv.org/abs/2612.49097",
+      "published": "2026-12-31T18:38:39Z",
+      "summary": "We present an efficient parallel implementation of the Internodes method for the numerical solution of PDEs on computational domains split into two subdomains with non-conforming interfaces. The coupling between the two subdomains is enforced through local interpolation operators that transfer solution traces and flux information across non-matching meshes, yielding a block system solved via a preconditioned Schur complement approach. The performance of this implementation is assessed on 3D reaction-diffusion problems in different geometrical configurations, including hybrid discretizations. The implementation is built upon the deal.II library and embeds life-x components, and supports both non-conforming discretization and geometry. Numerical results confirm the expected convergence properties of the method and show the robustness of the preconditioned Schur complement solver. Strong-scaling experiments demonstrate good parallel efficiency up to 768 MPI processes on problems with up to 19 million degrees of freedom.",
+      "title": "A Parallel Implementation of the INTERNODES Method for Non-Conforming Interface Coupling: Accuracy and Scalability Analysis",
+      "url": "https://arxiv.org/abs/2612.51109",
       "version": 1
     },
     {
-      "arxiv_id": "2612.49070",
+      "arxiv_id": "2612.51102",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-31T18:36:06Z",
+      "summary": "Since the advent of computational mathematics, matrix--vector multiplication, the solution of linear systems, random number generation, and Fourier transforms are standard building blocks of numerical algorithms. Given the recent advances of large language models, we propose to treat mathematical reasoning itself as a computational primitive. In deductive numerics, an algorithm draws on its input and intermediate results to formulate and prove mathematical statements at run time. It can use these proofs to certify error bounds, decide which branch to take, or simplify the remaining problem. We demonstrate theoretically and empirically, that deductive numerics can achieve significant speed ups over classical numerical algorithms.",
+      "title": "Deductive Numerics: Mathematical Reasoning as a Computational Resource",
+      "url": "https://arxiv.org/abs/2612.51102",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.51059",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-30T18:38:37Z",
-      "summary": "This manuscript concerns the small-time local controllability of nonlinear ordinary differential equations: when can the state of a system be steered, in arbitrarily short time, from an equilibrium to any nearby state, using a small control? We focus on systems whose linearization is not controllable, so that controllability is determined by nonlinear effects. Such effects can recover the directions missed by the linearization, but can also produce one-sided drifts which obstruct controllability. Which effect prevails may depend on the norm in which the control is required to be small. We encode these effects by formal Lie brackets, organized in bases which separate the good brackets, generating two-sided motions, from the bad ones, which may cause drifts. We then derive expansions of the state in such bases, and compare their competing terms through interpolation inequalities. Both necessary conditions, identifying the obstructions, and sufficient conditions for controllability follow from this approach. This text is the author's habilitation thesis. It is written both as a survey of ten papers and as an introduction to the subject for newcomers. It presents these results within a single framework, restating earlier obstructions in the more recent language of factor-parity Hall sets, illustrates them on elementary examples, explains the main ideas of the proofs, and relates them to classical conditions. An application to numerical splitting methods is also discussed.",
-      "title": "Small-time local controllability of nonlinear ODEs",
-      "url": "https://arxiv.org/abs/2612.49070",
+      "published": "2026-12-31T18:16:57Z",
+      "summary": "Seeking to extend the domain of applicability of Vogel's universality theory, we define and study the class of representations ``which to adjoint are what spinors are to vectors''. Turns out the irreducible decompositions of such representations have a very special form: they contain just one type of irreducible component, but with exponentially large multiplicity. We explain these properties by universality--related methods.",
+      "title": "Spinor-of-adjoint representations in Vogel's theory",
+      "url": "https://arxiv.org/abs/2612.51059",
       "version": 1
     },
     {
-      "arxiv_id": "2612.49046",
+      "arxiv_id": "2612.51010",
       "categories": [
-        "math.RA"
+        "math.NA"
       ],
-      "published": "2026-12-30T18:27:57Z",
-      "summary": "We prove that, in characteristic zero, all Lie identities of the Lie algebra $W_1$ of polynomial vector fields on the line follow from the standard identity of degree five, settling a conjecture of Kirillov, Ovsienko and Udalova and of Razmyslov. We also prove that all weak identities of $W_1$ in the first Weyl algebra $A_1$ follow from the associative standard identity of degree three. Our proofs use the integrability algebra of the free Lie algebra $L(X)$, a quadratic quotient of its symmetric algebra. The projective spectrum of this quotient parametrises the subalgebras of codimension one in $L(X)$. The intersection of all such subalgebras is precisely the ideal of Lie identities of $W_1$, which is also the nilradical of the integrability algebra. The intersection of the right ideals of $U(L(X))$ generated by these subalgebras is precisely the ideal of weak identities of $(A_1,W_1)$. Our methods yield a new proof of Molev's cocharacter formulas.",
-      "title": "Lie and weak identities of polynomial vector fields on the line",
-      "url": "https://arxiv.org/abs/2612.49046",
+      "published": "2026-12-31T17:56:54Z",
+      "summary": "Resolving local flow paths across a continental flood domain can require billions of grid cells. We present GeoSWE, an open-source model that solves the full shallow-water equations on graphics processing units (GPUs). GeoSWE packs a prescribed set of raster cells and a narrow border of neighboring cells into one-dimensional arrays. Compact offsets retain the connections between cells. This flat layout and the conventional dense raster use the same finite-volume scheme. We separate the effects of implementation and domain selection in a standing-tide benchmark of Pinellas County, Florida, at 3 m resolution. On the same 214.4 million cells, the optimized flat implementation is 1.50 times faster per step than the dense implementation on one GPU. The root-mean-square difference in maximum depth is below 0.01 cm. Retaining 59 % of the cells gives a further speedup of 1.54, with a root-mean-square difference of about 1 cm on land. Of the four models tested, GeoSWE with this restricted domain uses the least memory per GPU and takes the least time per step. Despite close agreement on flood extent, the models differ in their ability to reproduce steady sheet flow on a slope, where GeoSWE's mean absolute relative depth error is below 1 %. We use radar rainfall and observed coastal water levels to simulate 72 h of Hurricane Helene (2024) over Pinellas County at 3 m, Florida at 10 m, and the conterminous United States at 30 m. The two larger runs use about 50 bytes of GPU memory per active cell. In the continental capacity test, one eight-GPU node completes the 72 h with 8.88 billion active cells in 8.9 h, including output. In separate synthetic tests, weak-scaling efficiency is about 99 % on 32 NVIDIA GPUs and 97 % on 1,024 AMD GPUs with 1.02 trillion cells.",
+      "title": "GeoSWE: memory-efficient multi-GPU flood simulation from county to continent with the full shallow-water equations",
+      "url": "https://arxiv.org/abs/2612.51010",
       "version": 1
     },
     {
-      "arxiv_id": "2612.49039",
-      "categories": [
-        "math.RA"
-      ],
-      "published": "2026-12-30T18:24:18Z",
-      "summary": "We give an effective procedure to decide whether a given module over a finite group, finitely generated and free as an abelian group, is stably permutation.",
-      "title": "Effective detection of stably permutation modules over finite groups",
-      "url": "https://arxiv.org/abs/2612.49039",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.49004",
+      "arxiv_id": "2612.50980",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-30T18:01:06Z",
-      "summary": "We say that a space $X$ in a cartesian closed category of topological spaces is boolean compact if the universal quantifier $2^X \\to 2$ is continuous, where $2$ is the two-point discrete space, $2^X$ is the exponential in the category, and the quantifier sends a continuous map $p \\colon X \\to 2$ to $1$ precisely when $p(x) = 1$ for every $x \\in X$. In the categories of sequential spaces, of quotients of countably based spaces, and of compactly generated Hausdorff spaces, we show that a space $X$ is boolean compact if and only if $2^X$ is discrete, and if and only if every partition of $X$ into open sets is finite, a condition equivalent to Staum's mild countable compactness. So boolean compactness depends only on the clopen sets of a space, and not on which of these categories is used. It is characterized by projections that map clopen sets to clopen sets, in analogy with the Kuratowski-Mrówka theorem. For Lindelöf totally separated spaces, we give conditions weaker than zero dimensionality under which boolean compactness coincides with compactness, and which hold for the closed subspaces of finite products of Kleene-Kreisel spaces. We also characterize the spaces $X$ for which the exponential $2^X$ exists in the category of all topological spaces, by a condition that reduces to local compactness for zero dimensional spaces. When the exponential exists, boolean compactness says that every open cover has a finite subfamily whose union meets every nonempty clopen set, which for zero dimensional spaces amounts to compactness. Our motivation comes from the theory of computation and constructive mathematics, and we outline how, in Johnstone's topological topos, boolean compactness characterizes the types for which it is decidable whether a decidable property of their elements holds everywhere.",
-      "title": "Boolean compactness",
-      "url": "https://arxiv.org/abs/2612.49004",
+      "published": "2026-12-31T17:41:43Z",
+      "summary": "In this expository paper, we give two proofs of Schanuel's conjecture for power series, first proved by Ax in 1971. Our starting point is the observation that the graph of the exponential function is a horizontal leaf for two different principal connections on $\\mathbb{A}^1\\times\\mathbb{G}_m$. Interchanging the projections changes the structure group from $\\mathbb{G}_m$ to $\\mathbb{G}_a$ while preserving the horizontal leaves. We show that the Ax--Schanuel theorem of Blázquez-Sanz, Casale, Freitag and Nagloo, even when restricted to trivial principal bundles with vector structure groups, yields both a proof of Schanuel's conjecture for power series and a proof of Ax's analytic intersection theorem. We also announce the two main results of a forthcoming joint paper with Jakub Gogolok, the Displacement Theorem and the Formal Orbit Theorem. Both hold in arbitrary characteristic. A consequence of the latter describes the local image of an algebraic variety in horizontal coordinates and yields our first proof of Ax's theorem for power series.",
+      "title": "The exponential connection and Schanuel's conjecture for power series",
+      "url": "https://arxiv.org/abs/2612.50980",
       "version": 1
     },
     {
-      "arxiv_id": "2612.49001",
+      "arxiv_id": "2612.50947",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-31T17:23:56Z",
+      "summary": "We bound the number $Λ_\\varepsilon(cA,B)$ of eigenvalues in the plunge region, the range between $\\varepsilon$ and $1-\\varepsilon$, of the Fourier concentration operator $P_{cA}\\mathcal F^{-1}P_B\\mathcal FP_{cA}$ when $B$ is a finite disjoint union of axis-parallel boxes. For admissible spatial sets, upper bounds of order $c^{d-1}$, times a spectral logarithm and a single second logarithm, are already known in the leading range. We ask how explicitly the constant can be computed from the geometry of the spatial set. When $A$ has a finite decomposition into recursive coordinate cells, which lie between the graphs of two functions that are Lipschitz in the maximum norm, we measure it by its slope $Λ$ and its number of cells $N$. For the standard simplex and the Euclidean ball the optimal slope is $d-1$: the simplex is a single cell, and a recursion on the dominant coordinate decomposes the ball, up to a null set, into at most $2^{d-1}d!$ cells, a number we do not claim to be minimal. Every bounded full-dimensional $C^1$ convex body in $\\mathbb R^3$ has finite decompositions of every slope greater than $2$, and $2$ is the infimum; whether it is attained for every such body remains open. An estimate for a single graph face, with absolute base constant $200$, turns a decomposition into the bound $Λ_\\varepsilon(cA,B)\\le KDR_A(cd_A+D)^{d-1}$ for all $c>0$ and $0<\\varepsilon<1/2$, where $D=\\ln(1/[\\varepsilon(1-\\varepsilon)])$, $d_A=\\operatorname{diam}A$, $R_A=1+\\log_{2,+}(cd_A/D)$, and $K$ depends only on $d$, $Λ$, $N$ and the side lengths of the boxes. We also prove a stability estimate, with a shifted spectral threshold, for changes of the spatial set at a fixed frequency set. For spatial sets with finite boundary content we recover the known rate in the leading range by a Whitney argument whose constant is explicit up to a tube constant at finite scales.",
+      "title": "Sharp coordinate decompositions and explicit Fourier concentration bounds",
+      "url": "https://arxiv.org/abs/2612.50947",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.50911",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-31T17:05:53Z",
+      "summary": "Delay-coordinate methods enable the prediction of a measurement of a dynamical system from a sequence of past measurements without requiring access to its internal state. Their theoretical foundation lies in embedding theorems that establish an equivalent representation of the dynamics in delay coordinates. In this work, we derive error bounds for kernel-based approximation of these dynamics constructed solely from measurement data. Our analysis leverages the fact that the delay vectors lie on a lower-dimensional submanifold in the embedding space and that kernel interpolation of the delay-embedded system is equivalent to kernel interpolation on the state domain using a pullback kernel. We show that the native space of the pullback kernel is a Sobolev space on the state domain, whose order is the Sobolev order of the kernel reduced by half the codimension of this submanifold. Combined with existing sampling inequalities, this yields uniform bounds for the one-step error in terms of the fill distance of the states and of the delay vectors. By formulating the approximation problem on the embedded state domain, we obtain bounds in which the fill distance scales with the intrinsic dimension of the state space, independently of the number of delays. We further derive multi-step error bounds as well as bounds for the reconstruction of the state. We illustrate these findings with numerical experiments for the chaotic Hénon map, the Duffing oscillator, and the Lorenz 63 system.",
+      "title": "Error bounds for kernel interpolation in delay coordinates",
+      "url": "https://arxiv.org/abs/2612.50911",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.50886",
+      "categories": [
+        "math.NA"
+      ],
+      "published": "2026-12-31T16:54:28Z",
+      "summary": "We establish a quantitative mean field limit for the Random Batch Method (RBM) applied to the vortex model on the whole space with positive viscosity and the singular Biot--Savart kernel, where $N$ vortices are randomly partitioned into batches of fixed size at intervals of length $τ$ and evolve continuously within each batch. Conditioning the joint law on the sequence of random partitions, we prove that its expected normalized relative entropy with respect to the tensorized vorticity law is of order $O(N^{-1}+τ)$ on any finite time interval. To handle the singular kernel, we first derive a relative entropy inequality conditionally on a fixed partition history, exploiting the antisymmetry of the Biot--Savart kernel and logarithmic derivative estimates for the vorticity to compensate for the singularity. To control the additional error introduced by the RBM, we combine a relative entropy estimate for a single batch with the Hellinger inequality and synchronous coupling.",
+      "title": "Mean field error estimates for the random batch method with singular Biot--Savart interactions",
+      "url": "https://arxiv.org/abs/2612.50886",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.50806",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-31T16:20:22Z",
+      "summary": "We prove three conjectures of Sokal and answer a question of Eremenko and Ostrovskii. For $0<|q|\\le1$, $q\\ne1$, the zeros $x_k(q)$ of the deformed exponential are simple and satisfy $|x_k(q)|<|q| |x_{k+1}(q)|$ for $k\\ge1$. The normalized zeros $-q^{k-1}x_k(q)/k$ extend holomorphically to $|q|<1$. We give two-sided bounds for their positive Taylor coefficients $a_{k,n}$ in terms of $k$, $n$ and the divisor sum $σ_1(n)$. For fixed $k$ the coefficients converge to $1/(ke)$ with square-summable errors.",
+      "title": "Zeros of the Deformed Exponential and Conjectures of Sokal",
+      "url": "https://arxiv.org/abs/2612.50806",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.50774",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-31T15:59:54Z",
+      "summary": "When do two touching phases separate, and where does the resulting zero phase concentrate? We answer these questions for a three-dimensional Bernoulli energy with an angularly dependent phase cost and planar boundary values. The sharp trace Hardy constant is the exact threshold for separation: the plane is the unique minimizer even at criticality, whereas every supercritical minimizer has a zero phase of positive volume. Just above threshold, the energy gain and the zero-phase volume are comparable to $e^{-3π/κ}$ and $e^{-3π/(2κ)}$, respectively, where the spectral frequency $κ$ is of the order of the square root of the distance to threshold. The normalized weighted volume extends over exponentially separated radii; in a rescaled logarithmic coordinate its distribution converges in total variation to the density $(2/π)\\sin^2τ$ on $[0,π]$. Magnifying the innermost scale along subsequences produces nonplanar global minimizers at the critical parameter, with a nonvanishing logarithmic correction at infinity. The proofs connect a hemispherical Robin eigenvalue, a nonlinear calibration and Sobolev slicing, without assuming symmetry or a graphical free boundary.",
+      "title": "The Hardy threshold for Bernoulli phase opening",
+      "url": "https://arxiv.org/abs/2612.50774",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.50744",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-30T18:00:09Z",
-      "summary": "We introduce Gentzen-style sequent calculi for Japaridze's Logic GLP and prove its analyticity via syntactic methods. This establishes a good syntactic base to obtain proofs of multiple properties of GLP proof-theoretically. In particular, we give a new proof of the decidability of GLP with an analysis of its complexity, a new Solovay-style proof of the arithmetical completeness of GLP and a new proof of the uniform interpolation of GLP. Since the syntactic study of GLP is better behaved than its Kripke semantics, we will not need to use any sublogic of GLP that is Kripke complete and instead the proofs will be directly derived from the GLP calculi we introduce.",
-      "title": "GLP, proof theoretically",
-      "url": "https://arxiv.org/abs/2612.49001",
+      "published": "2026-12-31T15:47:35Z",
+      "summary": "We announce a convex model theorem for approximate groups and sketch the proofs. Suppose $A$ is a $K$-approximate group and admits a finitely additive invariant measure. We show that for every accuracy $θ$, there are a symmetric $K^C$-approximate group $A'$ which is a subset of $A^C$ and an approximate homomorphism with error $θ$, \\[ \\varphi:A'\\to \\mathscr{K}\\ltimes\\mathbb R^n,\\qquad n\\le\\log_2K, \\] where $\\mathscr K$ is a compact connected Lie group which acts on $\\mathbb R^n$ by rotations, and a tube $\\mathscr T$ in $\\mathscr K$ with a convex cross section, such that the image of $A'$ is the product of $\\mathscr T$ and the unit ball of $\\mathbb R^n$. For fixed $θ$, a quasipolynomial number of translates of $A'$ covers $A$. The bound $\\log_2K$ is sharp. In particular, this applies to finite approximate groups and to approximate identity neighborhoods in all unimodular locally compact groups. As applications, we obtain a uniform structure theorem for finite approximate groups and for open and precompact approximate groups, with the sharp rank and quasipolynomial bounds.",
+      "title": "Convex models and quantitative structures of approximate groups",
+      "url": "https://arxiv.org/abs/2612.50744",
       "version": 1
     },
     {
-      "arxiv_id": "2612.49000",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-30T18:00:01Z",
-      "summary": "We consider time-harmonic scattering of a guided mode at a two-dimensional junction connecting two semi-infinite waveguides with Dirichlet walls. The problem is reduced to the bounded junction by exact Dirichlet-to-Neumann (DtN) operators on the ports and recast as a direct boundary integral equation, whose unknown Cauchy data are represented by a Boundary Integral Neural Network (BINN) trained on the residual of the collocated equation. Our goal is to optimize the shape of the junction such that the transmitted energy is maximal. The walls are parametrized by Non-Uniform Rational B-Spline (NURBS) curves with $C^1$ coupling to the guides, and we propose a BINN-based shape optimization: a trust-region method with a BINN that receives the shape parameters and the wave number as additional inputs and serves as a differentiable surrogate of the transmission, followed near the optimum by a trust-region quasi-Newton method with shape gradients from a forward and an adjoint BINN. The first phase explores the design space non-locally, the second refines the design locally with the accuracy of a BINN trained for a single shape. In numerical studies, the BINN accurately reproduces boundary element solutions, including those of strongly reflecting junctions. For a sharp S-bend, the optimization with a broadband objective and a bending-energy penalty yields a smooth junction that transmits almost all of the incident energy over the design band and coincides with the design of an adjoint-based optimization with a boundary element method.",
-      "title": "Shape optimization of waveguide junctions with Boundary Integral Neural Networks",
-      "url": "https://arxiv.org/abs/2612.49000",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.48960",
+      "arxiv_id": "2612.50667",
       "categories": [
         "math.RA"
       ],
-      "published": "2026-12-30T17:45:26Z",
-      "summary": "We study finite-dimensional Lie algebras that are unions of the automorphic images of a proper subalgebra and introduce the covering dimension as the minimum dimension of such a subalgebra. We establish bounds involving invariant chains and nilpotency classes. Using alternating bilinear maps, we characterize covering subalgebras in class-two nilpotent Lie algebras and determine covering dimensions for Heisenberg and free class-two Lie algebras. In higher classes, the covering dimension depends on the base field, and certain equality cases in class three are related to quadratic field extensions. We also characterize coverings of semisimple Lie algebras under suitable field hypotheses. Moreover, automorphism lifting in Schur covers leads to bounds involving capability and the module structure of the Schur multiplier. Over finite prime fields, we develop exact orbit-enumeration algorithms, establish their correctness, and analyze their complexity. Independent GAP and Python implementations agree on common inputs, revealing inequivalent minimum-dimensional covering subalgebras and illustrating the sharpness of module-theoretic bounds for selected Schur covers.",
-      "title": "Structural and computational aspects of automorphic coverings of Lie algebras",
-      "url": "https://arxiv.org/abs/2612.48960",
+      "published": "2026-12-31T15:12:07Z",
+      "summary": "If $λ$ is a central indeterminate, $\\mathcal{S}$ a commutative subalgebra of an associative algebra $\\mathcal{A}$ over the rationals $\\mathbb{Q}$, $x_1,\\ldots,x_n\\in\\mathcal{A}$ mutually commuting elements such that the commutators $D_i = [-,x_i]$ restrict to derivations $\\mathcal{S}\\to\\mathcal{S}$, then for any $F_1,\\ldots,F_n,G\\in\\mathcal{S}$ $$ \\exp\\left(λ\\left(\\sum_{i=1}^n x_i F_i + G\\right)\\right) = \\left(\\sum_{s_1,\\ldots,s_n=0}^\\infty \\frac{x_1^{s_1}\\cdots x_n^{s_n}α_1^{s_1}\\cdotα_n^{s_n}}{s_1!\\cdots s_n!}\\right) C $$ holds in $\\mathcal{A}[[λ]]$, where $α_i = \\sum_{l=1}^\\infty \\frac{λ^l}{l!}\\left(\\sum_{j=1}^n F_j D_j\\right)^{l-1}F_i\\in\\mathcal{S}[[λ]]$ does not depend on $G$, and $C\\in\\mathcal{S}[[λ]]$ is invertible and depends explicitly on $F_1,\\ldots,F_n$ and $G$.",
+      "title": "Normal ordering of $\\exp\\left(λ(\\sum_i x_i F_i+G)\\right)$",
+      "url": "https://arxiv.org/abs/2612.50667",
       "version": 1
     },
     {
-      "arxiv_id": "2612.48941",
+      "arxiv_id": "2612.50613",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-31T14:45:16Z",
+      "summary": "We relate planar Kakeya averages to mixed norms of the Radon transform for arbitrary finite measures on directions. For each nonnegative $f\\in L^1+L^2$ there is a positive linear contraction $S_f$ on both spaces such that the centred tube averages of $S_f f$ dominate all translated tube averages of $f$ up to a factor $\\sqrt3$. The same choice works for every direction and width in a slope chart. We determine the sharp cost of centring in Lorentz spaces and give a positive matrix criterion for restricted Radon estimates on the scaling line. For $σ$-regular directions, $0<σ<1$, we determine which boundary estimates in Oberlin's planar range hold. At $p=1+σ$ and $r=p/(1-σ)$ the line transform maps $L^{p,1}$ to $L^p(μ;L^{r,p})$, with both Lorentz indices sharp. For regular probabilities with fixed growth constants the $p$-th power of this norm has order $1/(1-σ)^2$. We also identify the threshold for logarithmic refinements of critical growth and determine when estimates at separate widths control the maximal function.",
+      "title": "Planar Kakeya averages and restricted Radon transforms with general direction measures",
+      "url": "https://arxiv.org/abs/2612.50613",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.50612",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-31T14:44:39Z",
+      "summary": "We propose two definitions of matching pairs of anti-commutative products depending on permutations of the two products, one based on the Jacobi identity and the other one on the Leibniz identity, which are Lie analogues of $σ$-matching associative products. We show that together they give rise to only two different notions: matching and total compatibility. We then study matching, interchangeable and totally compatible products on a Lie algebra $L$, treating separately the cases where $L$ is centerless and where $L$ is perfect. Whenever an inclusion between two of these classes is strict, we find the smallest dimension in which it is strict. We also show that all the matching products on a Lie algebra with trivial second scalar cohomology are Lie brackets determined by linear maps $[L,L]\\to L$, and that in characteristic zero this remains true for perfect centerless Lie algebras of dimension at most $10$, while in dimension $11$ there is a matching product that is not determined by such a map. As a consequence, we describe all such products on finite-dimensional simple Lie algebras over an algebraically closed field of characteristic zero. We also give a complete description of matching, interchangeable and totally compatible products on the Witt algebra. Finally, for several classes of Lie algebras we classify the matching products up to isomorphism.",
+      "title": "Matching, interchangeable and totally compatible products on Lie algebras",
+      "url": "https://arxiv.org/abs/2612.50612",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.50599",
+      "categories": [
+        "math.CA"
+      ],
+      "published": "2026-12-31T14:36:39Z",
+      "summary": "Choose a unit segment in every unoriented direction in the plane. If the distinct midpoints serve prescribed fractions $p_1\\ge p_2\\ge\\cdots$ of the directions, the infimum of the area is comparable to $\\sum_i p_i/(1+\\log i)$. One configuration is optimal up to constants at every small neighbourhood scale, with the midpoints fixed at the centres of consecutive intervals of lengths $p_i$ on a unit segment. The construction uses a planar set with two uniform marginals and optimal Favard length decay. When the angular intervals themselves are specified, a capacity measures the cost of their arrangement. We determine the worst norm of weighted maximal averages over outer parts of the segments, uniformly for $1\\le r<\\infty$. The main estimate uses quantiles of line intercepts to control mixed moments. For midpoints restricted to a fixed subset of a line we characterize the area infimum by the depth of a separated binary tree. On a finite tree of height $n$ an exponential upper bound on the largest prescribed frequency suffices for area of order $1/(n+1)$. For any compactly supported law on a line the infimum of the area depends only on the atoms. Every atomless law is attained by a compact null set. Under a Frostman upper bound of any positive exponent we obtain the optimal neighbourhood estimate at all scales.",
+      "title": "Planar Kakeya averages and the distribution of midpoints",
+      "url": "https://arxiv.org/abs/2612.50599",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.50534",
+      "categories": [
+        "math.RA"
+      ],
+      "published": "2026-12-31T14:04:23Z",
+      "summary": "Pinched gentle algebras, introduced by Bodin, arise from graded marked surfaces with conical singularities. They are in general infinite-dimensional. We study the global and finitistic dimensions of a connected pinched gentle algebra $Λ$ having at least one pinched vertex, with underlying gentle algebra $Λ^g$. We assume that no arrow of $Λ^g$ starts at a pinched vertex, and that the characteristic of the ground field is different from $2$ when there is a pinched cycle of length at least two. We prove that $Λ$ has finite global dimension if and only if $Λ^g$ does. In this case, if $d=\\operatorname{gl.dim}Λ^g$, then $\\operatorname{gl.dim}Λ=d+1$ when $d\\geq 1$ and some path of relations of length $d$ ends at a pinched vertex, and $\\operatorname{gl.dim}Λ=\\max\\{1,d\\}$ otherwise. We also show that the finitistic dimension of $Λ$ is always finite, takes the same value on finitely generated and on arbitrary right modules, and is given by an explicit combinatorial formula in terms of relation paths. Both dimensions can be computed from the bound quiver in linear time. Finally, we discuss the geometric meaning of these results and illustrate them with examples.",
+      "title": "Global and finitistic dimensions of pinched gentle algebras",
+      "url": "https://arxiv.org/abs/2612.50534",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.50362",
       "categories": [
         "math.LO"
       ],
-      "published": "2026-12-30T17:34:29Z",
-      "summary": "We prove that finitely many atomic assumptions \\({p_1,\\ldots,p_k\\seq q}\\), \\(k\\geq1\\), preserve the context-freeness of Lambek grammars, answering a question of Buszkowski. We allow recursive assumptions and also treat the calculus with brackets. To each cut-free derivation we assign a chordal graph. The distance between the endpoints of an antecedent fragment bounds the size of an interpolant for that fragment. This bound yields a binary reduction lemma and an effective translation into context-free grammars. Derivability in either calculus is \\(\\NP\\)-complete, whether the assumptions are part of the input or fixed in advance.",
-      "title": "Context-Freeness of Lambek Grammars with Finite Atomic Assumptions",
-      "url": "https://arxiv.org/abs/2612.48941",
+      "published": "2026-12-31T12:21:52Z",
+      "summary": "Extending work of Aschenbrenner, Khélif, Naziazeno and Scanlon for finitely generated rings, we show that for many rings $A$, every finitely generated $A$-algebra is characterized up to isomorphism within the class of such algebras by a single first-order sentence in the language of rings with constants from $A$. We prove this by first showing that for any finitely presented extension $A\\subseteq B$ of infinite integral domains with transcendental fraction field extension $L/K$, the pair $(B,A)$ is bi-interpretable with $A$ together with a structure encoding the finite subsets of $K$.",
+      "title": "Characterizing finitely generated algebras by a first-order sentence",
+      "url": "https://arxiv.org/abs/2612.50362",
       "version": 1
     },
     {
-      "arxiv_id": "2612.48931",
+      "arxiv_id": "2612.50358",
       "categories": [
-        "math.RA"
+        "math.LO"
       ],
-      "published": "2026-12-30T17:32:02Z",
-      "summary": "For any hermitian unital over a division ring, we show that there exists an O'Nan configuration in the unital precisely if the unital contains a projective plane, and characterize that case by a simple invariant of the hermitian form defining the unital. Examples over quaternion division rings are studied in detail.",
-      "title": "Projective subspaces in hermitian unitals over division rings",
-      "url": "https://arxiv.org/abs/2612.48931",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.48871",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-30T17:01:44Z",
-      "summary": "We investigate the random batch method for interacting particle systems with nonlocal nonlinear diffusion. The nonlocal diffusion coefficient for each particle is approximated using only particles within the same randomly chosen batch, reducing the cost of evaluating interactions. We establish mean-square estimates for the continuous-time systems and their explicit Euler--Maruyama schemes separately. Under suitable strong convexity conditions, the mean-square error is bounded uniformly in time for both the continuous systems and the Euler schemes. Furthermore, we carry out numerical experiments for signal-dependent Keller--Segel systems using the random batch method, considering a singular Bessel kernel and vanishing background diffusion. The results illustrate the critical-mass phenomenon predicted by the theory on bounded domains.",
-      "title": "Random Batch Method for System with Signal-Dependent Diffusion: Convergence Rate and Solution Behavior",
-      "url": "https://arxiv.org/abs/2612.48871",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.48865",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-30T16:59:14Z",
-      "summary": "The signature of a path, studied by Chen and central to rough path theory, is the sequence of its iterated integrals. For paths of bounded variation, we represent it by a single linear functional on continuous covector fields. Its moments are the iterated integrals, and its norm is the length of the reduced path, the shortest path with that signature. This functional-analytic view unites four questions: which series are signatures, when two paths share one, how to recover a path, and what finitely many levels determine. The functional integrates against a vector measure that records each increment at the signature of the path so far and depends only on the final signature. A group-like series is a signature if and only if, for some $L$ and all $n$, its $n$-th level has injective norm at most $L^n/n!$. The least such $L$ is the functional's norm. The norm of the running signature is the least admissible height, giving a self-contained proof of the Hambly-Lyons uniqueness theorem. Restricting the measure to signatures of norm at most $s$ gives the reduced path up to arclength $s$. Under a length bound, polynomial cutoffs yield linear maps that recover this path in variation from successive truncations. Without one, levels $n-1$ and $n$ suffice as $n\\to\\infty$. In dimension at least two, an arclength integral of a continuous function of the past and the unit tangent is uniformly recoverable from truncated signatures under a length bound exactly when the past enters only through its signature and the tangent enters linearly. These are precisely the values of the functional; the length is not among them. Given the length and a Lipschitz bound on the tangent, $N$ levels give the path with uniform error of optimal order $N^{-2}$. We also find all joint limits of running signature and direction along reduced paths of fixed length matching a shorter path's signature to ever higher levels.",
-      "title": "The Path Signature as a Vector Measure",
-      "url": "https://arxiv.org/abs/2612.48865",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.48832",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-30T16:45:38Z",
-      "summary": "Nonlinear wave propagation in dispersive media exhibits rich dynamical behaviors, including the formation of localized coherent structures, integrable turbulence, and rogue waves. The interplay between dispersion, nonlinear interactions, and the self-steepening effect can lead to complex wave-field dynamics and pronounced amplitude fluctuations. The nonlinear Schrödinger equation with self-steepening (SSNLSE) provides a mathematical framework for investigating these phenomena. In this work, we develop high-order structure-preserving space-time finite element methods for the SSNLSE and its generalized form, achieving high-order accuracy in both space and time while simultaneously preserving mass, energy, and momentum. From a theoretical perspective, the relationship between the peak drift velocity and the self-steepening effect is established via linearized plane-wave analysis and subsequently verified numerically. Rogue waves and integrable turbulence are systematically investigated under two types of random initial data. In particular, the evolution of random wave fields, the formation and development of rogue waves, and their associated statistical and spectral properties are numerically explored. Moreover, the effects of self-steepening and other model parameters on the occurrence and statistical characteristics of extreme wave events are examined. The numerical results provide new insights into the complex dynamics of nonlinear wave systems with self-steepening effects and demonstrate that the proposed high-order methods can effectively capture long-time evolution while achieving high-order accuracy and preserving the underlying physical invariants.",
-      "title": "On the nonlinear Schrödinger equations with self-steepening effects: high-order structure-preserving algorithms and simulations of integrable turbulence and rogue waves",
-      "url": "https://arxiv.org/abs/2612.48832",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.48827",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-30T16:44:32Z",
-      "summary": "Let $μ,ν$ be probabilities on the unit ball of $\\mathbb R^d$, $d\\ge2$, with finite $s$-energies for some $d/2<s<d$. For a norm $ρ$ with smooth, positively curved unit sphere, the distribution of $ρ(x-y)$ under $μ\\otimesν$ has a density in $B^\\varepsilon_{1,\\infty}(\\mathbb R)$ with Fourier decay $O(|λ|^{-\\varepsilon})$, where $\\varepsilon=\\varepsilon(d,s)>0$. Both bounds are controlled by $C_{d,s,\\mathcal K}[I_s(μ)I_s(ν)]^{1/2}$ uniformly over compact $C^\\infty$ families $\\mathcal K$ of such norms and allow a complex weight of modulus at most one at each endpoint. Thus two Borel sets of Hausdorff dimension greater than $d/2$ determine $ρ$-distances of positive length. In odd dimensions both measures may concentrate near one $(d+1)/2$-plane. A nonlinear normal component of $\\nablaρ$ can survive every linear shear and cancel tangential curvature. Rescaling the normal coordinates reduces this case to projections along a curved cone and a two-scale entropy argument.",
-      "title": "Regularity of distance measures for positively curved norms above the Falconer threshold",
-      "url": "https://arxiv.org/abs/2612.48827",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.48825",
-      "categories": [
-        "math.NA"
-      ],
-      "published": "2026-12-30T16:43:15Z",
-      "summary": "We prove first-order strong convergence in time of an explicit, fully discrete randomized integrator for the cubic nonlinear Schrödinger equation with white-noise dispersion on $\\mathbb{T}^d$. For deterministic initial data $u_0\\in H^s(\\mathbb{T}^d)$, with $s=1$ if $d=1$ and $s>d/2$ if $d\\geq2$, we obtain the error bound $$ \\left(\\mathbb{E}\\max_{0\\le n\\le M}\\|u(t_n)-u_N^n\\|_{L^2}^2\\right)^{1/2} \\le C(h+N^{-s}) $$ on a short deterministic time interval. The expectation is taken over both the Brownian motion and the random sampling times. The time step $h$ and the Fourier cutoff $N$ can be chosen independently. The method is based on a decomposition of the cubic phase into a term depending only on the frequency of $\\bar u$ and a sum of cross terms. For $s<2$, we average the oscillatory factor associated with the first term over a frequency-dependent number of independent random times to avoid a loss of two spatial derivatives. For the remainder of the cubic interaction, all Fourier modes share a single random time per step. Here the second-order spatial derivatives cancel, and we use fourth-moment estimates for the gradient to bound the quadrature error. With fast Fourier transforms, each step costs $O(N^d\\log(2+N))$ operations, including the cost of sampling the Brownian path.",
-      "title": "A randomized low-regularity integrator for the cubic NLS with white-noise dispersion",
-      "url": "https://arxiv.org/abs/2612.48825",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.48490",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-30T14:03:33Z",
-      "summary": "The Marcinkiewicz real interpolation theorem is a cornerstone result in harmonic analysis. We formalize a generalized version in the Lean theorem prover, which enables proving weak type estimates for the Hardy--Littlewood maximal function. To our knowledge, this is the first formalization in any theorem prover. Our proof is a combination of different modern proofs, allowing for uniform treatment of different cases and yielding an explicit constant. This work was motivated by and part of the formalization of Carleson's theorem.",
-      "title": "Formalization of the real interpolation theorem for the Carleson project",
-      "url": "https://arxiv.org/abs/2612.48490",
-      "version": 1
-    },
-    {
-      "arxiv_id": "2612.48430",
-      "categories": [
-        "math.CA"
-      ],
-      "published": "2026-12-30T13:19:50Z",
-      "summary": "Let $Γ$ be a Jordan curve consisting of finitely many Dini-smooth arcs that meet at points $z_1,\\dots,z_l$ with respective exterior angles $λ_1π,\\dots,λ_lπ$, where $l\\geqslant1$ and $0<λ_j<2$ for $j=1,\\dots,l$. Let $E_λ(z):=\\sum\\limits_{k=0}^\\infty\\frac{z^k}{Γ(1+λk)}$ denote the Mittag-Leffler function and set \\begin{equation*} M_λ=λ\\sup_{y\\in\\mathbb R}|E_λ((iy)^λ)|, \\qquad 0<λ<2. \\end{equation*} For the normalized Faber polynomials $\\widehat F_n$ of the compact set bounded by $Γ$, we prove that \\begin{equation*} \\lim_{n\\to\\infty}\\sup_{z\\inΓ}|\\widehat F_n(z)| =\\max_{1\\leqslant j\\leqslant l}M_{λ_j}. \\end{equation*} For $0<λ<1$ we have $1<M_λ<\\min\\{3/2,2-λ\\}$, while for $1\\leqslantλ<2$ we have $M_λ=λ$. We also prove a local version of this result. For each $j$ such that $0<λ_j<1$ and every sufficiently small $ρ>0$, \\begin{equation*} \\lim_{n\\to\\infty}\\sup_{\\substack{z\\inΓ\\\\|z-z_j|\\leqslantρ}} |\\widehat F_n(z)|=M_{λ_j}. \\end{equation*}",
-      "title": "Uniform norms of Faber Polynomials on curves with corners",
-      "url": "https://arxiv.org/abs/2612.48430",
+      "published": "2026-12-31T12:19:16Z",
+      "summary": "We construct two systems of polynomial equations over the natural numbers representing exponentiation $c=b^n$ with variable base $b\\geqslant2$: the first is finite-fold, with five equations in eleven auxiliary unknowns, and the second singlefold, with six equations in twelve. Both have maximum total degree five, including the parameters. Combined with Matiyasevich's singlefold exponential Diophantine representation theorem, the second yields a new proof that every listable set admits a singlefold Diophantine representation. We compare two Lucas terms of the same index with parameters $2+bu$ and $2+u$, where $u=2^{16}(c+n+1)$. A corrected comparison tests the proposed power and bounds the admissible indices of multiples of $(4,5)$ on $y^2=x^3-15x+21$. An identity involving three consecutive numerators of their abscissae lets us select a unique index using only two reduced abscissae. We count the witnesses of the first system to within one without evaluating the Lucas terms, give sufficient conditions for an exact count, and determine the asymptotic growth of their number. We also give two growth conditions under which a Diophantine relation yields a representation of exponentiation, with an explicit bijection from admissible witnesses of that relation to witnesses of exponentiation, and conditions under which elliptic curves yield such relations.",
+      "title": "On the complexity of finite-fold and singlefold Diophantine representations of exponentiation",
+      "url": "https://arxiv.org/abs/2612.50358",
       "version": 1
     }
   ],

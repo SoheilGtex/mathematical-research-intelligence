@@ -4,8 +4,8 @@ Automated research snapshot based on arXiv metadata.
 
 ## Research Coverage
 
-- Unique papers: **20**
-- Cross-category papers: **0**
+- Unique papers: **19**
+- Cross-category papers: **1**
 - Research categories: **4**
 
 ## Category Distribution
@@ -21,16 +21,16 @@ Automated research snapshot based on arXiv metadata.
 
 | Published | Paper | Categories |
 |---|---|---|
-| 2026-12-30 | [The Borel monadic theory of the binary tree is undecidable](https://arxiv.org/abs/2612.49160) | math.LO |
-| 2026-12-30 | [The John-Nirenberg inequality is dimension-free](https://arxiv.org/abs/2612.49131) | math.CA |
-| 2026-12-30 | [How much set theory does a model of mathematics require?](https://arxiv.org/abs/2612.49117) | math.LO |
-| 2026-12-30 | [Provably stable open boundaries for shallow water flows over variable bathymetry](https://arxiv.org/abs/2612.49097) | math.NA |
-| 2026-12-30 | [Small-time local controllability of nonlinear ODEs](https://arxiv.org/abs/2612.49070) | math.RA |
-| 2026-12-30 | [Lie and weak identities of polynomial vector fields on the line](https://arxiv.org/abs/2612.49046) | math.RA |
-| 2026-12-30 | [Effective detection of stably permutation modules over finite groups](https://arxiv.org/abs/2612.49039) | math.RA |
-| 2026-12-30 | [Boolean compactness](https://arxiv.org/abs/2612.49004) | math.LO |
-| 2026-12-30 | [GLP, proof theoretically](https://arxiv.org/abs/2612.49001) | math.LO |
-| 2026-12-30 | [Shape optimization of waveguide junctions with Boundary Integral Neural Networks](https://arxiv.org/abs/2612.49000) | math.NA |
+| 2026-12-31 | [Hammock descent and the crown dichotomy for $Σ$-pure-injectivity over tame hereditary string algebras](https://arxiv.org/abs/2612.51187) | math.LO, math.RA |
+| 2026-12-31 | [A Parallel Implementation of the INTERNODES Method for Non-Conforming Interface Coupling: Accuracy and Scalability Analysis](https://arxiv.org/abs/2612.51109) | math.NA |
+| 2026-12-31 | [Deductive Numerics: Mathematical Reasoning as a Computational Resource](https://arxiv.org/abs/2612.51102) | math.NA |
+| 2026-12-31 | [Spinor-of-adjoint representations in Vogel's theory](https://arxiv.org/abs/2612.51059) | math.RA |
+| 2026-12-31 | [GeoSWE: memory-efficient multi-GPU flood simulation from county to continent with the full shallow-water equations](https://arxiv.org/abs/2612.51010) | math.NA |
+| 2026-12-31 | [The exponential connection and Schanuel's conjecture for power series](https://arxiv.org/abs/2612.50980) | math.LO |
+| 2026-12-31 | [Sharp coordinate decompositions and explicit Fourier concentration bounds](https://arxiv.org/abs/2612.50947) | math.CA |
+| 2026-12-31 | [Error bounds for kernel interpolation in delay coordinates](https://arxiv.org/abs/2612.50911) | math.NA |
+| 2026-12-31 | [Mean field error estimates for the random batch method with singular Biot--Savart interactions](https://arxiv.org/abs/2612.50886) | math.NA |
+| 2026-12-31 | [Zeros of the Deformed Exponential and Conjectures of Sokal](https://arxiv.org/abs/2612.50806) | math.CA |
 
 ## Methodology
 
